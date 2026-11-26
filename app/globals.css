@@ -29,8 +29,6 @@
 }
 
 html { -webkit-text-size-adjust: 100%; }
-html.lenis, html.lenis body { height: auto; }
-.lenis.lenis-smooth { scroll-behavior: auto !important; }
 
 body {
   background: var(--color-paper);
@@ -168,8 +166,8 @@ body {
 @keyframes vig-type { 0%, 10% { width: 0; } 60%, 90% { width: 62%; } 100% { width: 0; } }
 
 /* Work cards tilt */
-[data-tilt] { transform-style: preserve-3d; transition: transform 0.6s var(--ease-out-expo), box-shadow 0.6s var(--ease-out-expo); }
-[data-tilt]:hover { box-shadow: 0 30px 60px -30px rgb(20 20 20 / 0.35); }
+[data-tilt] { transition: transform 0.5s var(--ease-out-expo); }
+
 .work-media img { transition: transform 0.9s var(--ease-out-expo); }
 [data-tilt]:hover .work-media img { transform: scale(1.06); }
 

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import HeroCanvas from "@/components/HeroCanvas";
 import Vignette from "@/components/Vignette";
 import CtaBand from "@/components/CtaBand";
 import Carousel from "@/components/Carousel";
@@ -61,8 +60,7 @@ export default function Home() {
       <JsonLd data={faqSchema(HOME_FAQ)} />
 
       {/* HERO (stats live here, once) */}
-      <section className="grain relative isolate overflow-hidden bg-[radial-gradient(60%_60%_at_85%_30%,rgba(229,57,53,.22),transparent_70%),radial-gradient(40%_40%_at_70%_85%,rgba(249,207,180,.5),transparent_70%)] pb-10 pt-28 md:pb-14 md:pt-36">
-        <div className="absolute inset-0 -z-10"><HeroCanvas /></div>
+      <section className="relative isolate overflow-hidden bg-[radial-gradient(60%_60%_at_85%_30%,rgba(229,57,53,.22),transparent_70%),radial-gradient(40%_40%_at_70%_85%,rgba(249,207,180,.5),transparent_70%)] pb-10 pt-28 md:pb-14 md:pt-36">
         <div className="wrap">
           <div className="flex flex-wrap items-center gap-3">
             {SITE.available && <span className="xl:hidden"><AvailablePill /></span>}
@@ -95,7 +93,7 @@ export default function Home() {
           </div>
           <ul data-stagger className="mt-10 grid grid-cols-2 gap-3 md:grid-cols-4">
             {STATS.map((s) => (
-              <li key={s.label} className="rounded-2xl bg-white/70 p-4 ring-1 ring-line backdrop-blur md:p-5">
+              <li key={s.label} className="rounded-2xl bg-white/70 p-4 ring-1 ring-line md:p-5">
                 <p className="text-3xl font-bold tracking-[-0.04em] md:text-4xl">
                   <span data-count={s.value}>{s.value.toLocaleString("en-US")}</span>
                   <span className="text-brand">{s.suffix}</span>
@@ -137,7 +135,7 @@ export default function Home() {
               </Link>
             ))}
             <Link href="/tools/roas-calculator" className="band-dark group relative flex h-full flex-col justify-between overflow-hidden rounded-[22px] p-6" draggable={false}>
-              <div aria-hidden="true" className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-brand/40 blur-[70px]" />
+              <div aria-hidden="true" className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-[radial-gradient(closest-side,rgba(229,57,53,.40),transparent)]" />
               <span className="eyebrow relative w-fit">Free tool</span>
               <div className="relative mt-10">
                 <h3 className="text-2xl font-semibold tracking-tight">ROAS Calculator</h3>

@@ -11,7 +11,7 @@ export default function Nav() {
         Skip to content
       </a>
       <div className="wrap">
-        <nav aria-label="Main" className="mt-3 flex h-16 items-center justify-between gap-4 rounded-full bg-paper/80 pl-5 pr-2 ring-1 ring-line backdrop-blur-xl supports-[backdrop-filter]:bg-paper/65">
+        <nav aria-label="Main" className="mt-3 flex h-16 items-center justify-between gap-4 rounded-full bg-paper/95 pl-5 pr-2 ring-1 ring-line shadow-[0_8px_24px_-18px_rgba(20,20,20,.35)]">
           <Link href="/" aria-label={`${SITE.name}, home`} className="text-[1.6rem] leading-none">
             <Wordmark />
           </Link>

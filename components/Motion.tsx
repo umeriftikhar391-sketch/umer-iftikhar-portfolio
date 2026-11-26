@@ -6,8 +6,6 @@
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 
-type LenisT = { raf: (t: number) => void; scrollTo: (t: number, o?: object) => void; destroy: () => void; on: (e: string, f: () => void) => void };
-
 const fmt = (n: number) => Math.round(n).toLocaleString("en-US");
 
 /** Resolve after window load + an idle slot, so motion code never competes with first paint. */
@@ -25,7 +23,6 @@ function afterLoadIdle(): Promise<void> {
 
 export default function Motion() {
   const pathname = usePathname();
-  const lenisRef = useRef<LenisT | null>(null);
 
   // Mobile sticky bar + CTA click tracking (always on, independent of motion preference)
   useEffect(() => {
@@ -71,34 +68,8 @@ export default function Motion() {
     (window as unknown as { fbq?: (...a: unknown[]) => void }).fbq?.("track", "PageView");
   }, [pathname]);
 
-  // Lenis smooth scroll (once)
-  useEffect(() => {
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    let cancelled = false;
-    let tick: ((t: number) => void) | null = null;
-    (async () => {
-      await afterLoadIdle();
-      if (cancelled) return;
-      const [{ default: Lenis }, { gsap }, { ScrollTrigger }] = await Promise.all([import("lenis"), import("gsap"), import("gsap/ScrollTrigger")]);
-      if (cancelled) return;
-      gsap.registerPlugin(ScrollTrigger);
-      const lenis = new Lenis({ lerp: 0.12, wheelMultiplier: 1 }) as unknown as LenisT;
-      lenisRef.current = lenis;
-      lenis.on("scroll", ScrollTrigger.update);
-      tick = (t: number) => lenis.raf(t * 1000);
-      gsap.ticker.add(tick);
-      gsap.ticker.lagSmoothing(0);
-    })();
-    return () => {
-      cancelled = true;
-      lenisRef.current?.destroy();
-      import("gsap").then(({ gsap }) => tick && gsap.ticker.remove(tick));
-    };
-  }, []);
-
   // Per-page reveals, counters, tilt, magnetic
   useEffect(() => {
-    lenisRef.current?.scrollTo(0, { immediate: true });
     const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const fine = matchMedia("(pointer: fine)").matches;
     const cleanups: (() => void)[] = [];

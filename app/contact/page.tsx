@@ -21,8 +21,8 @@ export default function Contact() {
   return (
     <>
       <JsonLd data={[breadcrumbs([{ name: "Contact", path: "/contact" }]), ...(faqs.length ? [faqSchema(faqs)] : [])]} />
-      <section className="grain relative overflow-hidden pb-20 pt-32 md:pt-44">
-        <div aria-hidden="true" className="pointer-events-none absolute -right-48 -top-32 h-[560px] w-[560px] rounded-full bg-brand/15 blur-[110px]" />
+      <section className="relative overflow-hidden pb-20 pt-32 md:pt-44">
+        <div aria-hidden="true" className="pointer-events-none absolute -right-48 -top-32 h-[560px] w-[560px] rounded-full bg-[radial-gradient(closest-side,rgba(229,57,53,.15),transparent)]" />
         <div className="wrap relative grid gap-14 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <Breadcrumbs items={[{ name: "Contact" }]} />

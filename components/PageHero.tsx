@@ -11,8 +11,8 @@ export default function PageHero({
 }) {
   const [first, ...rest] = hero.h1;
   return (
-    <section className="grain relative overflow-hidden pb-12 pt-28 md:pb-16 md:pt-36">
-      <div aria-hidden="true" className="pointer-events-none absolute -right-48 -top-32 h-[560px] w-[560px] rounded-full bg-brand/15 blur-[110px]" />
+    <section className="relative overflow-hidden pb-12 pt-28 md:pb-16 md:pt-36">
+      <div aria-hidden="true" className="pointer-events-none absolute -right-48 -top-32 h-[560px] w-[560px] rounded-full bg-[radial-gradient(closest-side,rgba(229,57,53,.15),transparent)]" />
       <div className={`wrap relative grid gap-12 ${aside ? "lg:grid-cols-12" : ""}`}>
         <div className={aside ? "lg:col-span-7" : "max-w-4xl"}>
           <Breadcrumbs items={crumbs} />

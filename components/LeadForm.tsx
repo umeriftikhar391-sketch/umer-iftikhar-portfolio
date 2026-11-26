@@ -23,6 +23,10 @@ export default function LeadForm({ full = false, dark = false, loc }: { full?: b
     setState("sending"); setError(""); setFieldErrors({});
     const message = data.details?.trim() || `Quick enquiry from the ${loc.replace(/_/g, " ")} form: interested in ${data.service || "a project"}.`;
     const payload = { name: data.name, email: data.email, phone: data.phone, company: data.company || "", service: data.service, message, source: loc, startedAt: startedAt.current, website: data.website || "" };
+    // The API silently drops submissions made <3s after page load (bot check). Autofill can be that fast,
+    // so wait out the remainder instead of losing a real lead.
+    const wait = 3200 - (Date.now() - startedAt.current);
+    if (wait > 0) await new Promise((r) => setTimeout(r, wait));
     let res: Response | null = null;
     let body: { success?: boolean; error?: string; errors?: Record<string, string> } = {};
     try {

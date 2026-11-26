@@ -177,7 +177,7 @@ export default function RoasCalculator() {
       </div>
 
       <div className="band-dark relative p-6 sm:p-8 lg:col-span-5" aria-live="polite">
-        <div aria-hidden="true" className={`absolute -right-24 -top-24 h-64 w-64 rounded-full blur-[90px] ${healthy ? "bg-ok/40" : "bg-brand/40"}`} />
+        <div aria-hidden="true" className={`absolute -right-24 -top-24 h-64 w-64 rounded-full ${healthy ? "bg-[radial-gradient(closest-side,rgba(31,157,85,.4),transparent)]" : "bg-[radial-gradient(closest-side,rgba(229,57,53,.4),transparent)]"}`} />
         <div className="relative">
           <p className="label">{mode === "forecast" ? "Projected results" : "Your results"}</p>
           <dl className="mt-5 grid grid-cols-2 gap-x-6 gap-y-5">
