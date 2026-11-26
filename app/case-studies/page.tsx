@@ -1,39 +1,28 @@
-import PageHero from "@/components/sections/PageHero";
-import Section from "@/components/sections/Section";
-import CtaSection from "@/components/sections/CtaSection";
-import CaseStudyCard from "@/components/case-study/CaseStudyCard";
-import Reveal from "@/components/Reveal";
-import { buildMetadata } from "@/lib/seo";
-import { caseStudies } from "@/lib/case-studies";
+import type { Metadata } from "next";
+import PageHero from "@/components/PageHero";
+import WorkCard from "@/components/WorkCard";
+import CtaBand from "@/components/CtaBand";
+import { getPage } from "@/lib/content";
+import { WORK } from "@/lib/site";
+import { JsonLd, breadcrumbs } from "@/lib/schema";
 
-export const metadata = buildMetadata({
-  title: "Case Studies | Performance Marketing, SEO & Shopify Projects",
-  description:
-    "Case studies from brands grown with Meta Ads, Google Ads, SEO, Shopify development and conversion-focused websites, including B2B lead generation and ecommerce migrations.",
-  path: "/case-studies",
-});
+const page = getPage("case-studies");
+export const metadata: Metadata = { title: page.title, description: page.description, alternates: { canonical: "/case-studies" } };
 
-export default function CaseStudiesPage() {
+export default function CaseStudies() {
+  const closing = page.sections[page.sections.length - 1];
   return (
     <>
-      <PageHero
-        eyebrow="Case Studies"
-        title="Real brands. Real challenges."
-        highlight="Real systems."
-        intro="From B2B corporate gifting to ecommerce migrations and local lead generation, here's how I approach growth problems and the systems built to solve them."
-        primary={{ label: "Start Your Project", href: "/contact", cta: "cases_hero_contact" }}
-        breadcrumbs={[{ name: "Case Studies", path: "/case-studies" }]}
-      />
-      <Section>
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {caseStudies.map((study, i) => (
-            <Reveal key={study.slug} delay={(i % 3) * 0.08} className="h-full">
-              <CaseStudyCard study={study} />
-            </Reveal>
+      <JsonLd data={breadcrumbs([{ name: "Case Studies", path: "/case-studies" }])} />
+      <PageHero hero={{ ...page.hero, intro: page.hero.intro.slice(0, 1), bullets: [] }} crumbs={[{ name: "Case Studies" }]} />
+      <section className="pb-16 md:pb-20">
+        <div data-stagger className="wrap grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {WORK.map((w, i) => (
+            <WorkCard key={w.slug} w={w} i={i} total={WORK.length} />
           ))}
         </div>
-      </Section>
-      <CtaSection source="case-studies" title="Want results like these?" />
+      </section>
+      <CtaBand loc="case_index" title={closing.h2.join(" ")} intro={closing.intro[0]} />
     </>
   );
 }

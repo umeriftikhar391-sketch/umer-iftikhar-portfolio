@@ -1,76 +1,55 @@
+import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight, Check } from "lucide-react";
-import PageHero from "@/components/sections/PageHero";
-import Section from "@/components/sections/Section";
-import CtaSection from "@/components/sections/CtaSection";
-import SectionHeading from "@/components/ui/SectionHeading";
-import Reveal from "@/components/Reveal";
-import { buildMetadata } from "@/lib/seo";
-import { services } from "@/lib/services";
+import PageHero from "@/components/PageHero";
+import CtaBand from "@/components/CtaBand";
+import Vignette from "@/components/Vignette";
+import { ArrowUpRight, Check } from "@/components/ui";
+import { getPage } from "@/lib/content";
+import { SERVICES } from "@/lib/site";
+import { JsonLd, breadcrumbs } from "@/lib/schema";
 
-export const metadata = buildMetadata({
-  title: "Performance Marketing & Web Development Services",
-  description:
-    "Meta Ads, Google Ads, SEO, website development, Shopify development, AI automation, analytics and conversion optimisation, delivered as one connected growth system.",
-  path: "/services",
-});
+const page = getPage("services");
+export const metadata: Metadata = { title: page.title, description: page.description, alternates: { canonical: "/services" } };
 
-export default function ServicesPage() {
+export default function Services() {
+  const rows = page.sections.slice(0, 8);
+  const bottleneck = page.sections[8];
+  const closing = page.sections[9];
   return (
     <>
-      <PageHero
-        eyebrow="Services"
-        title="Every channel you need to grow, working as"
-        highlight="one system."
-        intro="Paid media brings demand. SEO compounds it. Your website converts it. Tracking proves it. I deliver each of these at a specialist level and, more importantly, make them work together."
-        primary={{ label: "Book a Strategy Call", href: "/contact", cta: "services_hero_contact" }}
-        secondary={{ label: "See Case Studies", href: "/case-studies", cta: "services_hero_cases" }}
-        breadcrumbs={[{ name: "Services", path: "/services" }]}
-      />
-
-      <Section>
-        <div className="grid gap-6 md:grid-cols-2">
-          {services.map((service, i) => {
-            const Icon = service.icon;
+      <JsonLd data={breadcrumbs([{ name: "Services", path: "/services" }])} />
+      <PageHero hero={page.hero} crumbs={[{ name: "Services" }]} />
+      <section className="pb-16">
+        <div data-stagger className="wrap grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {rows.map((r) => {
+            const svc = SERVICES.find((s) => s.name === r.h2[0])!;
+            const list = r.items.find((x) => x.type === "list");
             return (
-              <Reveal key={service.slug} delay={(i % 2) * 0.08}>
-                <Link
-                  href={`/services/${service.slug}`}
-                  className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white p-8 shadow-card transition duration-300 hover:-translate-y-1 hover:border-brand/30 hover:shadow-lift sm:p-10"
-                >
-                  <div className="flex items-start justify-between">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-rose">
-                      <Icon className="h-6 w-6 text-brand-hover" />
-                    </div>
-                    <ArrowUpRight className="h-6 w-6 text-slate-400 transition group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-brand" />
-                  </div>
-                  <h2 className="mt-8 text-3xl font-bold text-ink">{service.name}</h2>
-                  <p className="mt-4 flex-1 leading-7 text-body">{service.summary}</p>
-                  <ul className="mt-6 space-y-2">
-                    {service.outcomes.map((o) => (
-                      <li key={o} className="flex items-center gap-3 text-sm text-body">
-                        <Check className="h-4 w-4 text-brand-hover" /> {o}
-                      </li>
-                    ))}
-                  </ul>
-                  <span className="mt-8 text-[0.9375rem] font-semibold text-brand-hover group-hover:underline">Explore {service.name} →</span>
-                </Link>
-              </Reveal>
+              <Link key={svc.slug} href={`/services/${svc.slug}`} className="card group flex flex-col p-5">
+                <Vignette kind={svc.vignette} />
+                <div className="mt-4 flex items-start justify-between gap-3">
+                  <h2 className="text-xl font-semibold tracking-tight transition-colors group-hover:text-brand-ink">{svc.name}</h2>
+                  <ArrowUpRight className="mt-1 shrink-0 text-muted transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-brand" />
+                </div>
+                <p className="mt-2 text-[0.93rem] text-ink-2">{r.intro[0]}</p>
+                <ul className="mt-4 space-y-1.5">
+                  {list?.type === "list" && list.data.map((l) => <li key={l} className="flex gap-2 text-sm text-ink-2"><Check className="mt-0.5 shrink-0 text-brand" />{l}</li>)}
+                </ul>
+              </Link>
             );
           })}
         </div>
-      </Section>
-
-      <Section glow="left">
-        <SectionHeading
-          align="center"
-          eyebrow="Not sure where to start?"
-          title={<>Start with the <span className="text-brand">biggest bottleneck</span></>}
-          intro="Most businesses don't need every service at once. In a strategy call we'll identify the one constraint holding growth back, whether that's traffic, conversion or measurement, and fix that first."
-        />
-      </Section>
-
-      <CtaSection source="services" />
+      </section>
+      {bottleneck && (
+        <section className="bg-paper-2/70 py-14 md:py-16">
+          <div className="wrap max-w-3xl text-center" data-reveal>
+            <span className="eyebrow">{bottleneck.eyebrow}</span>
+            <h2 className="h-sec mt-4">{bottleneck.h2.join(" ")}</h2>
+            <p className="lede mx-auto mt-6 max-w-2xl">{bottleneck.intro[0]}</p>
+          </div>
+        </section>
+      )}
+      <CtaBand loc="services_index" title={closing?.h2.join(" ")} intro={closing?.intro[0]} />
     </>
   );
 }

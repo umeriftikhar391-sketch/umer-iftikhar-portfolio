@@ -1,0 +1,435 @@
+{
+ "slug": "services_analytics-tracking",
+ "title": "Google Analytics Consultant | GA4 & Conversion Tracking",
+ "description": "Umer Iftikhar is a Google Analytics consultant in Karachi setting up and auditing GA4, Google Tag Manager and conversion tracking for Google Ads and Meta.",
+ "hero": {
+  "eyebrow": "Analytics & Tracking",
+  "h1": [
+   "Google Analytics Consultant for GA4 and Conversion Tracking"
+  ],
+  "intro": [
+   "I'm Umer Iftikhar, a Google Analytics consultant based in Karachi, Pakistan. I set up and audit GA4, Google Tag Manager and conversion tracking for Google Ads and Meta, so you can see which campaigns and pages lead to inquiries and sales.",
+   "No setup records every visit or conversion: ad blockers, consent choices and browser privacy features all remove some data. My aim is tracking that is accurate where it can be, consistent across tools, and documented so you know what each number means.",
+   "What to expect"
+  ],
+  "bullets": [
+   "A measurement plan tied to your business goals",
+   "One Tag Manager container with clear naming",
+   "Documentation and a walkthrough at handover"
+  ],
+  "ctas": [
+   "Request a Tracking Audit",
+   "See Related Work"
+  ]
+ },
+ "sections": [
+  {
+   "eyebrow": "The Problem",
+   "h2": [
+    "Why marketing data stops adding up"
+   ],
+   "intro": [
+    "When the numbers disagree, it's hard to know which campaigns to keep."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Numbers that don't match",
+       "body": [
+        "GA4, Meta and Google Ads each report different results, and nobody knows which to believe for which decision."
+       ],
+       "list": []
+      },
+      {
+       "title": "Missing conversions",
+       "body": [
+        "Form submissions, calls and WhatsApp clicks aren't tracked, so channels that produce inquiries look like they don't."
+       ],
+       "list": []
+      },
+      {
+       "title": "Messy tag setups",
+       "body": [
+        "Hard-coded scripts, duplicate tags and abandoned containers slow the site and inflate or corrupt the data."
+       ],
+       "list": []
+      },
+      {
+       "title": "Signals lost to privacy limits",
+       "body": [
+        "Ad blockers, consent choices and browser restrictions hide some conversions from ad platforms, weakening the data their bidding depends on."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "What I Set Up",
+   "h2": [
+    "What my GA4 and conversion tracking services include"
+   ],
+   "intro": [
+    "I design tracking around the questions you need answered, then implement it cleanly. As a GA4 consultant, I'd rather track ten events properly than fifty that nobody uses."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Measurement plan",
+       "body": [
+        "The key events, conversions and parameters that map to your business goals, written down with consistent names."
+       ],
+       "list": []
+      },
+      {
+       "title": "GA4 and Tag Manager setup",
+       "body": [
+        "A clean GA4 configuration and a structured Google Tag Manager container with clear triggers and variables."
+       ],
+       "list": []
+      },
+      {
+       "title": "Conversion tracking setup",
+       "body": [
+        "Google Ads conversion actions with enhanced conversions, and Meta Pixel with Conversions API and deduplication."
+       ],
+       "list": []
+      },
+      {
+       "title": "Dashboards and reporting",
+       "body": [
+        "Looker Studio and GA4 reports focused on leads, sales and cost, not page views."
+       ],
+       "list": []
+      },
+      {
+       "title": "Included in tracking projects",
+       "body": [
+        "Server-side tracking adds hosting cost and ongoing maintenance, so I recommend it only when the improvement in data quality is worth it for your ad spend."
+       ],
+       "list": [
+        "Tracking audit of existing tags, events, conversions and data gaps",
+        "Measurement plan and naming conventions",
+        "GA4 property configuration",
+        "Google Tag Manager container setup or cleanup",
+        "Form, call, email and WhatsApp click tracking",
+        "Ecommerce event tracking from product view to purchase",
+        "Google Ads conversion tracking setup, including enhanced conversions",
+        "Meta Conversions API setup with deduplication",
+        "Server-side tracking setup where the data gap justifies it",
+        "Consent mode and consent banner implementation",
+        "Testing across devices and browsers, and reconciling numbers between platforms",
+        "Looker Studio dashboards",
+        "Documentation and team training"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Process",
+   "h2": [
+    "How a tracking project runs"
+   ],
+   "intro": [
+    "Every change is tested before handover, and every event is documented."
+   ],
+   "items": [
+    {
+     "type": "cta",
+     "data": [
+      "Start With a Tracking Audit"
+     ]
+    },
+    {
+     "type": "steps",
+     "data": [
+      {
+       "n": "01",
+       "title": "Tracking audit",
+       "body": "I review existing tags, events, conversions and the gaps between platforms."
+      },
+      {
+       "n": "02",
+       "title": "Measurement plan",
+       "body": "I document the events, conversions and naming conventions tied to your goals, for you to approve."
+      },
+      {
+       "n": "03",
+       "title": "Implementation",
+       "body": "I configure Google Tag Manager, GA4, ad platform conversions and, where agreed, server-side events."
+      },
+      {
+       "n": "04",
+       "title": "Testing and validation",
+       "body": "I test each event across devices and browsers and compare totals between platforms."
+      },
+      {
+       "n": "05",
+       "title": "Dashboards and handover",
+       "body": "I build reports, document the setup and walk your team through it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Tools & Platforms",
+   "h2": [
+    "Tools I work in"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Google Analytics 4",
+       "body": [
+        "Events, conversions and audiences"
+       ],
+       "list": []
+      },
+      {
+       "title": "Google Tag Manager",
+       "body": [
+        "Tag deployment and data layer"
+       ],
+       "list": []
+      },
+      {
+       "title": "Meta Conversions API",
+       "body": [
+        "Server-side event tracking"
+       ],
+       "list": []
+      },
+      {
+       "title": "Google Ads Conversions",
+       "body": [
+        "Including enhanced conversions"
+       ],
+       "list": []
+      },
+      {
+       "title": "Looker Studio",
+       "body": [
+        "Custom reporting dashboards"
+       ],
+       "list": []
+      },
+      {
+       "title": "Microsoft Clarity",
+       "body": [
+        "Heatmaps and session recordings"
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "When It Helps",
+   "h2": [
+    "When to bring in a Google Analytics expert"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Before scaling ad spend",
+       "body": [
+        "Check that conversions are counted correctly before spending more on campaigns that optimize toward them."
+       ],
+       "list": []
+      },
+      {
+       "title": "After a website or platform change",
+       "body": [
+        "Redesigns and migrations often break tags, triggers and conversion events without anyone noticing."
+       ],
+       "list": []
+      },
+      {
+       "title": "When reports disagree",
+       "body": [
+        "Find out why GA4, Google Ads and Meta differ, and agree which figure to use for each decision."
+       ],
+       "list": []
+      },
+      {
+       "title": "When reporting takes too long",
+       "body": [
+        "Replace manual spreadsheet work with a dashboard that updates itself."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Proof",
+   "h2": [
+    "Related work"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Gul Khan Truck Art Corporate · Corporate gifting · Inquiry tracking",
+       "body": [
+        "Conversion tracking configured for inquiries and quote requests, so Meta Ads, Google Ads and SEO were measured against real business actions."
+       ],
+       "list": []
+      },
+      {
+       "title": "PetsInn · Pet food & supplies · Ecommerce tracking",
+       "body": [
+        "Meta Pixel and analytics installed on a new Shopify store to measure visits, add-to-carts and purchases."
+       ],
+       "list": [],
+       "links": [
+        "View All Case Studies"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "FAQ",
+   "h2": [
+    "Questions about GA4 and conversion tracking"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "faq",
+     "data": [
+      {
+       "q": "What does a Google Analytics consultant do?",
+       "a": [
+        "A Google Analytics consultant plans, sets up and audits how a website's visits and conversions are measured. In my work that means GA4 and Google Tag Manager setup, conversion tracking for Google Ads and Meta, ecommerce tracking, dashboards and documentation."
+       ]
+      },
+      {
+       "q": "Why don't GA4 and my ad platforms show the same numbers?",
+       "a": [
+        "Each platform uses different attribution models, time windows and tracking methods, so some difference is normal. A clean setup removes gaps caused by broken or duplicate tracking, and I help you decide which figure to use for which decision."
+       ]
+      },
+      {
+       "q": "What is server-side tracking, and do I need it?",
+       "a": [
+        "Server-side tracking sends conversion events from a server you control rather than only from the visitor's browser, which makes them less affected by ad blockers and browser restrictions. It adds hosting cost and maintenance, so it suits businesses whose ad spend depends heavily on conversion data; many smaller sites are fine with Conversions API and enhanced conversions alone."
+       ]
+      },
+      {
+       "q": "Can you track WhatsApp clicks, calls and form submissions?",
+       "a": [
+        "Yes. WhatsApp clicks, call clicks, email clicks and form submissions can all be tracked as conversions in GA4 and sent to Google Ads and Meta."
+       ]
+      },
+      {
+       "q": "Do I need Google Tag Manager?",
+       "a": [
+        "For most sites, yes. Google Tag Manager keeps tracking in one place, makes changes quicker and safer, and avoids hard-coding scripts into the website."
+       ]
+      },
+      {
+       "q": "How do you handle consent and privacy?",
+       "a": [
+        "I can implement consent mode and a consent banner so tracking follows visitors' choices. Which rules apply depends on where your visitors are, so the legal requirements for your business should be confirmed with your own adviser."
+       ]
+      },
+      {
+       "q": "Will tracking capture every conversion?",
+       "a": [
+        "No. Ad blockers, consent choices, browser privacy features and cross-device journeys mean some conversions are never recorded. Good tracking reduces avoidable gaps and makes the data consistent enough to make decisions with."
+       ]
+      },
+      {
+       "q": "What access do you need?",
+       "a": [
+        "I need editor or admin access to GA4 and Google Tag Manager, access to Google Ads and your Meta business portfolio for conversion setup, and website or store admin access if code or plugin changes are needed.",
+        "Works Well With"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": null,
+   "h2": [
+    "Services that rely on good tracking"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Google Ads",
+       "body": [
+        "Campaigns whose bidding learns from the conversions you track."
+       ],
+       "list": []
+      },
+      {
+       "title": "Meta Ads",
+       "body": [
+        "Facebook and Instagram campaigns that depend on Pixel and Conversions API data."
+       ],
+       "list": []
+      },
+      {
+       "title": "Conversion Optimization",
+       "body": [
+        "Funnel analysis that starts with reliable event data."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Work With Me",
+   "h2": [
+    "Ask about a tracking audit"
+   ],
+   "intro": [
+    "Tell me which tools you use, such as GA4, Tag Manager, Google Ads, Meta and your website or store platform, and which numbers you don't trust. I'll reply with what I'd check first."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "What happens next",
+       "body": [],
+       "list": [
+        "I review your current tracking setup and goals.",
+        "We talk through what I found on a call.",
+        "You receive a prioritized plan with scope and next steps."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

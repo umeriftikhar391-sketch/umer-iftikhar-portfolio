@@ -1,0 +1,448 @@
+{
+ "slug": "services_shopify-development",
+ "title": "Shopify Developer: Store Setup, Design & Migration | Umer",
+ "description": "Umer Iftikhar is a freelance Shopify developer in Karachi who builds, customizes and migrates Shopify stores and connects them to your marketing tools.",
+ "hero": {
+  "eyebrow": "Shopify Development",
+  "h1": [
+   "Shopify Developer for Store Builds, Design and Migrations"
+  ],
+  "intro": [
+   "I'm Umer Iftikhar, a freelance Shopify developer based in Karachi, Pakistan. I set up, design and customize Shopify stores, move stores from WordPress and WooCommerce to Shopify, and connect them to the marketing tools you use to sell.",
+   "Because I also run Meta and Google ads, I build stores with ad traffic in mind: clear product pages, simple navigation, a smooth mobile checkout and purchase tracking that ad platforms can use.",
+   "What to expect"
+  ],
+  "bullets": [
+   "A store organized around how your customers shop",
+   "Migrations planned with URL mapping and redirects",
+   "Pixel, GA4 and Merchant Center connected before launch"
+  ],
+  "ctas": [
+   "Discuss Your Shopify Store",
+   "See Shopify Case Studies"
+  ]
+ },
+ "sections": [
+  {
+   "eyebrow": "The Problem",
+   "h2": [
+    "Why Shopify stores lose sales"
+   ],
+   "intro": [
+    "A theme and a product import make a store. They don't make one that sells."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Product pages that leave questions",
+       "body": [
+        "Sizing, delivery, returns and exchanges are unclear, so shoppers hesitate or leave to ask."
+       ],
+       "list": []
+      },
+      {
+       "title": "Risky platform moves",
+       "body": [
+        "Moving from WordPress or WooCommerce without URL mapping and redirects can erase search visibility the old site had earned."
+       ],
+       "list": []
+      },
+      {
+       "title": "Too many apps",
+       "body": [
+        "Apps added over time slow the store down and sometimes conflict with each other or the theme."
+       ],
+       "list": []
+      },
+      {
+       "title": "Purchases reported wrongly",
+       "body": [
+        "Sales aren't sent correctly to Meta, Google and GA4, so ad platforms optimize on incomplete data."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "What I Build",
+   "h2": [
+    "What my Shopify development services include"
+   ],
+   "intro": [
+    "I plan the store around the customer journey and the marketing that will send traffic to it. My Shopify store development and website design work covers four areas."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Shopify store setup services",
+       "body": [
+        "Store configuration, theme setup, payments, shipping, policies and collections, ready for launch."
+       ],
+       "list": []
+      },
+      {
+       "title": "Store design and theme customization",
+       "body": [
+        "A fast theme adapted to your brand, with custom sections built in Liquid where the theme falls short."
+       ],
+       "list": []
+      },
+      {
+       "title": "Shopify migration services",
+       "body": [
+        "Products, customers, orders and content moved from WordPress or WooCommerce, with every important URL mapped and redirected."
+       ],
+       "list": []
+      },
+      {
+       "title": "Marketing integrations",
+       "body": [
+        "Meta Pixel and Conversions API, Google Ads, GA4, Merchant Center and email tools connected to the store."
+       ],
+       "list": []
+      },
+      {
+       "title": "Included in Shopify store development",
+       "body": [
+        "I customize themes and build theme sections; custom Shopify app development isn't part of this service. Running ads, ongoing SEO and conversion testing after launch are separate services."
+       ],
+       "list": [
+        "Store strategy: catalog structure, customer journey and key pages",
+        "Theme selection and Shopify theme customization",
+        "Custom theme sections built in Liquid",
+        "Products, collections and variants such as sizes and colors",
+        "Product page layout with images, sizing, delivery and returns information",
+        "Navigation, search and filtering",
+        "Payment gateway and shipping setup",
+        "Migration from WordPress or WooCommerce, including URL mapping and 301 redirects",
+        "App selection limited to what the store needs",
+        "Tracking: Meta Pixel, Conversions API, GA4 ecommerce events, Google Ads conversions and Merchant Center feed",
+        "Testing the full purchase path on mobile and desktop before launch",
+        "Post-launch support"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Process",
+   "h2": [
+    "How a Shopify project runs"
+   ],
+   "intro": [
+    "For migrations, the URL map is finished before anything moves."
+   ],
+   "items": [
+    {
+     "type": "cta",
+     "data": [
+      "Start With a Store Review"
+     ]
+    },
+    {
+     "type": "steps",
+     "data": [
+      {
+       "n": "01",
+       "title": "Store strategy",
+       "body": "I define the catalog structure, customer journey, key pages and the integrations you need."
+      },
+      {
+       "n": "02",
+       "title": "Design and theme setup",
+       "body": "I adapt a fast theme to your brand and conversion goals, mobile-first."
+      },
+      {
+       "n": "03",
+       "title": "Products and migration",
+       "body": "I import products, customers and orders, and map old URLs to new ones with redirects when migrating."
+      },
+      {
+       "n": "04",
+       "title": "Tracking and integrations",
+       "body": "I connect analytics, ad pixels, product feeds, payment gateways and shipping."
+      },
+      {
+       "n": "05",
+       "title": "Launch and support",
+       "body": "I test every path to purchase, launch, then improve the store based on how shoppers use it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Tools & Platforms",
+   "h2": [
+    "Tools I work in"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Shopify",
+       "body": [
+        "Store setup, themes and customization"
+       ],
+       "list": []
+      },
+      {
+       "title": "Liquid",
+       "body": [
+        "Theme development and custom sections"
+       ],
+       "list": []
+      },
+      {
+       "title": "Shopify Apps",
+       "body": [
+        "Carefully selected integrations"
+       ],
+       "list": []
+      },
+      {
+       "title": "Google Merchant Center",
+       "body": [
+        "Product feeds for Shopping ads"
+       ],
+       "list": []
+      },
+      {
+       "title": "Meta Commerce",
+       "body": [
+        "Catalog and Conversions API"
+       ],
+       "list": []
+      },
+      {
+       "title": "GA4",
+       "body": [
+        "Ecommerce event tracking"
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Who It's For",
+   "h2": [
+    "Shopify projects I take on"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "New stores",
+       "body": [
+        "Brands launching on Shopify that need the store set up, designed and ready for marketing from day one."
+       ],
+       "list": []
+      },
+      {
+       "title": "Platform migrations",
+       "body": [
+        "Stores moving from WordPress or WooCommerce that want to keep their products, customers and search visibility."
+       ],
+       "list": []
+      },
+      {
+       "title": "Shopify store design updates",
+       "body": [
+        "Existing stores that need a clearer structure, a faster theme or product pages that answer shoppers' questions."
+       ],
+       "list": []
+      },
+      {
+       "title": "Stores preparing for ads",
+       "body": [
+        "Stores about to run Meta or Google campaigns that need purchase tracking and product feeds set up correctly first."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Proof",
+   "h2": [
+    "Shopify case studies"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "GulKhan.pk · Truck art ecommerce · Migration",
+       "body": [
+        "A full move from WordPress to Shopify: store, theme and collections built, products and content migrated, URLs mapped with 301 redirects, and indexing monitored after launch."
+       ],
+       "list": []
+      },
+      {
+       "title": "Sputnik · Footwear · Store build",
+       "body": [
+        "A Shopify store with collections organized by style, variants set up for sizes, sizing and policy details on every product, and the purchase path tested on mobile and desktop."
+       ],
+       "list": []
+      },
+      {
+       "title": "Khatkaar · Urdu calligraphy · Store build and ads",
+       "body": [
+        "An art-first Shopify storefront with Meta Pixel tracking product views, add-to-carts and purchases for Meta campaigns."
+       ],
+       "list": []
+      },
+      {
+       "title": "PetsInn · Pet food & supplies · Store build",
+       "body": [
+        "A Shopify store organized by product category and pet type, launched with Meta Pixel and analytics tracking purchases."
+       ],
+       "list": [],
+       "links": [
+        "View All Case Studies"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "FAQ",
+   "h2": [
+    "Questions about hiring a Shopify developer"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "faq",
+     "data": [
+      {
+       "q": "What does a Shopify developer do?",
+       "a": [
+        "A Shopify developer sets up, customizes and maintains Shopify stores. In my work that covers store setup, theme customization, product and collection structure, migrations from other platforms, and connecting the store to analytics, ad platforms and product feeds."
+       ]
+      },
+      {
+       "q": "Can you migrate my store from WordPress or WooCommerce to Shopify?",
+       "a": [
+        "Yes. I migrate products, customers, orders and key content, map each important URL to its new Shopify address with 301 redirects, and monitor indexing after launch to reduce the risk of losing search traffic."
+       ]
+      },
+      {
+       "q": "Do you design custom Shopify themes?",
+       "a": [
+        "I customize fast, well-built themes to your brand and build custom sections in Liquid where needed. For most stores this is quicker to deliver and easier to maintain than a theme built from scratch."
+       ]
+      },
+      {
+       "q": "What do I need to provide?",
+       "a": [
+        "I need your product information and images, brand assets, store policies such as shipping and returns, and decisions on payment and shipping options. For an existing store, I need collaborator or staff access to your Shopify admin."
+       ]
+      },
+      {
+       "q": "Will my store be ready for Meta and Google ads?",
+       "a": [
+        "Yes. Meta Pixel and Conversions API, Google Ads conversion tracking, GA4 ecommerce events and the Merchant Center product feed are set up as part of the build."
+       ]
+      },
+      {
+       "q": "Can you work on an existing Shopify store?",
+       "a": [
+        "Yes. If you need a Shopify expert to improve the store you have rather than start again, I can customize your current theme, restructure collections and product pages, remove apps the store doesn't need, and fix tracking."
+       ]
+      },
+      {
+       "q": "How long does a Shopify store build take?",
+       "a": [
+        "It depends on the size of the catalog, how much the theme needs customizing, whether a migration is involved and how ready your product content is. I give you a timeline in the proposal once the scope is clear."
+       ]
+      },
+      {
+       "q": "Do you help after the store launches?",
+       "a": [
+        "Yes. I offer ongoing Shopify support after launch, and if you need it, conversion optimization and performance marketing to grow sales; each is agreed separately.",
+        "Works Well With"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": null,
+   "h2": [
+    "Services that help your store sell"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Meta Ads",
+       "body": [
+        "Facebook and Instagram campaigns that send shoppers to the store."
+       ],
+       "list": []
+      },
+      {
+       "title": "Google Ads",
+       "body": [
+        "Shopping and Performance Max campaigns built from your product feed."
+       ],
+       "list": []
+      },
+      {
+       "title": "Conversion Optimization",
+       "body": [
+        "Improving product pages, cart and checkout once the store has traffic."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Work With Me",
+   "h2": [
+    "Tell me about your Shopify store"
+   ],
+   "intro": [
+    "Share your store link or current platform, roughly how many products you sell, and what you want to launch or change. I'll reply with questions and a suggested approach."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "What happens next",
+       "body": [],
+       "list": [
+        "I review your current store or platform and goals.",
+        "We talk through the project on a call.",
+        "You receive a proposal with scope and next steps."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

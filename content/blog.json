@@ -1,0 +1,74 @@
+{
+ "slug": "blog",
+ "title": "Blog & Insights | Umer Iftikhar",
+ "description": "Practical insights on performance marketing, SEO, websites, ecommerce and analytics from Umer Iftikhar.",
+ "hero": {
+  "eyebrow": "Insights & Ideas",
+  "h1": [
+   "Marketing, websites and growth."
+  ],
+  "intro": [
+   "Practical ideas, clear explanations and lessons for building better digital businesses."
+  ],
+  "bullets": [],
+  "ctas": [
+   "Insights",
+   "October 28, 2026",
+   "Tracking"
+  ]
+ },
+ "sections": [
+  {
+   "eyebrow": null,
+   "h2": [
+    "Conversion Tracking Setup: What to Track Before Running Ads"
+   ],
+   "intro": [
+    "Before running ads, track the actions that show real business value, not just interest. For most businesses, that means successful form submissions, confirmed bookings, purchases with accurate order value and, where your systems allow it, qualified leads. Track clicks, form start"
+   ],
+   "items": [
+    {
+     "type": "list",
+     "data": [
+      "Conversion Tracking"
+     ]
+    },
+    {
+     "type": "chips",
+     "data": [
+      "Read More →",
+      "Insights",
+      "October 25, 2026",
+      "Meta Ads"
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": null,
+   "h2": [
+    "Why Your Facebook Ads Get Clicks but No Leads"
+   ],
+   "intro": [
+    "When Facebook ads get clicks but no leads, the problem is usually something that happens after the click. The page may load slowly or fail to load. The offer may not match the ad. The form may put people off, tracking may misreport submissions, or the campaign may be optimizing f"
+   ],
+   "items": [
+    {
+     "type": "list",
+     "data": [
+      "Conversion Tracking",
+      "Facebook Ads",
+      "Landing Pages",
+      "Lead Generation"
+     ]
+    },
+    {
+     "type": "chips",
+     "data": [
+      "Read More →"
+     ]
+    }
+   ]
+  }
+ ]
+}

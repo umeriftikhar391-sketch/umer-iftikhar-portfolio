@@ -1,0 +1,411 @@
+{
+ "slug": "services_ai-automation",
+ "title": "AI Automation Services for Business Workflows | Umer",
+ "description": "AI automation services from Umer Iftikhar in Karachi: lead routing, follow-up workflows, CRM integrations and reporting built with n8n, Make and Zapier.",
+ "hero": {
+  "eyebrow": "AI & Workflow Automation",
+  "h1": [
+   "AI Automation Services for Leads, Workflows and Reporting"
+  ],
+  "intro": [
+   "I'm Umer Iftikhar, a performance marketing and automation specialist based in Karachi, Pakistan. My AI automation services connect the tools you already use, so leads are routed and followed up, customer data moves between systems without copying, and recurring reports put themselves together.",
+   "Not every task needs AI. Most business automation is rule-based: when a form is submitted, run these steps. I add AI only where it does something useful, such as sorting or summarizing an inquiry, and I tell you which parts of a workflow use it.",
+   "What to expect"
+  ],
+  "bullets": [
+   "Your current workflow mapped before anything is built",
+   "Automations built in your own accounts",
+   "Documentation and a handover to your team"
+  ],
+  "ctas": [
+   "Discuss a Workflow",
+   "See Related Work"
+  ]
+ },
+ "sections": [
+  {
+   "eyebrow": "The Problem",
+   "h2": [
+    "Where manual work slows a business down"
+   ],
+   "intro": [
+    "The same tasks repeat every day, and each one takes time away from customers."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Slow lead response",
+       "body": [
+        "Inquiries sit in an inbox or a form tool for hours, and by the time someone replies, the prospect may have contacted a competitor."
+       ],
+       "list": []
+      },
+      {
+       "title": "Manual data entry",
+       "body": [
+        "Leads, orders and customer details are copied between forms, spreadsheets and CRMs by hand, with mistakes along the way."
+       ],
+       "list": []
+      },
+      {
+       "title": "Follow-up that depends on memory",
+       "body": [
+        "Whether a lead gets a second message depends on someone remembering to send it."
+       ],
+       "list": []
+      },
+      {
+       "title": "Reports that take hours",
+       "body": [
+        "Pulling numbers from ad platforms and analytics into a weekly report is manual work that comes round every week."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "What I Build",
+   "h2": [
+    "What my AI automation services include"
+   ],
+   "intro": [
+    "I map how work moves through your business today, find the repetitive steps that cost the most time, and replace them with workflows that run in the background. As an AI automation consultant, I'll also tell you when a task isn't worth automating."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Lead capture and routing",
+       "body": [
+        "New leads from forms, ads and messages are logged, tagged and sent to the right person or CRM, with follow-up triggered automatically."
+       ],
+       "list": []
+      },
+      {
+       "title": "Workflow automation services",
+       "body": [
+        "Forms, spreadsheets, CRMs, email and messaging apps connected so data moves between them without copying and pasting."
+       ],
+       "list": []
+      },
+      {
+       "title": "Reporting automation",
+       "body": [
+        "Ad platform and analytics data pulled into a dashboard or summary on a schedule, instead of manual exports."
+       ],
+       "list": []
+      },
+      {
+       "title": "AI steps where they help",
+       "body": [
+        "Language-model steps that classify, summarize or draft text inside a workflow, with human review wherever accuracy matters."
+       ],
+       "list": []
+      },
+      {
+       "title": "Included in automation projects",
+       "body": [
+        "I build in n8n, Make or Zapier depending on your tools, data volume and whether you prefer a self-hosted option. n8n automation services suit businesses that want more control over hosting and complex logic."
+       ],
+       "list": [
+        "Workflow audit of how leads, customers and data move today",
+        "Opportunity mapping, prioritized by time saved",
+        "Lead routing, notifications and follow-up sequences",
+        "CRM integrations and data syncing between tools",
+        "Order and inquiry notifications for your team",
+        "Scheduled reporting into Looker Studio or Google Sheets",
+        "AI classification and summarization steps using the OpenAI or Claude APIs",
+        "Testing with real scenarios and edge cases",
+        "Documentation, team handover and monitoring"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Process",
+   "h2": [
+    "How an automation project runs"
+   ],
+   "intro": [
+    "Nothing is built until we agree what the workflow should do and how we'll know it's working."
+   ],
+   "items": [
+    {
+     "type": "cta",
+     "data": [
+      "Start With a Workflow Review"
+     ]
+    },
+    {
+     "type": "steps",
+     "data": [
+      {
+       "n": "01",
+       "title": "Workflow audit",
+       "body": "I document how leads, customers and data move through your business today and where time is lost."
+      },
+      {
+       "n": "02",
+       "title": "Opportunity mapping",
+       "body": "I list the automations worth building, in order of time saved and how much each affects customers."
+      },
+      {
+       "n": "03",
+       "title": "Build and integrate",
+       "body": "I build the workflows and any AI steps, connected to the tools you already use."
+      },
+      {
+       "n": "04",
+       "title": "Test and refine",
+       "body": "I run real scenarios, handle edge cases and, where AI is involved, check outputs for accuracy and tone."
+      },
+      {
+       "n": "05",
+       "title": "Handover and support",
+       "body": "I document each workflow, walk your team through it and set up alerts for failed runs."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Tools & Platforms",
+   "h2": [
+    "Tools I work in"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Make / Zapier",
+       "body": [
+        "No-code workflow automation"
+       ],
+       "list": []
+      },
+      {
+       "title": "n8n",
+       "body": [
+        "Flexible, self-hostable automation"
+       ],
+       "list": []
+      },
+      {
+       "title": "OpenAI / Claude APIs",
+       "body": [
+        "Language-model steps inside workflows"
+       ],
+       "list": []
+      },
+      {
+       "title": "Google Sheets & CRMs",
+       "body": [
+        "Lead and data management"
+       ],
+       "list": []
+      },
+      {
+       "title": "Looker Studio",
+       "body": [
+        "Reporting dashboards"
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "The Difference",
+   "h2": [
+    "What business process automation changes day to day"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Faster first response",
+       "body": [
+        "Every lead gets an acknowledgment and reaches the right person as soon as it arrives, not when someone checks the inbox."
+       ],
+       "list": []
+      },
+      {
+       "title": "Time back for your team",
+       "body": [
+        "Repetitive admin runs in the background, leaving more time for sales and service."
+       ],
+       "list": []
+      },
+      {
+       "title": "Consistent follow-up",
+       "body": [
+        "Every lead gets the same follow-up sequence, whoever is working that day."
+       ],
+       "list": []
+      },
+      {
+       "title": "Fewer copying errors",
+       "body": [
+        "Data moves between tools automatically instead of being retyped."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Proof",
+   "h2": [
+    "Related work"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Building Block Junior & High · Education · Lead capture",
+       "body": [
+        "Lead forms and messaging configured so admission inquiries from Meta campaigns reached the school quickly during a short admission season."
+       ],
+       "list": [],
+       "links": [
+        "View All Case Studies"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "FAQ",
+   "h2": [
+    "Questions about AI and workflow automation"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "faq",
+     "data": [
+      {
+       "q": "What can be automated in a small business?",
+       "a": [
+        "Most repetitive, rule-based tasks can be automated: capturing and routing leads, follow-up messages, CRM updates, order and inquiry notifications, data syncing between tools and scheduled reports. Tasks that need judgment can sometimes be partly automated, with a person approving the final step."
+       ]
+      },
+      {
+       "q": "What is the difference between workflow automation and AI automation?",
+       "a": [
+        "Workflow automation follows fixed rules: when something happens, it runs a set of steps. AI automation adds a language model to a step, for example to sort an inquiry by topic or summarize a message. Many useful automations need no AI at all, and I only add it where it helps."
+       ]
+      },
+      {
+       "q": "Which tools do you use?",
+       "a": [
+        "I build in n8n, Make or Zapier, connected to tools such as Google Sheets, CRMs, email and Looker Studio, and use the OpenAI or Claude APIs for AI steps. I choose based on the tools you already use, how much data runs through the workflow and whether you want a self-hosted option."
+       ]
+      },
+      {
+       "q": "Do I need technical knowledge to use the automations?",
+       "a": [
+        "No. The automations run in the background. I document each one and walk your team through what it does and what to do if something needs attention."
+       ]
+      },
+      {
+       "q": "Is my customer data secure?",
+       "a": [
+        "Automations run in your own accounts and follow the permissions of the tools involved. Data is only passed to services that need it for the workflow, and I tell you which external services, including any AI provider, will receive it."
+       ]
+      },
+      {
+       "q": "Will automation replace my team?",
+       "a": [
+        "No. Automation removes repetitive admin so your team spends more time on sales, service and decisions that need a person."
+       ]
+      },
+      {
+       "q": "What happens if an automation stops working?",
+       "a": [
+        "I set up alerts for failed runs and document each workflow so problems can be traced. Ongoing monitoring and fixes after handover are agreed as part of the project.",
+        "Works Well With"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": null,
+   "h2": [
+    "Services that connect with your automations"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Analytics & Tracking",
+       "body": [
+        "Clean event data before you automate reporting on it."
+       ],
+       "list": []
+      },
+      {
+       "title": "Meta Ads",
+       "body": [
+        "Lead campaigns that feed straight into your follow-up workflows."
+       ],
+       "list": []
+      },
+      {
+       "title": "Website Development",
+       "body": [
+        "Forms and inquiry flows built to connect to your systems."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Work With Me",
+   "h2": [
+    "Tell me which task you want to automate"
+   ],
+   "intro": [
+    "Describe the process: where the information starts, which tools it passes through, and who handles it today. I'll reply with how I'd approach it and what access I'd need."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "What happens next",
+       "body": [],
+       "list": [
+        "I review your current process and tools.",
+        "We talk through what could be automated on a call.",
+        "You receive a prioritized plan with scope and next steps."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

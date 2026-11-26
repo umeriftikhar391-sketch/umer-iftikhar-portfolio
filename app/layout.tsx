@@ -1,98 +1,55 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import Script from "next/script";
 import "./globals.css";
-
-import SmoothScroll from "@/components/SmoothScroll";
-import Background from "@/components/Background";
-import Navbar from "@/components/Navbar";
+import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
-import CustomCursor from "@/components/CustomCursor";
-import AssistantWidget from "@/components/AssistantWidget";
-import Analytics from "@/components/analytics/Analytics";
-import JsonLd from "@/components/seo/JsonLd";
-import { siteConfig, GTM_ID } from "@/lib/site";
-import { personSchema, professionalServiceSchema, websiteSchema } from "@/lib/schema";
+import MobileBar from "@/components/MobileBar";
+import Motion from "@/components/Motion";
+import { SITE } from "@/lib/site";
+import { JsonLd, businessSchema, personSchema, websiteSchema } from "@/lib/schema";
 
-const interTight = localFont({
-  src: "./fonts/inter-tight-latin-variable.woff2",
-  weight: "100 900",
-  display: "swap",
-  variable: "--font-inter-tight",
-});
+// Self-hosted (no Google Fonts request at build or runtime), same file as the current site.
+const inter = localFont({ src: "./fonts/inter-tight-latin-variable.woff2", variable: "--font-inter-tight", display: "swap", weight: "100 900" });
 
-export const revalidate = 3600;
+const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "GTM-59B86S87"; // same container as the live site
+const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID || ""; // optional; leave empty if the Pixel runs inside GTM
+// "lazyOnload" loads GTM (and the Pixel/Clarity/Bing tags inside it) after the page has loaded: much better
+// mobile performance, but visitors who leave within ~1-2s may not record a pageview.
+// Set NEXT_PUBLIC_GTM_STRATEGY=afterInteractive to load it immediately, as the current site does.
+const GTM_STRATEGY = process.env.NEXT_PUBLIC_GTM_STRATEGY === "afterInteractive" ? "afterInteractive" : "lazyOnload";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteConfig.url),
-  title: {
-    default: siteConfig.title,
-    template: `%s | ${siteConfig.name}`,
-  },
-  description: siteConfig.description,
-  authors: [{ name: siteConfig.name, url: siteConfig.url }],
-  creator: siteConfig.name,
-  openGraph: {
-    type: "website",
-    locale: "en_US",
-    url: "/",
-    siteName: siteConfig.name,
-    title: siteConfig.title,
-    description: siteConfig.description,
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: siteConfig.title,
-    description: siteConfig.description,
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
-  },
-  formatDetection: { telephone: false },
+  metadataBase: new URL(SITE.url),
+  title: { default: "Umer Iftikhar | Performance Marketing Specialist & Web Developer", template: "%s" },
+  description: "Performance marketing specialist and web developer helping brands grow revenue with Meta Ads, Google Ads, SEO, Shopify, analytics and conversion-focused websites.",
+  icons: { icon: [{ url: "/favicon.svg", type: "image/svg+xml" }, { url: "/favicon.ico", sizes: "32x32" }], apple: "/apple-icon.png" },
+  openGraph: { type: "website", siteName: SITE.name, locale: "en_US" },
+  twitter: { card: "summary_large_image" },
+  robots: { index: true, follow: true },
 };
 
-export const viewport: Viewport = {
-  themeColor: "#ffffff",
-  colorScheme: "light",
-};
+export const viewport: Viewport = { themeColor: "#f5f2ec", width: "device-width", initialScale: 1 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={interTight.variable}>
-      <body className="bg-white font-sans text-ink">
-        {/* Google Tag Manager (noscript) */}
+    <html lang="en" className={inter.variable}>
+      <head>
+        <Script id="gtm" strategy={GTM_STRATEGY}>{`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`}</Script>
+        {META_PIXEL_ID && (
+          <Script id="meta-pixel" strategy={GTM_STRATEGY}>{`!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','${META_PIXEL_ID}');fbq('track','PageView');`}</Script>
+        )}
+      </head>
+      <body>
         <noscript>
-          <iframe
-            src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
-            height="0"
-            width="0"
-            style={{ display: "none", visibility: "hidden" }}
-          />
+          <iframe src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`} height="0" width="0" style={{ display: "none", visibility: "hidden" }} title="GTM" />
         </noscript>
-
-        <a
-          href="#main"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[10000] focus:rounded-xl focus:bg-ink focus:px-4 focus:py-2 focus:text-white"
-        >
-          Skip to content
-        </a>
-
-        <JsonLd data={[personSchema(), professionalServiceSchema(), websiteSchema()]} />
-        <Analytics />
-        <Background />
-        <SmoothScroll />
-        <CustomCursor />
-
-        <div className="relative z-10">
-          <Navbar />
-          <main id="main" className="relative min-h-screen text-ink">
-            {children}
-          </main>
-          <Footer />
-        </div>
-
-        <AssistantWidget />
+        <JsonLd data={[personSchema(), businessSchema(), websiteSchema()]} />
+        <Nav />
+        <main id="main">{children}</main>
+        <Footer />
+        <MobileBar />
+        <Motion />
       </body>
     </html>
   );

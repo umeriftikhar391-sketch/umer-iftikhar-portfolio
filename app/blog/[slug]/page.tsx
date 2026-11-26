@@ -1,70 +1,109 @@
-import BlogImage from '@/components/blog/BlogImage';
-import Link from 'next/link';
-import { connection } from 'next/server';
-import { notFound } from 'next/navigation';
-import { getPost, getPosts } from '@/lib/wordpress/api';
-import { plainText } from '@/lib/wordpress/html';
-import { absoluteUrl, siteConfig } from '@/lib/site';
-import { buildMetadata } from '@/lib/seo';
-import Breadcrumbs from '@/components/ui/Breadcrumbs';
-import JsonLd from '@/components/seo/JsonLd';
-import BlogCard, { formatDate } from '@/components/blog/BlogCard';
-import CtaSection from '@/components/sections/CtaSection';
-import { services } from '@/lib/service-directory';
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { connection } from "next/server";
+import CtaBand from "@/components/CtaBand";
+import PostCard from "@/components/blog/PostCard";
+import Carousel from "@/components/Carousel";
+import { BookButton, Breadcrumbs, WhatsAppButton } from "@/components/ui";
+import { getPost, getPosts } from "@/lib/wordpress/api";
+import { plainText } from "@/lib/wordpress/html";
+import { authorName, fmtDate } from "@/lib/blog";
+import { SERVICES, SITE } from "@/lib/site";
+import { JsonLd, breadcrumbs } from "@/lib/schema";
 
-export async function generateMetadata({ params }: PageProps<'/blog/[slug]'>) {
+type P = { params: Promise<{ slug: string }> };
+
+export async function generateMetadata({ params }: P): Promise<Metadata> {
   await connection();
   const post = await getPost((await params).slug);
-  if (!post) return { title: 'Article not found', robots: { index: false, follow: true } };
+  if (!post) return { title: "Article not found", robots: { index: false, follow: true } };
   const path = `/blog/${post.slug}`;
-  const base = buildMetadata({ title: post.seo.title, description: post.seo.description, path, type: 'article', absoluteTitle: true });
-  const images = post.image ? [{ url: post.image.url, alt: post.image.alt, width: post.image.width, height: post.image.height }] : [{ url: absoluteUrl('/opengraph-image'), width: 1200, height: 630, alt: `${siteConfig.name} — Blog & Insights` }];
-  return { ...base,
-    authors: post.author ? [{ name: post.author }] : undefined,
-    openGraph: { ...base.openGraph, type: 'article' as const, title: post.seo.socialTitle, description: post.seo.socialDescription, images, publishedTime: post.published || undefined, modifiedTime: post.modified, authors: post.author ? [post.author] : undefined },
-    twitter: { ...base.twitter, images, title: post.seo.socialTitle, description: post.seo.socialDescription },
+  const images = post.image ? [{ url: post.image.url, alt: post.image.alt, width: post.image.width, height: post.image.height }] : undefined;
+  return {
+    title: post.seo.title,
+    description: post.seo.description,
+    alternates: { canonical: path },
+    authors: [{ name: authorName(post.author), url: `${SITE.url}/about` }],
+    openGraph: { type: "article", url: path, title: post.seo.socialTitle, description: post.seo.socialDescription, images, publishedTime: post.published || undefined, modifiedTime: post.modified, authors: [authorName(post.author)] },
+    twitter: { card: "summary_large_image", title: post.seo.socialTitle, description: post.seo.socialDescription, images },
   };
 }
 
-export default async function ArticlePage({ params }: PageProps<'/blog/[slug]'>) {
+const KEYWORDS: Record<string, string[]> = {
+  "meta-ads": ["meta", "facebook", "instagram"], "google-ads": ["google ads", "ppc", "shopping ads"],
+  seo: ["seo", "search engine"], "web-development": ["website", "wordpress", "next.js"],
+  "shopify-development": ["shopify", "ecommerce", "store"], "ai-automation": ["automation", "workflow", "ai "],
+  "analytics-tracking": ["analytics", "ga4", "tracking"], "conversion-optimization": ["conversion", "cro", "landing page"],
+};
+
+export default async function Article({ params }: P) {
   await connection();
   const post = await getPost((await params).slug);
   if (!post) notFound();
-  let related: Awaited<ReturnType<typeof getPosts>>['posts'] = [];
-  try { related = (await getPosts({ category: post.categories[0]?.id, exclude: post.id, perPage: 3 })).posts; }
-  catch { /* An optional related-post request must not hide the article. */ }
-  const subjects = `${post.title} ${post.categories.map(t => t.name).join(' ')} ${post.tags.map(t => t.name).join(' ')}`.toLowerCase();
-  const relevant = services.filter(service => {
-    const keywords: Record<string, string[]> = {
-      'meta-ads': ['meta', 'facebook', 'instagram'], 'google-ads': ['google ads', 'ppc', 'shopping ads'],
-      seo: ['seo', 'search engine'], 'web-development': ['website', 'wordpress', 'next.js'],
-      'shopify-development': ['shopify', 'ecommerce', 'store'], 'ai-automation': ['automation', 'workflow', 'ai '],
-      'analytics-tracking': ['analytics', 'ga4', 'tracking'], 'conversion-optimization': ['conversion', 'cro', 'landing page'],
-    };
-    return keywords[service.slug].some(word => subjects.includes(word));
-  }).slice(0, 3);
+  let related: Awaited<ReturnType<typeof getPosts>>["posts"] = [];
+  try { related = (await getPosts({ category: post.categories[0]?.id, exclude: post.id, perPage: 3 })).posts; } catch { /* optional */ }
+  const subject = `${post.title} ${post.categories.map((t) => t.name).join(" ")} ${post.tags.map((t) => t.name).join(" ")}`.toLowerCase();
+  const relevant = SERVICES.filter((s) => KEYWORDS[s.slug].some((w) => subject.includes(w))).slice(0, 3);
   const path = `/blog/${post.slug}`;
-  const schema = {
-    '@context': 'https://schema.org', '@type': 'BlogPosting', '@id': absoluteUrl(`${path}#article`),
-    mainEntityOfPage: absoluteUrl(path), url: absoluteUrl(path), headline: post.title, description: post.seo.description,
-    datePublished: post.published || undefined, dateModified: post.modified,
-    author: post.author ? { '@type': 'Person', name: post.author } : undefined, publisher: { '@id': `${siteConfig.url}/#person` },
-    image: post.image?.url, inLanguage: 'en', articleSection: post.categories.map(t => plainText(t.name)),
-  };
-  return <>
-    <JsonLd data={schema} />
-    <article className="mx-auto max-w-4xl px-5 pb-20 pt-36 sm:px-6 sm:pt-44">
-      <Breadcrumbs items={[{ name: 'Blog', path: '/blog' }, { name: post.title, path }]} />
-      <div className="mt-8 flex flex-wrap gap-3 text-sm text-brand-hover">{post.categories.map(t => <Link className="hover:underline" key={t.id} href={`/blog/category/${t.slug}`}>{plainText(t.name)}</Link>)}</div>
-      <h1 className="mt-6 break-words text-balance text-[clamp(2.25rem,5.5vw,3.75rem)] font-bold leading-[1.08] tracking-[-0.03em] text-ink">{post.title}</h1>
-      {post.excerpt && <p className="mt-8 text-xl leading-9 text-body">{post.excerpt}</p>}
-      <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-body">{post.author && <span>By {post.author}</span>}{post.published && <span>Published <time dateTime={post.published}>{formatDate(post.published)}</time></span>}{post.modified && post.modified !== post.published && <span>Updated <time dateTime={post.modified}>{formatDate(post.modified)}</time></span>}</div>
-      {post.image && <BlogImage className="mt-10 h-auto w-full rounded-2xl border border-line shadow-card" src={post.image.url} width={post.image.width} height={post.image.height} alt={post.image.alt} sizes="(max-width: 896px) 100vw, 896px" priority />}
-      <div className="blog-prose mt-12" dangerouslySetInnerHTML={{ __html: post.html }} />
-      {post.tags.length > 0 && <nav aria-label="Article tags" className="mt-12 flex flex-wrap gap-3 border-t border-line pt-8">{post.tags.map(t => <Link className="inline-flex min-h-11 items-center rounded-full bg-blush px-4 text-sm font-medium text-body hover:text-brand-hover" key={t.id} href={`/blog/tag/${t.slug}`}>{plainText(t.name)}</Link>)}</nav>}
-      {relevant.length > 0 && <aside className="mt-12 rounded-2xl border border-rose bg-blush p-7"><h2 className="text-2xl font-bold tracking-tight text-ink">Put these ideas into practice</h2><p className="mt-4 text-body">Explore services related to this article.</p><ul className="mt-5 space-y-3">{relevant.map(s => <li key={s.slug}><Link className="font-medium text-brand-hover underline underline-offset-4 hover:text-ink" href={`/services/${s.slug}`}>{s.name} →</Link></li>)}</ul></aside>}
-    </article>
-    {related.length > 0 && <section aria-labelledby="related-heading" className="mx-auto max-w-7xl px-5 py-16 sm:px-6"><h2 id="related-heading" className="mb-8 text-3xl font-bold tracking-tight text-ink">Related articles</h2><div className="grid gap-6 md:grid-cols-3">{related.map(p => <BlogCard post={p} key={p.id} />)}</div></section>}
-    <CtaSection source={`blog-${post.slug}`} defaultService={relevant[0]?.name} eyebrow="Work With Me" title={relevant.length ? `Need help with ${relevant[0].name.toLowerCase()}?` : 'Turn ideas into your next project.'} intro="Tell me about your business, your goals and what you want to improve. I'll reply with the opportunities I see." />
-  </>;
+  const author = authorName(post.author);
+  return (
+    <>
+      <JsonLd
+        data={[
+          {
+            "@type": "BlogPosting", "@id": `${SITE.url}${path}#article`, headline: post.title, description: post.seo.description,
+            url: `${SITE.url}${path}`, mainEntityOfPage: `${SITE.url}${path}`, datePublished: post.published || undefined, dateModified: post.modified,
+            author: author === SITE.name ? { "@id": `${SITE.url}/#person` } : { "@type": "Person", name: author },
+            publisher: { "@id": `${SITE.url}/#person` }, image: post.image?.url, inLanguage: "en",
+            articleSection: post.categories.map((t) => plainText(t.name)), keywords: post.tags.map((t) => plainText(t.name)).join(", ") || undefined,
+          },
+          breadcrumbs([{ name: "Blog", path: "/blog" }, { name: post.title, path }]),
+        ]}
+      />
+      <div className="wrap grid gap-12 pb-16 pt-28 md:pt-36 lg:grid-cols-12">
+        <article className="lg:col-span-8">
+          <Breadcrumbs items={[{ name: "Blog", path: "/blog" }, ...(post.categories[0] ? [{ name: plainText(post.categories[0].name), path: `/blog/category/${post.categories[0].slug}` }] : []), { name: post.title }]} />
+          <h1 className="text-balance text-[clamp(2.1rem,5vw,3.5rem)] font-bold leading-[1.03] tracking-[-0.035em]">{post.title}</h1>
+          {post.excerpt && <p className="lede mt-5">{post.excerpt}</p>}
+          <p className="label mt-5">
+            By {author}
+            {post.published && <> · Published <time dateTime={post.published}>{fmtDate(post.published)}</time></>}
+            {post.modified && post.modified !== post.published && <> · Updated <time dateTime={post.modified}>{fmtDate(post.modified)}</time></>}
+          </p>
+          {post.image && <Image src={post.image.url} alt={post.image.alt} width={post.image.width} height={post.image.height} priority sizes="(max-width: 1024px) 100vw, 760px" className="mt-8 h-auto w-full rounded-[22px]" />}
+          <div className="article mt-10" dangerouslySetInnerHTML={{ __html: post.html }} />
+          {post.tags.length > 0 && (
+            <nav aria-label="Article tags" className="mt-10 flex flex-wrap gap-2 border-t border-line pt-6">
+              {post.tags.map((t) => <Link key={t.id} href={`/blog/tag/${t.slug}`} className="chip hover:bg-ink hover:text-paper">{plainText(t.name)}</Link>)}
+            </nav>
+          )}
+        </article>
+        <aside className="lg:col-span-4">
+          <div className="card space-y-4 p-6 lg:sticky lg:top-28">
+            <span className="eyebrow">Need this fixed?</span>
+            <p className="text-xl font-semibold leading-tight tracking-tight">I set up tracking and run Meta and Google Ads for brands in Pakistan and abroad.</p>
+            <BookButton loc="blog_sidebar" className="w-full" size="btn-sm" />
+            <WhatsAppButton loc="blog_sidebar" className="btn-ghost w-full" size="btn-sm" />
+            {relevant.length > 0 && (
+              <div className="border-t border-line pt-4">
+                <p className="text-sm font-semibold">Related services</p>
+                <ul className="mt-2 space-y-1.5">{relevant.map((s) => <li key={s.slug}><Link className="text-sm text-brand-ink underline underline-offset-4" href={`/services/${s.slug}`}>{s.name} →</Link></li>)}</ul>
+              </div>
+            )}
+          </div>
+        </aside>
+      </div>
+      {related.length > 0 && (
+        <section aria-labelledby="related-heading" className="bg-paper-2/70 py-14">
+          <div className="wrap">
+            <h2 id="related-heading" className="h-sec mb-8">Related articles</h2>
+            <Carousel label="Related articles">{related.map((p) => <PostCard key={p.id} post={p} heading="h3" />)}</Carousel>
+          </div>
+        </section>
+      )}
+      <CtaBand loc={`blog_${post.slug}`} title={relevant[0] ? `Need help with ${relevant[0].name.toLowerCase()}?` : undefined} />
+    </>
+  );
 }

@@ -1,26 +1,19 @@
+import type { MetadataRoute } from "next";
 import { connection } from "next/server";
 import { getSitemapPosts } from "@/lib/wordpress/api";
-import type { MetadataRoute } from "next";
-import { absoluteUrl } from "@/lib/site";
-import { services } from "@/lib/services";
-import { caseStudies } from "@/lib/case-studies";
+import { SERVICES, SITE, WORK } from "@/lib/site";
 import contentDates from "@/lib/content-dates.json";
 
+// Same URL set as the previous site; blog posts come live from WordPress.
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   await connection();
-  const paths = ["/", "/services", ...services.map(s => `/services/${s.slug}`),
-    "/case-studies", ...caseStudies.map(c => `/case-studies/${c.slug}`), "/about", "/contact", "/tools/roas-calculator"];
-  const existing = paths.map(path => ({
-    url: absoluteUrl(path),
-    lastModified: (contentDates as Record<string, string>)[path],
-  }));
+  const paths = ["/", "/services", ...SERVICES.map((s) => `/services/${s.slug}`), "/case-studies", ...WORK.map((w) => `/case-studies/${w.slug}`), "/about", "/contact", "/tools/roas-calculator"];
+  const existing = paths.map((p) => ({ url: `${SITE.url}${p === "/" ? "" : p}`, lastModified: (contentDates as Record<string, string>)[p] }));
   try {
     const posts = await getSitemapPosts();
-    return [...existing, { url: absoluteUrl("/blog") }, ...posts.map(post => ({
-      url: absoluteUrl(`/blog/${post.slug}`), lastModified: post.modified || post.published || undefined,
-    }))];
+    return [...existing, { url: `${SITE.url}/blog` }, ...posts.map((post) => ({ url: `${SITE.url}/blog/${post.slug}`, lastModified: post.modified || post.published || undefined }))];
   } catch {
     console.error("WordPress sitemap request failed; retaining portfolio entries.");
-    return [...existing, { url: absoluteUrl("/blog") }];
+    return [...existing, { url: `${SITE.url}/blog` }];
   }
 }

@@ -1,0 +1,476 @@
+{
+ "slug": "services_seo",
+ "title": "SEO Services: Technical, On-Page & Local SEO | Umer Iftikhar",
+ "description": "SEO services from Umer Iftikhar, an SEO consultant in Karachi: technical SEO, on-page optimization, local SEO and ecommerce SEO for WordPress and Shopify.",
+ "hero": {
+  "eyebrow": "Search Engine Optimization",
+  "h1": [
+   "SEO Services for Technical, On-Page and Local SEO"
+  ],
+  "intro": [
+   "I'm Umer Iftikhar, an independent SEO consultant based in Karachi, Pakistan. My SEO services help business websites and online stores get found in search: I fix technical problems, map keywords to the right pages, improve on-page content and set up local SEO for businesses that serve a specific area.",
+   "I work on WordPress and Shopify sites for clients in Pakistan and abroad, and I handle every project myself. Rankings depend on competition, site history and content, so I don't promise positions. I explain what I'll change and how we'll track the effect.",
+   "What to expect"
+  ],
+  "bullets": [
+   "A prioritized list of technical and on-page fixes",
+   "Keywords mapped to specific pages",
+   "Progress tracked in Search Console and GA4"
+  ],
+  "ctas": [
+   "Request an SEO Audit",
+   "See SEO Case Studies"
+  ]
+ },
+ "sections": [
+  {
+   "eyebrow": "The Problem",
+   "h2": [
+    "Why websites struggle to get found"
+   ],
+   "intro": [
+    "Most sites don't have one big SEO problem. They have several small ones that add up."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Pages that target nothing",
+       "body": [
+        "Service and product pages aren't built around the searches customers use, so they compete with each other or with nothing at all."
+       ],
+       "list": []
+      },
+      {
+       "title": "Technical issues in the way",
+       "body": [
+        "Crawl errors, slow pages, duplicate URLs, wrong canonicals and missing structured data make a site harder for search engines to index and understand."
+       ],
+       "list": []
+      },
+      {
+       "title": "Content without a plan",
+       "body": [
+        "Posts are published without keyword research or intent mapping, so they attract little relevant traffic and few inquiries."
+       ],
+       "list": []
+      },
+      {
+       "title": "Answers buried in the page",
+       "body": [
+        "What you offer, where and for whom is hard to find in the copy, which makes pages less useful to searchers and harder for search engines and AI tools to summarize."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "What I Do",
+   "h2": [
+    "What my SEO services include"
+   ],
+   "intro": [
+    "Every page on your site should have a clear job: a topic to cover, a search to satisfy and a next step for the visitor. As an SEO expert working on your site directly, I organize the work into four areas."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Technical SEO services",
+       "body": [
+        "Crawlability, indexation, site speed, Core Web Vitals, canonicals, redirects, sitemaps and structured data, checked and fixed in priority order."
+       ],
+       "list": []
+      },
+      {
+       "title": "Keyword and intent mapping",
+       "body": [
+        "Keyword research grouped by intent and mapped to pages, so each URL targets a clear opportunity and pages don't compete with each other."
+       ],
+       "list": []
+      },
+      {
+       "title": "On-page SEO services",
+       "body": [
+        "Titles, meta descriptions, headings, internal links and content structure improved so pages answer the search and lead to an inquiry or sale."
+       ],
+       "list": []
+      },
+      {
+       "title": "Local and ecommerce SEO",
+       "body": [
+        "Google Business Profile, local landing pages and citations for local businesses; product and collection page optimization for online stores."
+       ],
+       "list": []
+      },
+      {
+       "title": "Included in SEO projects",
+       "body": [
+        "On links, I focus on earning them through useful content, digital PR opportunities and partnerships, and I don't use link schemes that put a site at risk."
+       ],
+       "list": [
+        "SEO audit: technical crawl, content inventory, backlink review and competitor gap analysis",
+        "Keyword research and keyword-to-page mapping",
+        "Technical fixes, or a developer-ready fix list where I don't have code access",
+        "On-page optimization of existing pages",
+        "Structured data recommendations and implementation",
+        "Local SEO: Google Business Profile, local landing pages and citations",
+        "Ecommerce SEO for product and collection pages",
+        "WordPress and Shopify SEO setup",
+        "Migration SEO: URL mapping, 301 redirects and post-launch monitoring",
+        "Content recommendations and briefs for new pages",
+        "Monthly tracking in Search Console and GA4"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Process",
+   "h2": [
+    "How an SEO project runs"
+   ],
+   "intro": [
+    "The audit sets the order of work, so the changes most likely to matter come first."
+   ],
+   "items": [
+    {
+     "type": "cta",
+     "data": [
+      "Start With an SEO Audit"
+     ]
+    },
+    {
+     "type": "steps",
+     "data": [
+      {
+       "n": "01",
+       "title": "SEO audit",
+       "body": "A technical crawl, content inventory, backlink review and competitor gap analysis, summarized as prioritized findings."
+      },
+      {
+       "n": "02",
+       "title": "Keyword strategy",
+       "body": "I research keywords by relevance, demand and commercial intent, then map them to existing or new pages."
+      },
+      {
+       "n": "03",
+       "title": "Technical fixes",
+       "body": "I resolve indexation, speed, structured data and site architecture issues, or brief your developer on exactly what to change."
+      },
+      {
+       "n": "04",
+       "title": "Content and on-page",
+       "body": "I improve existing pages and plan new ones around search intent, with clear headings, direct answers and calls to action."
+      },
+      {
+       "n": "05",
+       "title": "Track and refine",
+       "body": "I monitor queries, rankings, traffic and conversions in Search Console and GA4, and update the plan each month."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Measurement",
+   "h2": [
+    "How I measure SEO progress"
+   ],
+   "intro": [
+    "SEO changes take time to be crawled and reflected in search, so I report trends over months rather than reacting to daily movement."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Visibility",
+       "body": [],
+       "list": [
+        "Impressions and clicks for target pages and queries in Search Console",
+        "Average position for the keywords mapped to each page",
+        "Indexed pages, crawl errors and Core Web Vitals"
+       ]
+      },
+      {
+       "title": "Business outcomes",
+       "body": [],
+       "list": [
+        "Organic sessions to service, product and collection pages in GA4",
+        "Inquiries, calls or purchases that start from organic search",
+        "Which pages bring organic visitors who go on to convert"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Tools & Platforms",
+   "h2": [
+    "Tools I work in"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Google Search Console",
+       "body": [
+        "Indexing, queries and performance"
+       ],
+       "list": []
+      },
+      {
+       "title": "GA4",
+       "body": [
+        "Organic traffic and conversions"
+       ],
+       "list": []
+      },
+      {
+       "title": "Screaming Frog",
+       "body": [
+        "Technical crawls and site audits"
+       ],
+       "list": []
+      },
+      {
+       "title": "Ahrefs / Semrush",
+       "body": [
+        "Keyword and competitor research"
+       ],
+       "list": []
+      },
+      {
+       "title": "PageSpeed Insights",
+       "body": [
+        "Core Web Vitals and performance"
+       ],
+       "list": []
+      },
+      {
+       "title": "Schema.org",
+       "body": [
+        "Structured data vocabulary"
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Who It's For",
+   "h2": [
+    "SEO for local businesses, online stores and migrations"
+   ],
+   "intro": [
+    "The work changes with the kind of site you run."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Local SEO services",
+       "body": [
+        "For businesses serving customers in a specific city or region: Google Business Profile, local landing pages and consistent business listings."
+       ],
+       "list": []
+      },
+      {
+       "title": "Ecommerce SEO services",
+       "body": [
+        "Product and collection pages, duplicate and filtered URLs, and product structured data for online stores."
+       ],
+       "list": []
+      },
+      {
+       "title": "WordPress and Shopify SEO",
+       "body": [
+        "Platform-specific setup: SEO plugin and theme settings on WordPress, product and collection templates on Shopify, and clean URLs on both."
+       ],
+       "list": []
+      },
+      {
+       "title": "Website migrations",
+       "body": [
+        "URL mapping, redirects and metadata transfer when you change platforms, so existing search visibility isn't lost by accident."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Proof",
+   "h2": [
+    "SEO case studies"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "GulKhan.pk · Truck art ecommerce · Migration SEO",
+       "body": [
+        "A WordPress to Shopify migration treated as an SEO project: indexed URLs mapped, 301 redirects set up, metadata carried over and indexing monitored after launch. The case study reports rankings were maintained through the move."
+       ],
+       "list": []
+      },
+      {
+       "title": "Gul Khan Truck Art Corporate · Corporate gifting · On-page SEO",
+       "body": [
+        "On-page structure, metadata and content improved around corporate gifting searches, as one channel in a four-channel acquisition program."
+       ],
+       "list": []
+      },
+      {
+       "title": "PetsInn · Pet food & supplies · Ecommerce SEO",
+       "body": [
+        "Metadata, collections and on-page content optimized for the searches pet owners use, as part of a new Shopify store launch."
+       ],
+       "list": [],
+       "links": [
+        "View All Case Studies"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "FAQ",
+   "h2": [
+    "Questions about SEO services"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "faq",
+     "data": [
+      {
+       "q": "What do your SEO services include?",
+       "a": [
+        "My SEO services cover technical SEO, keyword research and mapping, on-page optimization, local SEO and ecommerce SEO. Most projects start with an SEO audit, which sets the order of the work, followed by fixes, page improvements and monthly tracking in Search Console and GA4."
+       ]
+      },
+      {
+       "q": "What is the difference between technical SEO and on-page SEO?",
+       "a": [
+        "Technical SEO makes sure search engines can crawl, index and understand your site: speed, indexation, canonicals, redirects, sitemaps and structured data. On-page SEO improves what each page says and how it's organized: titles, headings, copy, internal links and how well the page answers the search."
+       ]
+      },
+      {
+       "q": "How long does SEO take to show results?",
+       "a": [
+        "There is no fixed timeline. Technical fixes can take effect once affected pages are recrawled, while ranking and traffic growth depend on competition, your site's history and how much content needs creating or improving. I report progress monthly so you can see the trend."
+       ]
+      },
+      {
+       "q": "Do you offer local SEO?",
+       "a": [
+        "Yes. For businesses that serve a specific city or region, I optimize your Google Business Profile, build or improve local landing pages and keep your business details consistent across listings."
+       ]
+      },
+      {
+       "q": "Can you protect rankings during a website migration?",
+       "a": [
+        "A careful migration reduces the risk of losing rankings, though no one can guarantee them. I map every important URL to its new location, set up 301 redirects, carry over metadata and monitor indexing after launch, which is how I handled GulKhan.pk's move from WordPress to Shopify."
+       ]
+      },
+      {
+       "q": "Do you optimize content for AI search tools?",
+       "a": [
+        "I write and structure pages so key facts are clear: who you are, what you offer, where, and answers to common questions. That helps search engines and AI tools understand the page, but no one can guarantee a page will be quoted or cited in AI answers."
+       ]
+      },
+      {
+       "q": "Do you build backlinks?",
+       "a": [
+        "I focus on earning links through useful content, digital PR opportunities and partnerships. I don't buy links or use link schemes that put your site at risk."
+       ]
+      },
+      {
+       "q": "What access do you need?",
+       "a": [
+        "I need access to Google Search Console and GA4, and admin access to your WordPress or Shopify site if I'm making changes directly. For redirects or DNS changes during a migration, hosting or domain access may also be needed.",
+        "Works Well With"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": null,
+   "h2": [
+    "Services that support your SEO"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Website Development",
+       "body": [
+        "When the site needs rebuilding, not just optimizing."
+       ],
+       "list": []
+      },
+      {
+       "title": "Shopify Development",
+       "body": [
+        "Store builds and migrations planned with search in mind from the start."
+       ],
+       "list": []
+      },
+      {
+       "title": "Conversion Optimization",
+       "body": [
+        "Turning more organic visitors into inquiries and sales."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Work With Me",
+   "h2": [
+    "Talk to an SEO consultant about your website"
+   ],
+   "intro": [
+    "Share your website address, the products or services you want to be found for and the areas you serve. If you have Search Console set up, mention it. I'll review the site and reply with the opportunities I see."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "What happens next",
+       "body": [],
+       "list": [
+        "I review your website, current visibility and competitors.",
+        "We talk through what I found on a strategy call.",
+        "You receive a prioritized plan with scope and next steps."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

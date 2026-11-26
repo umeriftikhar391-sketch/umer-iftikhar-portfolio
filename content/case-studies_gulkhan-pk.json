@@ -1,0 +1,320 @@
+{
+ "slug": "case-studies_gulkhan-pk",
+ "title": "GulKhan.pk Case Study | WordPress to Shopify Migration Without SEO Loss",
+ "description": "How GulKhan.pk migrated from WordPress to Shopify while protecting SEO rankings and building a faster, conversion-ready ecommerce store.",
+ "hero": {
+  "eyebrow": "Case Study · Ecommerce Growth",
+  "h1": [
+   "GulKhan.pk"
+  ],
+  "intro": [
+   "Migrating a truck art ecommerce brand from WordPress to Shopify without losing search visibility. A full platform migration from WordPress to Shopify that protected hard-earned SEO rankings while giving the brand a faster, more reliable foundation for ecommerce growth."
+  ],
+  "bullets": [],
+  "ctas": [
+   "Get Similar Results",
+   "Truck Art Ecommerce"
+  ]
+ },
+ "sections": [
+  {
+   "eyebrow": "Client Overview",
+   "h2": [
+    "About",
+    "GulKhan.pk"
+   ],
+   "intro": [
+    "GulKhan.pk is the online store for Gul Khan's truck art products, bringing hand-painted, culturally iconic designs to customers across Pakistan and beyond.",
+    "The store had built organic search visibility on WordPress over time, but the platform was becoming harder to manage as the catalogue and order volume grew. The brand needed a more robust ecommerce platform without sacrificing the traffic it had already earned."
+   ],
+   "items": [
+    {
+     "type": "defs",
+     "data": [
+      {
+       "term": "Industry",
+       "desc": [
+        "Truck Art Ecommerce"
+       ]
+      },
+      {
+       "term": "Focus",
+       "desc": [
+        "Ecommerce Growth"
+       ]
+      },
+      {
+       "term": "Services",
+       "desc": [
+        "Shopify DevelopmentSEOConversion Optimization"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Business Challenge",
+   "h2": [
+    "The problem to",
+    "solve"
+   ],
+   "intro": [
+    "Platform migrations are one of the riskiest moments in a website's life. Done carelessly, they can erase years of rankings overnight."
+   ],
+   "items": [
+    {
+     "type": "steps",
+     "data": [
+      {
+       "n": "01",
+       "title": null,
+       "body": "Move the full product catalogue and store content from WordPress to Shopify."
+      },
+      {
+       "n": "02",
+       "title": null,
+       "body": "Preserve existing Google rankings and organic traffic through the migration."
+      },
+      {
+       "n": "03",
+       "title": null,
+       "body": "Improve speed, reliability and the shopping experience on mobile."
+      },
+      {
+       "n": "04",
+       "title": null,
+       "body": "Keep the store ready for marketing campaigns with accurate tracking after launch."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Strategy",
+   "h2": [
+    "The",
+    "plan"
+   ],
+   "intro": [
+    "I treated the migration as an SEO project first and a design project second. Every ranking page had a destination before anything moved."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "URL mapping",
+       "body": [
+        "Inventory every indexed URL and map it to its new Shopify equivalent before launch."
+       ],
+       "list": []
+      },
+      {
+       "title": "301 redirects",
+       "body": [
+        "Permanent redirects from old URLs to new ones to transfer ranking signals and avoid broken links."
+       ],
+       "list": []
+      },
+      {
+       "title": "Metadata preservation",
+       "body": [
+        "Carry over titles, descriptions, headings and content that were already performing."
+       ],
+       "list": []
+      },
+      {
+       "title": "Shopping experience upgrade",
+       "body": [
+        "Use the move to improve product pages, navigation and mobile checkout."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Execution",
+   "h2": [
+    "How it was",
+    "delivered"
+   ],
+   "intro": [
+    "Step by step, from foundation to optimisation."
+   ],
+   "items": [
+    {
+     "type": "steps",
+     "data": [
+      {
+       "n": "01",
+       "title": "Pre-migration audit",
+       "body": "Crawled the WordPress site and documented URLs, metadata and top organic landing pages."
+      },
+      {
+       "n": "02",
+       "title": "Store build",
+       "body": "Set up the Shopify store, theme, collections and product structure for the catalogue."
+      },
+      {
+       "n": "03",
+       "title": "Content & product migration",
+       "body": "Migrated products, images, descriptions and key content to Shopify."
+      },
+      {
+       "n": "04",
+       "title": "Redirect implementation",
+       "body": "Implemented 301 redirects for mapped URLs so search engines and visitors reached the right pages."
+      },
+      {
+       "n": "05",
+       "title": "Launch & monitoring",
+       "body": "Launched, submitted the new sitemap and monitored indexing and rankings to catch issues early."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Marketing Channels",
+   "h2": [
+    "Channels",
+    "used"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "chips",
+     "data": [
+      "Shopify",
+      "SEO",
+      "Ecommerce"
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Results",
+   "h2": [
+    "What was",
+    "achieved"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "stats",
+     "data": [
+      {
+       "value": "WP → Shopify",
+       "label": "Platform migration completed"
+      },
+      {
+       "value": "301",
+       "label": "Redirect map protecting rankings"
+      },
+      {
+       "value": "Mobile-first",
+       "label": "Shopping experience"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "data": [
+      "Completed the move from WordPress to Shopify while maintaining SEO rankings.",
+      "Improved ecommerce performance with a faster, more reliable storefront.",
+      "Created a stronger foundation for paid campaigns and future growth.",
+      "Made the store easier for the team to manage day to day."
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Visual Gallery",
+   "h2": [
+    "Inside the",
+    "work"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "gallery",
+     "data": [
+      "Shopify storefront and collection structure",
+      "Organic visibility maintained after migration",
+      "Mobile-first product and checkout experience",
+      "Post-launch indexing and traffic monitoring"
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Key Learnings",
+   "h2": [
+    "What this project",
+    "taught us"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Map before you move",
+       "body": [
+        "A complete URL inventory and redirect plan is the single most important step in any migration."
+       ],
+       "list": []
+      },
+      {
+       "title": "Migrations are a chance to improve",
+       "body": [
+        "Rebuilding on a new platform is the ideal moment to fix navigation, speed and product page structure."
+       ],
+       "list": []
+      },
+      {
+       "title": "Monitor after launch",
+       "body": [
+        "Watching Search Console closely in the weeks after launch lets you fix issues before they affect rankings."
+       ],
+       "list": [],
+       "links": [
+        "Next case study",
+        "PetsInn",
+        "Pet Ecommerce Growth"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Your turn",
+   "h2": [
+    "Want a growth system like this?"
+   ],
+   "intro": [
+    "If GulKhan.pk's challenge sounds like yours, let's talk. Share a few details and I'll outline how I'd approach it for your business."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "What happens next",
+       "body": [],
+       "list": [
+        "I review your business, current marketing and goals.",
+        "We talk through opportunities on a focused strategy call.",
+        "You get a clear, prioritised plan with scope and next steps."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,57 +1,40 @@
-# Umer Iftikhar: Portfolio
+# umeriftikhar.online v2
 
-Performance marketing & web development portfolio built with **Next.js 16 (App Router)**, **Tailwind CSS v4** and **Framer Motion**. Live at [umeriftikhar.online](https://umeriftikhar.online).
-
-## Development
+Next.js 15 (App Router) + Tailwind 4 + GSAP/Lenis. All 24 live URLs and the 2 blog category pages are preserved with identical titles and meta descriptions.
 
 ```bash
 npm install
-cp .env.example .env.local   # fill in EMAIL_USER / EMAIL_PASSWORD
-npm run dev                  # http://localhost:3000
-npm run lint && npm run build
+npm run dev        # http://localhost:3000
+npm run build && npm start
 ```
 
-## Project structure
-
-| Path | Purpose |
+## Environment (.env.local)
+| Variable | Purpose |
 |---|---|
-| `lib/site.ts` | Site config: domain, contact details, socials, stats, nav, GTM ID |
-| `lib/services.ts` | All service page content (8 services). Edit copy here. |
-| `lib/case-studies.ts` | All case study content. Add a new object to add a new case study page. |
-| `lib/seo.ts`, `lib/schema.ts` | Metadata helper and JSON-LD (Person, ProfessionalService, WebSite, Service, FAQ, Breadcrumb, Article) |
-| `lib/analytics.ts` | `track()`: pushes events to the GTM dataLayer (and Meta Pixel if loaded) |
-| `app/services/[slug]`, `app/case-studies/[slug]` | Statically generated page templates |
-| `app/api/contact/route.ts` | Lead form endpoint: validation, honeypot, timing check, rate limit, email |
-| `components/sections/*` | Reusable page sections (hero, grids, process, FAQ, CTA form) |
-| `components/case-study/*` | Case study cards, cover and code-drawn gallery visuals |
+| `NEXT_PUBLIC_BOOKING_URL` | Cal.com / Calendly link. Every "Book a Free Strategy Call" button uses it. Falls back to `/contact`. |
+| `LEAD_WEBHOOK_URL` | n8n / Make / Zapier webhook that receives form leads (JSON). Without it, forms offer a prefilled WhatsApp/email send instead. |
+| `NEXT_PUBLIC_GTM_STRATEGY` | Empty = GTM loads after page load (faster). `afterInteractive` = load immediately, like the old site. |
 
-Adding a service or case study only requires adding data. Pages, sitemap, nav, footer and OG images update automatically.
+GTM container `GTM-59B86S87` is kept. New dataLayer events: `cta_click` (cta_type, cta_location), `generate_lead`, `lead_form_fallback`.
 
-## Analytics events
+## Where to edit
+- `lib/site.ts`: contact details, services, case-study cards, stats, metrics (`metric: null` shows an `[ADD METRIC]` tag), testimonials (the section renders once the array has entries), homepage FAQ, AI-quotable summary.
+- `content/*.json`: long-form copy for service pages, case studies, about, contact and the ROAS page, migrated from the live site.
+- `lib/blog.ts`: blog post list and categories. Post bodies are in `content/blog_*.json`.
+- `public/logos/`: client and platform logos. Add a headshot at `public/photos/umer.jpg` and swap the `[ADD HEADSHOT]` blocks in `app/page.tsx` and `app/about/page.tsx`.
+- Search the code for `[ADD` and `[CONFIRM` to find every placeholder.
 
-GTM (`NEXT_PUBLIC_GTM_ID`) loads on every page. These events are pushed to `dataLayer`. Create GA4 / Meta tags for them in GTM:
+## SEO notes
+- No page-level `loading.tsx` / Suspense fallback: the old site streamed its content after the footer, so the footer's H2 came before the H1.
+- Motion never hides content in the server HTML. Reveals apply only after load, only below the fold, and are skipped under `prefers-reduced-motion`.
+- JSON-LD: Person, ProfessionalService (with service catalog) and WebSite on every page; Service + FAQPage + BreadcrumbList on services; Article on case studies; BlogPosting (author: Umer Iftikhar) on posts; WebApplication + FAQPage on the calculator.
+- `public/llms.txt` and `app/sitemap.ts` / `app/robots.ts` are included. No redirects are needed; add any future 301s in `next.config.ts`.
 
-| Event | When | Params |
-|---|---|---|
-| `generate_lead` | Lead form submitted successfully | `form_source`, `service` |
-| `cta_click` | Any element with `data-cta` clicked | `cta_label`, `link_url`, `page_path` |
-| `whatsapp_click` | Any `wa.me` link clicked | `link_text`, `page_path` |
-| `email_click` | Any `mailto:` link clicked | `link_text`, `page_path` |
-| `phone_click` | Any `tel:` link clicked | `link_text`, `page_path` |
-| `assistant_open` | Floating assistant opened | `page_path` |
-| `assistant_form_start` | Assistant form opened (optionally from a service chip) | `service` |
-
-Leads sent from the assistant have `form_source = assistant-widget`.
-
-If `NEXT_PUBLIC_META_PIXEL_ID` is set, the Pixel loads directly and `Lead` / `Contact` events fire automatically.
-
-## Deploying on Hostinger (Node.js)
-
-1. Node.js version **20.9 or newer**.
-2. Build command: `npm run build` · Start command: `npm start`.
-3. Add environment variables from `.env.example` in the Hostinger panel (at minimum `EMAIL_USER` and `EMAIL_PASSWORD`, a Gmail App Password).
-4. Redeploy after changing any `NEXT_PUBLIC_*` variable (they are embedded at build time).
-
-## Headless WordPress blog
-
-See [WordPress blog setup and publishing](docs/wordpress-blog.md) for environment variables, WordPress/Hostinger setup, daily publishing, caching, test commands and live SEO checks.
+## Launch checklist
+1. Fill the placeholders: booking link, case-study metrics, the 8x ROAS client/period, price line, call length, minimum budget, headshot, three missing client logos.
+2. Set `LEAD_WEBHOOK_URL` and send a test lead end to end. Confirm it arrives.
+3. In GTM Preview, confirm the pageview, `cta_click` and `generate_lead` fire. Mark `generate_lead` as a conversion in GA4 and in your ad platforms.
+4. Deploy to a staging URL. Crawl it (Screaming Frog) and diff titles, metas, H1s and canonicals against `crawl/seo-baseline.csv`.
+5. Run PageSpeed Insights on staging (Hostinger's bot check blocks local Lighthouse on the live domain).
+6. Go live, resubmit the sitemap in Search Console, and use URL Inspection on the homepage plus 2–3 service pages.
+7. Watch Search Console coverage and rankings for 2–4 weeks.

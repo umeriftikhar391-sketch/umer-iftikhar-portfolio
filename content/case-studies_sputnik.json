@@ -1,0 +1,312 @@
+{
+ "slug": "case-studies_sputnik",
+ "title": "Sputnik Case Study | Shopify Store for a Pakistani Footwear Brand",
+ "description": "How Sputnik, a Pakistani footwear brand, launched a conversion-focused Shopify store with clear product presentation and a smooth mobile shopping experience.",
+ "hero": {
+  "eyebrow": "Case Study · Ecommerce Development",
+  "h1": [
+   "Sputnik"
+  ],
+  "intro": [
+   "Building a Shopify store for a Pakistani footwear brand. A Shopify ecommerce store designed to showcase a footwear range clearly, help customers find the right size and style, and make buying online simple."
+  ],
+  "bullets": [],
+  "ctas": [
+   "Get Similar Results",
+   "Footwear"
+  ]
+ },
+ "sections": [
+  {
+   "eyebrow": "Client Overview",
+   "h2": [
+    "About",
+    "Sputnik"
+   ],
+   "intro": [
+    "Sputnik is a Pakistani footwear brand offering a range of styles for everyday customers.",
+    "Footwear is a category where presentation and sizing confidence drive sales. Customers want to see styles clearly, understand sizing and trust delivery and exchanges before they buy online."
+   ],
+   "items": [
+    {
+     "type": "defs",
+     "data": [
+      {
+       "term": "Industry",
+       "desc": [
+        "Footwear"
+       ]
+      },
+      {
+       "term": "Focus",
+       "desc": [
+        "Ecommerce Development"
+       ]
+      },
+      {
+       "term": "Services",
+       "desc": [
+        "Shopify DevelopmentConversion Optimization"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Business Challenge",
+   "h2": [
+    "The problem to",
+    "solve"
+   ],
+   "intro": [
+    "Sputnik needed an online store that could sell footwear as effectively as a physical shop."
+   ],
+   "items": [
+    {
+     "type": "steps",
+     "data": [
+      {
+       "n": "01",
+       "title": null,
+       "body": "Present a range of styles and sizes in a way that's easy to browse."
+      },
+      {
+       "n": "02",
+       "title": null,
+       "body": "Give customers confidence about sizing, delivery and exchanges."
+      },
+      {
+       "n": "03",
+       "title": null,
+       "body": "Deliver a fast, smooth experience on mobile, where most shoppers browse."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Strategy",
+   "h2": [
+    "The",
+    "plan"
+   ],
+   "intro": [
+    "I focused the store on clarity and confidence, the two things that make people comfortable buying shoes online."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Clear catalogue structure",
+       "body": [
+        "Collections organised by style and category so customers find what they want quickly."
+       ],
+       "list": []
+      },
+      {
+       "title": "Confidence-building product pages",
+       "body": [
+        "Clean imagery, size information and key policies visible on every product."
+       ],
+       "list": []
+      },
+      {
+       "title": "Mobile-first experience",
+       "body": [
+        "Navigation, product pages and checkout optimised for phones."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Execution",
+   "h2": [
+    "How it was",
+    "delivered"
+   ],
+   "intro": [
+    "Step by step, from foundation to optimisation."
+   ],
+   "items": [
+    {
+     "type": "steps",
+     "data": [
+      {
+       "n": "01",
+       "title": "Store setup",
+       "body": "Configured Shopify, theme and brand styling."
+      },
+      {
+       "n": "02",
+       "title": "Catalogue build",
+       "body": "Structured collections, variants and sizes for the footwear range."
+      },
+      {
+       "n": "03",
+       "title": "Product pages",
+       "body": "Built product pages with clear imagery, sizing and policy information."
+      },
+      {
+       "n": "04",
+       "title": "Launch",
+       "body": "Tested the full purchase path on mobile and desktop before launch."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Marketing Channels",
+   "h2": [
+    "Channels",
+    "used"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "chips",
+     "data": [
+      "Shopify"
+     ]
+    },
+    {
+     "type": "cta",
+     "data": [
+      "Ecommerce Development"
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Results",
+   "h2": [
+    "What was",
+    "achieved"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "stats",
+     "data": [
+      {
+       "value": "Shopify",
+       "label": "Ecommerce store launched"
+      },
+      {
+       "value": "Mobile-first",
+       "label": "Shopping experience"
+      },
+      {
+       "value": "Size-ready",
+       "label": "Variant-driven catalogue"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "data": [
+      "Launched a Shopify ecommerce store for the brand.",
+      "Created a strong online shopping experience for footwear customers.",
+      "Built a foundation ready for paid campaigns and growth."
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Visual Gallery",
+   "h2": [
+    "Inside the",
+    "work"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "gallery",
+     "data": [
+      "Footwear collections and product grid",
+      "Mobile product page with size selection"
+     ]
+    },
+    {
+     "type": "chips",
+     "data": [
+      "Reach",
+      "Engage",
+      "Consider",
+      "Convert"
+     ]
+    },
+    {
+     "type": "gallery",
+     "data": [
+      "Streamlined path from browse to checkout"
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Key Learnings",
+   "h2": [
+    "What this project",
+    "taught us"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Confidence sells footwear",
+       "body": [
+        "Clear sizing and policies remove the biggest hesitation in buying shoes online."
+       ],
+       "list": []
+      },
+      {
+       "title": "Structure beats decoration",
+       "body": [
+        "A well-organised catalogue matters more than visual flourishes for conversion."
+       ],
+       "list": [],
+       "links": [
+        "Next case study",
+        "Khatkaar",
+        "Ecommerce & Performance"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Your turn",
+   "h2": [
+    "Want a growth system like this?"
+   ],
+   "intro": [
+    "If Sputnik's challenge sounds like yours, let's talk. Share a few details and I'll outline how I'd approach it for your business."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "What happens next",
+       "body": [],
+       "list": [
+        "I review your business, current marketing and goals.",
+        "We talk through opportunities on a focused strategy call.",
+        "You get a clear, prioritised plan with scope and next steps."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

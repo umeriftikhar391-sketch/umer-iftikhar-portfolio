@@ -1,0 +1,63 @@
+{
+ "slug": "contact",
+ "title": "Contact Umer Iftikhar | Book a Strategy Call",
+ "description": "Get in touch with Umer Iftikhar to discuss Meta Ads, Google Ads, SEO, Shopify or website projects. Share your goals and get a clear plan for growth.",
+ "hero": {
+  "eyebrow": "Contact",
+  "h1": [
+   "Let's talk about",
+   "growth."
+  ],
+  "intro": [
+   "Tell me where your business is today and where you want it to be. I'll come back with honest recommendations on the fastest path to more leads and sales."
+  ],
+  "bullets": [
+   "WhatsApp+92 314 0209996",
+   "Emailumer.iftikhar391@gmail.com",
+   "Based in Pakistan · Working worldwide",
+   "Response I personally review every enquiry"
+  ],
+  "ctas": []
+ },
+ "sections": [
+  {
+   "eyebrow": "FAQ",
+   "h2": [
+    "Before you",
+    "reach out"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "faq",
+     "data": [
+      {
+       "q": "What happens after I submit the form?",
+       "a": [
+        "I review your business and goals, then reply with a few questions and times for a strategy call. On the call we'll discuss opportunities and whether we're a good fit."
+       ]
+      },
+      {
+       "q": "Do you work with businesses outside Pakistan?",
+       "a": [
+        "Yes. I work with clients in Pakistan and internationally. Everything can be handled remotely over calls, WhatsApp and email."
+       ]
+      },
+      {
+       "q": "What information should I include?",
+       "a": [
+        "Your website, what you sell, current marketing channels and budget, and the result you want. The more context, the more useful my first response will be."
+       ]
+      },
+      {
+       "q": "Do you offer one-off projects or ongoing work?",
+       "a": [
+        "Both. Websites, Shopify builds, tracking setups and audits are often one-off projects. Ad management, SEO and CRO usually work best as ongoing engagements."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

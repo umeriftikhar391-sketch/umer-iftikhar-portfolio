@@ -1,0 +1,426 @@
+{
+ "slug": "tools_roas-calculator",
+ "title": "Free ROAS Calculator & Break-Even ROAS | Umer Iftikhar",
+ "description": "Use this free ROAS calculator to calculate return on ad spend, CPA and break-even ROAS. Forecast ad results or analyse your actual campaign performance.",
+ "hero": {
+  "eyebrow": "Free Tool",
+  "h1": [
+   "Free ROAS Calculator",
+   "& Ad Budget Planner"
+  ],
+  "intro": [
+   "Calculate your return on ad spend from campaign revenue and advertising costs, or forecast results from your budget and assumptions. See ROAS, CPA, break-even ROAS and estimated contribution profit.",
+   "Actual mode calculates from the results you enter. Forecast mode projects from your assumptions, so its numbers are estimates, not guarantees. ROAS measures revenue returned, not profit."
+  ],
+  "bullets": [
+   "Calculations run in your browser",
+   "Free, no email needed to see results",
+   "Formulas shown below",
+   "Select your industry",
+   "Enter a valid monthly advertising budget"
+  ],
+  "ctas": []
+ },
+ "sections": [
+  {
+   "eyebrow": "Step by step",
+   "h2": [
+    "How to use this",
+    "ROAS calculator"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Calculate your actual ROAS",
+       "body": [],
+       "list": [
+        "Select Calculate My Actual ROAS, then choose your industry, the platform the results came from and your target country.",
+        "Pick your currency and enter total ad spend and the revenue attributed to those ads, for the same period.",
+        "Add purchases or new customers to get CPA, and your gross margin to get contribution profit and break-even ROAS.",
+        "Optionally add clicks, leads and impressions for CPC, cost per lead, click-through rate and conversion rate."
+       ]
+      },
+      {
+       "title": "Forecast results from a budget",
+       "body": [
+        "The example button loads round numbers labelled Illustrative Scenario; they are not industry averages. Share links include forecast assumptions only, never the actual results you enter."
+       ],
+       "list": [
+        "Keep Forecast My Results selected and choose your industry, platform and country.",
+        "Enter a monthly budget and your goal: leads, purchases, customers or website traffic.",
+        "Enter your assumptions: CPC, conversion rate, close rate for leads, customer value or average order value, and gross margin. Use your own past numbers where you have them.",
+        "Compare projected ROAS with break-even ROAS and the budget scenarios, then copy the results or a share link."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Formula",
+   "h2": [
+    "How to calculate",
+    "ROAS"
+   ],
+   "intro": [
+    "ROAS is calculated by dividing the revenue attributed to your ads by what you spent on those ads over the same period. The result is written as a multiple (4x) or a percentage (400%)."
+   ],
+   "items": [
+    {
+     "type": "stats",
+     "data": [
+      {
+       "value": "ROAS formula",
+       "label": "ROAS = attributable revenue ÷ advertising spend"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "data": [
+      "Hypothetical example, not campaign data"
+     ]
+    },
+    {
+     "type": "defs",
+     "data": [
+      {
+       "term": "Ad spend",
+       "desc": [
+        "PKR 10,000"
+       ]
+      },
+      {
+       "term": "Attributed revenue",
+       "desc": [
+        "PKR 40,000"
+       ]
+      },
+      {
+       "term": "ROAS",
+       "desc": [
+        "40,000 ÷ 10,000 = 4x, or 400%"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "data": [
+      "A 400% ROAS is not 400% profit or ROI. It says revenue was four times the ad spend, but nothing has been subtracted yet for the cost of what you sold, delivery, fees or overhead. The margin-based measures below show what is actually left."
+     ]
+    },
+    {
+     "type": "note",
+     "data": [
+      "Keep both inputs consistent: the same currency, the same date range and the same campaigns. A month of spend against a quarter of revenue, or one platform's spend against all store revenue, produces a ROAS that describes nothing real."
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Profit floor",
+   "h2": [
+    "Break-even ROAS calculator",
+    "explained"
+   ],
+   "intro": [
+    "Break-even ROAS is the lowest ROAS at which the gross profit from ad-driven sales covers the ad spend. The calculator shows it as soon as you enter a gross margin, in both modes.",
+    "Break-even ROAS formula",
+    "Break-even ROAS = 1 ÷ gross margin (as a decimal)",
+    "Hypothetical example, not campaign data"
+   ],
+   "items": [
+    {
+     "type": "defs",
+     "data": [
+      {
+       "term": "Gross margin",
+       "desc": [
+        "40% = 0.40"
+       ]
+      },
+      {
+       "term": "Break-even ROAS",
+       "desc": [
+        "1 ÷ 0.40 = 2.5x"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "data": [
+      "Below 2.5x in this example, the ads cost more than the gross profit they bring in. Above it, each sale contributes something towards your other costs."
+     ]
+    },
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "What the margin should include",
+       "body": [
+        "Use the share of revenue left after the direct costs of each sale: product or service cost, packaging, delivery you pay for, payment fees and any marketplace commission. Leave ad spend out, because break-even ROAS is the number ad spend is compared against."
+       ],
+       "list": []
+      },
+      {
+       "title": "What it leaves out",
+       "body": [
+        "Rent, salaries, software, agency fees, tax and any refunds not already reflected in your margin are not covered. Treat break-even ROAS as the floor at which ads pay for themselves, not the point at which the whole business becomes profitable."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Platforms",
+   "h2": [
+    "Using ROAS for Meta Ads, Google Ads",
+    "and ecommerce"
+   ],
+   "intro": [
+    "The calculation is the same on every platform: attributed revenue ÷ spend. What changes is where the revenue figure comes from and which sales each platform claims. This calculator does not connect to your ad accounts, so you enter the figures yourself."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Meta Ads (Facebook and Instagram)",
+       "body": [
+        "Meta reports website purchase ROAS as the conversion value of website purchases divided by the amount spent, and may use statistical modelling where some purchase events cannot be counted directly. Reported results depend on the attribution setting, so compare campaigns under the same setting. For hands-on help, see Meta Ads management."
+       ],
+       "list": []
+      },
+      {
+       "title": "Google Ads",
+       "body": [
+        "Google Ads shows the same idea as conversion value divided by cost, which only works once your conversion actions have values assigned. The attribution model on each conversion action, data-driven or last click, changes how credit is shared between ad interactions, so check which model a figure uses before comparing it with another source. See Google Ads management for search, Performance Max and Display campaigns."
+       ],
+       "list": []
+      },
+      {
+       "title": "Ecommerce stores",
+       "body": [
+        "Decide which revenue you mean: gross sales or revenue after discounts, tax and shipping, and before or after refunds and cancellations. Use the same definition every month. A strong ROAS on orders that are later refunded overstates what the ads actually earned."
+       ],
+       "list": []
+      },
+      {
+       "title": "Comparing platforms and customer value",
+       "body": [
+        "Meta, Google and your analytics tool can each claim credit for the same order, so adding platform-reported revenue together usually double-counts it. For a cross-platform view, use your store or CRM as the reference. Label what the revenue represents too: first-order revenue and lifetime customer value produce very different ROAS and should not be mixed in one comparison. When the figures do not reconcile, analytics and conversion tracking is usually the place to start."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Metrics",
+   "h2": [
+    "ROAS, CPA and",
+    "contribution profit"
+   ],
+   "intro": [
+    "ROAS shows how much revenue came back for each unit of spend. CPA shows what each result cost. Contribution profit after ads shows what is left once the direct costs of those sales and the ad spend are paid.",
+    "Each cost metric names what it divides by. Cost per lead divides spend by leads, cost per acquired customer divides it by paying customers, and cost per purchase divides it by orders. A low cost per lead can still mean an expensive customer when few leads close. A higher conversion rate lowers CPA and raises ROAS at the same spend, which is why conversion rate optimization can matter as much as bidding."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Every formula the calculator uses",
+       "body": [],
+       "list": []
+      }
+     ]
+    },
+    {
+     "type": "defs",
+     "data": [
+      {
+       "term": "ROAS",
+       "desc": [
+        "Attributed revenue ÷ ad spend",
+        "4x (400%) means four units of revenue for every unit spent. Revenue, not profit."
+       ]
+      },
+      {
+       "term": "Cost per lead (CPL)",
+       "desc": [
+        "Ad spend ÷ leads",
+        "Shown for the lead generation goal, and in actual mode when you enter leads."
+       ]
+      },
+      {
+       "term": "Cost per acquired customer (CPA)",
+       "desc": [
+        "Ad spend ÷ acquired customers",
+        "For lead generation, customers = leads × close rate, so this is higher than cost per lead."
+       ]
+      },
+      {
+       "term": "Cost per purchase (CPA)",
+       "desc": [
+        "Ad spend ÷ purchases",
+        "Used for the purchases goal. In actual mode, CPA divides by the purchases or new customers you enter."
+       ]
+      },
+      {
+       "term": "Gross profit",
+       "desc": [
+        "Revenue × gross margin",
+        "Revenue left after the direct cost of what you sold."
+       ]
+      },
+      {
+       "term": "Contribution profit after ads",
+       "desc": [
+        "Revenue × margin − ad spend",
+        "Before overhead, salaries, tax, fees, refunds and other costs not in your margin."
+       ]
+      },
+      {
+       "term": "Break-even ROAS",
+       "desc": [
+        "1 ÷ gross margin (as a decimal)",
+        "The ROAS at which gross profit exactly covers ad spend."
+       ]
+      },
+      {
+       "term": "Break-even CPA",
+       "desc": [
+        "Customer value (or AOV) × gross margin",
+        "The most you can pay per customer or purchase from that sale's gross profit."
+       ]
+      },
+      {
+       "term": "Forecast clicks",
+       "desc": [
+        "Budget ÷ CPC",
+        "How many visits the budget buys at your assumed cost per click."
+       ]
+      },
+      {
+       "term": "Forecast conversions",
+       "desc": [
+        "Clicks × conversion rate",
+        "Leads, purchases or customers, depending on the goal you choose."
+       ]
+      },
+      {
+       "term": "Forecast revenue",
+       "desc": [
+        "Customers × customer value | Purchases × AOV",
+        "Traffic forecasts show revenue only if you add a value per conversion."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "data": [
+      "Profit figures are estimates before overhead, salaries, taxes, agency fees, refunds and any other costs not included in your gross margin. Forecasts are projections from your assumptions, not guaranteed or actual campaign results."
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "FAQ",
+   "h2": [
+    "ROAS calculator",
+    "questions"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "faq",
+     "data": [
+      {
+       "q": "What is ROAS?",
+       "a": [
+        "ROAS (return on ad spend) is the revenue attributed to your advertising divided by what you spent on those ads. A ROAS of 4x means every 1 spent on ads brought in 4 in revenue. It measures revenue, not profit, so read it alongside your margin."
+       ]
+      },
+      {
+       "q": "How do you calculate ROAS?",
+       "a": [
+        "Divide attributed revenue by ad spend, using the same currency and the same date range for both. If ads cost PKR 10,000 and brought in PKR 40,000 of attributed revenue, ROAS is 40,000 ÷ 10,000 = 4x, also written as 400%. Use one attribution source when you compare campaigns, because ad platforms, analytics tools and your store can report different revenue for the same sales."
+       ]
+      },
+      {
+       "q": "What is a good ROAS?",
+       "a": [
+        "There is no single good ROAS. It depends on your gross margin, price point and other costs. A useful test is whether ROAS is comfortably above your break-even ROAS: a business with a 70% margin breaks even at about 1.43x, while a business with a 20% margin needs 5x just to cover ad spend."
+       ]
+      },
+      {
+       "q": "What is break-even ROAS?",
+       "a": [
+        "Break-even ROAS is the ROAS at which gross profit from ad-driven sales exactly covers the ad spend. It equals 1 ÷ gross margin as a decimal: at a 40% margin, 1 ÷ 0.40 = 2.5x. It only covers the costs inside your margin, so overhead, salaries and tax still have to be paid from anything above it."
+       ]
+      },
+      {
+       "q": "Does 4x ROAS mean a campaign is profitable?",
+       "a": [
+        "Not necessarily. At a 40% margin, PKR 40,000 of revenue from PKR 10,000 of spend leaves PKR 6,000 of contribution profit after ads. At a 20% margin, the same 4x ROAS leaves PKR 8,000 of gross profit, which is PKR 2,000 less than the ad spend. Even a positive contribution profit is before overhead and other costs."
+       ]
+      },
+      {
+       "q": "Can I use this for Facebook, Instagram and Google Ads?",
+       "a": [
+        "Yes. The ROAS formula is the same on every platform. Choose Meta Ads (Facebook and Instagram), Google Search Ads or Google Display Ads, then enter numbers from your reports. The calculator does not connect to your ad accounts, and each platform attributes conversions in its own way, so use figures you trust."
+       ]
+      },
+      {
+       "q": "Are the forecasts based on industry benchmarks?",
+       "a": [
+        "No. The calculator does not currently include any verified benchmark data, so every forecast is built from the assumptions you enter. Choosing an industry or country labels your forecast but does not load local averages. The optional example values are round illustrative numbers, not industry data."
+       ]
+      },
+      {
+       "q": "Does selecting a currency convert my inputs?",
+       "a": [
+        "No. The currency only changes how amounts are labelled and formatted. No exchange rates are applied, and choosing a country may suggest a currency without changing any number you entered. Enter every amount in the same currency."
+       ]
+      },
+      {
+       "q": "How much should a business spend on ads?",
+       "a": [
+        "Work backwards from what a customer is worth. Start with your break-even CPA (customer value × gross margin), then choose a budget large enough to buy a meaningful number of clicks, since budget ÷ CPC = clicks. That gives you enough conversions to measure your real conversion rate. Increase spend only when results stay above break-even, and expect costs to change as you scale.",
+        "Get help"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": null,
+   "h2": [
+    "Improve your campaign",
+    "results"
+   ],
+   "intro": [
+    "Need help improving your campaign results or validating your tracking? Discuss your setup with me."
+   ],
+   "items": [
+    {
+     "type": "chips",
+     "data": [
+      "Discuss your setup"
+     ]
+    }
+   ]
+  }
+ ]
+}

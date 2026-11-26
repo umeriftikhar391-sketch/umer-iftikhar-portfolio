@@ -1,0 +1,286 @@
+{
+ "slug": "services",
+ "title": "Performance Marketing & Web Development Services | Umer Iftikhar",
+ "description": "Meta Ads, Google Ads, SEO, website development, Shopify development, AI automation, analytics and conversion optimisation, delivered as one connected growth system.",
+ "hero": {
+  "eyebrow": "Services",
+  "h1": [
+   "Every channel you need to grow, working as",
+   "one system."
+  ],
+  "intro": [
+   "Paid media brings demand. SEO compounds it. Your website converts it. Tracking proves it. I deliver each of these at a specialist level and, more importantly, make them work together."
+  ],
+  "bullets": [],
+  "ctas": [
+   "Book a Strategy Call",
+   "See Case Studies"
+  ]
+ },
+ "sections": [
+  {
+   "eyebrow": null,
+   "h2": [
+    "Meta Ads"
+   ],
+   "intro": [
+    "Umer Iftikhar is a Meta ads expert in Karachi managing Facebook and Instagram ads for ecommerce sales and lead generation, with tracking checks and reporting."
+   ],
+   "items": [
+    {
+     "type": "list",
+     "data": [
+      "Campaigns built around your sales or lead goal",
+      "Tracking checked before budget is scaled",
+      "Clear reports on spend, results and cost per result"
+     ]
+    },
+    {
+     "type": "chips",
+     "data": [
+      "Explore",
+      "Meta Ads"
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": null,
+   "h2": [
+    "Google Ads"
+   ],
+   "intro": [
+    "Umer Iftikhar is a Google Ads expert in Karachi managing Search, Shopping and Performance Max campaigns for ecommerce sales and lead generation."
+   ],
+   "items": [
+    {
+     "type": "list",
+     "data": [
+      "Campaigns organized around search intent",
+      "Conversion tracking checked before bidding is automated",
+      "Regular search term and negative keyword reviews"
+     ]
+    },
+    {
+     "type": "chips",
+     "data": [
+      "Explore",
+      "Google Ads"
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": null,
+   "h2": [
+    "SEO"
+   ],
+   "intro": [
+    "SEO services from Umer Iftikhar, an SEO consultant in Karachi: technical SEO, on-page optimization, local SEO and ecommerce SEO for WordPress and Shopify."
+   ],
+   "items": [
+    {
+     "type": "list",
+     "data": [
+      "A prioritized list of technical and on-page fixes",
+      "Keywords mapped to specific pages",
+      "Progress tracked in Search Console and GA4"
+     ]
+    },
+    {
+     "type": "chips",
+     "data": [
+      "Explore",
+      "SEO"
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": null,
+   "h2": [
+    "Website Development"
+   ],
+   "intro": [
+    "Website development services from Umer Iftikhar, a freelance web developer in Karachi building WordPress and Next.js websites, redesigns and landing pages."
+   ],
+   "items": [
+    {
+     "type": "list",
+     "data": [
+      "A site structure planned around your inquiries",
+      "Mobile-first design and development",
+      "SEO basics and tracking set up before launch"
+     ]
+    },
+    {
+     "type": "chips",
+     "data": [
+      "Explore"
+     ]
+    },
+    {
+     "type": "cta",
+     "data": [
+      "Website Development"
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": null,
+   "h2": [
+    "Shopify Development"
+   ],
+   "intro": [
+    "Umer Iftikhar is a freelance Shopify developer in Karachi who builds, customizes and migrates Shopify stores and connects them to your marketing tools."
+   ],
+   "items": [
+    {
+     "type": "list",
+     "data": [
+      "A store organized around how your customers shop",
+      "Migrations planned with URL mapping and redirects",
+      "Pixel, GA4 and Merchant Center connected before launch"
+     ]
+    },
+    {
+     "type": "chips",
+     "data": [
+      "Explore"
+     ]
+    },
+    {
+     "type": "cta",
+     "data": [
+      "Shopify Development"
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": null,
+   "h2": [
+    "AI Automation"
+   ],
+   "intro": [
+    "AI automation services from Umer Iftikhar in Karachi: lead routing, follow-up workflows, CRM integrations and reporting built with n8n, Make and Zapier."
+   ],
+   "items": [
+    {
+     "type": "list",
+     "data": [
+      "Your current workflow mapped before anything is built",
+      "Automations built in your own accounts",
+      "Documentation and a handover to your team"
+     ]
+    },
+    {
+     "type": "chips",
+     "data": [
+      "Explore",
+      "AI Automation"
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": null,
+   "h2": [
+    "Analytics & Tracking"
+   ],
+   "intro": [
+    "Umer Iftikhar is a Google Analytics consultant in Karachi setting up and auditing GA4, Google Tag Manager and conversion tracking for Google Ads and Meta."
+   ],
+   "items": [
+    {
+     "type": "list",
+     "data": [
+      "A measurement plan tied to your business goals",
+      "One Tag Manager container with clear naming",
+      "Documentation and a walkthrough at handover"
+     ]
+    },
+    {
+     "type": "chips",
+     "data": [
+      "Explore"
+     ]
+    },
+    {
+     "type": "cta",
+     "data": [
+      "Analytics & Tracking"
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": null,
+   "h2": [
+    "Conversion Optimization"
+   ],
+   "intro": [
+    "Conversion rate optimization services from Umer Iftikhar in Karachi: funnel analysis, behavior research, landing page and checkout fixes, and testing."
+   ],
+   "items": [
+    {
+     "type": "list",
+     "data": [
+      "A funnel review showing where visitors drop off",
+      "Fixes ranked by likely impact and effort",
+      "Testing only where your traffic supports it"
+     ]
+    },
+    {
+     "type": "chips",
+     "data": [
+      "Explore"
+     ]
+    },
+    {
+     "type": "cta",
+     "data": [
+      "Conversion Optimization"
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Not sure where to start?",
+   "h2": [
+    "Start with the",
+    "biggest bottleneck"
+   ],
+   "intro": [
+    "Most businesses don't need every service at once. In a strategy call we'll identify the one constraint holding growth back, whether that's traffic, conversion or measurement, and fix that first."
+   ],
+   "items": []
+  },
+  {
+   "eyebrow": "Start a project",
+   "h2": [
+    "Let's build your next growth system."
+   ],
+   "intro": [
+    "Tell me about your business and goals. I'll come back with honest recommendations on where the biggest opportunities are, whether we end up working together or not."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "What happens next",
+       "body": [],
+       "list": [
+        "I review your business, current marketing and goals.",
+        "We talk through opportunities on a focused strategy call.",
+        "You get a clear, prioritised plan with scope and next steps."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,4 +1,5 @@
-import { serviceOptions } from "@/lib/service-directory";
+import { SERVICES } from "@/lib/site";
+const serviceOptions = SERVICES.map((s) => s.name);
 
 export const leadServiceOptions = [...serviceOptions, "Not sure yet"];
 

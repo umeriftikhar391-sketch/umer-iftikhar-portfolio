@@ -1,0 +1,487 @@
+{
+ "slug": "services_meta-ads",
+ "title": "Meta Ads Expert | Facebook & Instagram Ads | Umer Iftikhar",
+ "description": "Umer Iftikhar is a Meta ads expert in Karachi managing Facebook and Instagram ads for ecommerce sales and lead generation, with tracking checks and reporting.",
+ "hero": {
+  "eyebrow": "Meta Ads Management",
+  "h1": [
+   "Meta Ads Expert for Ecommerce Sales and Lead Generation"
+  ],
+  "intro": [
+   "I'm Umer Iftikhar, a Meta ads expert based in Karachi, Pakistan. I plan, launch and manage Facebook and Instagram ad campaigns for ecommerce brands that need online sales and for service businesses that need qualified leads.",
+   "I work with local and international businesses, and I handle every account myself. Before budget is scaled, I check that your Meta Pixel and Conversions API are reporting the right events, so campaign decisions rest on data you can check.",
+   "What to expect"
+  ],
+  "bullets": [
+   "Campaigns built around your sales or lead goal",
+   "Tracking checked before budget is scaled",
+   "Clear reports on spend, results and cost per result"
+  ],
+  "ctas": [
+   "Discuss Your Meta Ads",
+   "See Meta Ads Case Studies"
+  ]
+ },
+ "sections": [
+  {
+   "eyebrow": "The Problem",
+   "h2": [
+    "Why Facebook and Instagram ads stop paying off"
+   ],
+   "intro": [
+    "Meta ads rarely fail because of one setting. Usually several small problems add up: unclear goals, data the platform can't learn from, ads that have run too long, and a landing page that loses people after the click. If any of these sound familiar, an account review is a sensible first step."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Spend without a clear return",
+       "body": [
+        "Budget goes out every day, but sales or inquiries rise and fall for no obvious reason. Boosted posts and broad audiences make it hard to see what is working."
+       ],
+       "list": []
+      },
+      {
+       "title": "Leads that don't become customers",
+       "body": [
+        "Cheap form fills look good in Ads Manager, but your team spends hours chasing people who never intended to buy or book."
+       ],
+       "list": []
+      },
+      {
+       "title": "Ads that have stopped working",
+       "body": [
+        "The same few ads run for months. Frequency climbs, click-through rate falls, and there is no plan for what to test next."
+       ],
+       "list": []
+      },
+      {
+       "title": "Tracking you can't rely on",
+       "body": [
+        "Purchases or leads are missing or double-counted, so Meta optimizes toward the wrong people and reports don't match your actual sales."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "What I Manage",
+   "h2": [
+    "What my Facebook ads services include"
+   ],
+   "intro": [
+    "As an independent Meta ads specialist, I run your campaigns personally, from the first audit to week-to-week optimization. My Facebook ads management services cover both Facebook and Instagram placements, for online sales and for lead generation."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Audit and planning",
+       "body": [
+        "I review account history, campaign structure, audiences and tracking, then agree goals, a target cost per result and a campaign plan for your offer."
+       ],
+       "list": []
+      },
+      {
+       "title": "Campaign setup and management",
+       "body": [
+        "I build and run prospecting and retargeting campaigns across Facebook and Instagram, monitor budgets, and adjust audiences and spend as results come in."
+       ],
+       "list": []
+      },
+      {
+       "title": "Creative testing strategy",
+       "body": [
+        "I plan which angles, hooks, formats and offers to test, write ad copy and creative briefs, and use results to decide what to make next."
+       ],
+       "list": []
+      },
+      {
+       "title": "Tracking and reporting",
+       "body": [
+        "I review or set up the Meta Pixel and Conversions API, check that key events fire correctly, and report on spend, results and cost per result."
+       ],
+       "list": []
+      },
+      {
+       "title": "Included in Meta Ads management",
+       "body": [
+        "Campaign management does not include design, photography or video production by default; I work from your existing assets or brief your designer or creators, and production can be quoted separately. New websites or landing pages are handled through my website development service, and larger tracking projects through analytics and tracking."
+       ],
+       "list": [
+        "Campaign and account audits",
+        "Audience research for prospecting and retargeting",
+        "Campaign planning, setup and ongoing management",
+        "Facebook and Instagram placements, including Feed, Stories and Reels",
+        "Ecommerce sales campaigns",
+        "Lead generation campaigns using Instant Forms, messaging or your website forms",
+        "Retargeting campaigns",
+        "Creative testing strategy, ad copy and creative briefs",
+        "Budget monitoring and optimization",
+        "Meta Pixel and Conversions API review or setup",
+        "Conversion tracking validation in Events Manager",
+        "Performance reporting",
+        "Landing-page recommendations"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Process",
+   "h2": [
+    "How I work with you"
+   ],
+   "intro": [
+    "Every engagement follows the same order, so you always know what is happening and why."
+   ],
+   "items": [
+    {
+     "type": "cta",
+     "data": [
+      "Start With an Account Review"
+     ]
+    },
+    {
+     "type": "steps",
+     "data": [
+      {
+       "n": "01",
+       "title": "Account and tracking review",
+       "body": "I look at past campaigns, audiences, creative results, Pixel and Conversions API health and attribution settings to see where budget is being lost."
+      },
+      {
+       "n": "02",
+       "title": "Goals and campaign plan",
+       "body": "We agree the main goal (purchases, leads or booked calls), the cost per result your margins can support, and the campaign structure to test first."
+      },
+      {
+       "n": "03",
+       "title": "Setup and launch",
+       "body": "I fix or set up tracking, build audiences and campaigns, and launch the first round of ads built around distinct creative angles."
+      },
+      {
+       "n": "04",
+       "title": "Test and optimize",
+       "body": "Each week I review results by campaign, audience, placement and creative, pause what isn't working and move budget toward what is."
+      },
+      {
+       "n": "05",
+       "title": "Report and plan",
+       "body": "You get clear reports on spend, results and cost per result, with notes on what I changed and what I plan to test next."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Measurement",
+   "h2": [
+    "How I measure Meta Ads performance"
+   ],
+   "intro": [
+    "I measure campaigns against the result your business needs, not likes or reach."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Ecommerce",
+       "body": [],
+       "list": [
+        "Purchases and purchase value",
+        "Return on ad spend and cost per purchase",
+        "Add-to-cart and checkout rates, to see where buyers drop off",
+        "Comparison with your store's own sales data"
+       ],
+       "links": [
+        "See how this worked for PetsInn"
+       ]
+      },
+      {
+       "title": "Lead generation",
+       "body": [
+        "Meta's reported numbers rarely match your store or CRM exactly. Attribution windows, privacy settings and ad blockers mean some conversions are never reported to Meta. I compare both sources so decisions don't rest on Ads Manager alone."
+       ],
+       "list": [
+        "Leads and cost per lead",
+        "Lead quality, using your feedback or CRM data on which leads became customers",
+        "Booked calls or consultations, where these are tracked",
+        "How quickly leads are contacted, since slow follow-up lowers conversion"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Tools & Platforms",
+   "h2": [
+    "Tools I work in"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Meta Ads Manager",
+       "body": [
+        "Campaign setup, Advantage+ and manual campaigns"
+       ],
+       "list": []
+      },
+      {
+       "title": "Meta Pixel",
+       "body": [
+        "Browser-side events and custom conversions"
+       ],
+       "list": []
+      },
+      {
+       "title": "Conversions API",
+       "body": [
+        "Server-side events with deduplication"
+       ],
+       "list": []
+      },
+      {
+       "title": "Events Manager",
+       "body": [
+        "Event checks, diagnostics and prioritization"
+       ],
+       "list": []
+      },
+      {
+       "title": "GA4",
+       "body": [
+        "On-site behavior and cross-channel comparison"
+       ],
+       "list": []
+      },
+      {
+       "title": "Google Tag Manager",
+       "body": [
+        "Clean, maintainable tag deployment"
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Who It's For",
+   "h2": [
+    "Meta ads for ecommerce and lead generation"
+   ],
+   "intro": [
+    "The goal decides the setup. Online stores and service businesses need different campaign objectives, conversion events and ways of judging success."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Ecommerce sales campaigns",
+       "body": [
+        "Prospecting and retargeting campaigns optimized for purchases, with purchase value tracked so spend can be judged against sales. Suitable for Shopify stores and other platforms."
+       ],
+       "list": []
+      },
+      {
+       "title": "Facebook lead generation services",
+       "body": [
+        "Campaigns using Instant Forms, messaging or your website forms, with questions and targeting set up to filter for people likely to buy or book."
+       ],
+       "list": []
+      },
+      {
+       "title": "Instagram ads management",
+       "body": [
+        "Ads planned for Feed, Stories and Reels, with copy and creative adapted to how people browse Instagram rather than resized Facebook ads."
+       ],
+       "list": []
+      },
+      {
+       "title": "Retargeting",
+       "body": [
+        "Follow-up ads for people who visited your site, viewed products, opened a lead form or engaged with your content, with messages matched to how far they got."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Proof",
+   "h2": [
+    "Meta Ads case studies"
+   ],
+   "intro": [
+    "Each case study explains the challenge, what I set up and what was delivered."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Building Block Junior & High · Education · Lead generation",
+       "body": [
+        "Radius-targeted Meta campaigns with lead forms and direct messaging, timed around admission season, to generate admission inquiries from parents in nearby areas."
+       ],
+       "list": []
+      },
+      {
+       "title": "Khatkaar · Urdu calligraphy · Ecommerce",
+       "body": [
+        "Meta campaigns optimized for purchases, with interest-based prospecting, retargeting and Meta Pixel tracking for a niche brand's Shopify store."
+       ],
+       "list": []
+      },
+      {
+       "title": "Decordreams · Furniture & interior · Lead generation",
+       "body": [
+        "Meta campaigns and retargeting that brought furniture buyers to a new website, with creative, audiences and landing pages adjusted based on inquiries."
+       ],
+       "list": [],
+       "links": [
+        "View All Case Studies"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "FAQ",
+   "h2": [
+    "Questions about working with a Facebook ads expert"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "faq",
+     "data": [
+      {
+       "q": "What does a Meta ads expert do?",
+       "a": [
+        "A Meta ads expert plans, runs and improves advertising on Facebook and Instagram so ad spend produces sales or leads. In my work that covers account audits, audience research, campaign setup, creative testing strategy, budget management, Pixel and Conversions API checks, and reporting."
+       ]
+      },
+      {
+       "q": "Do you run Meta ads for both ecommerce and lead generation?",
+       "a": [
+        "Yes. Ecommerce campaigns optimize for purchases and are judged on purchase value and cost per purchase. Lead generation campaigns optimize for form submissions, messages or calls and are judged on cost per lead and how many leads become customers. The setup, tracking and creative differ for each."
+       ]
+      },
+      {
+       "q": "Is your management fee separate from the ad spend?",
+       "a": [
+        "Yes. Your ad budget is paid directly to Meta through your own ad account. My management fee is a separate charge, which I quote after reviewing your account and goals."
+       ]
+      },
+      {
+       "q": "How do you decide on an ad budget?",
+       "a": [
+        "I base the starting budget on your average order or lead value, the cost per result you can afford, and the number of conversions Meta needs to optimize delivery. I recommend a figure after the account review rather than applying a fixed minimum."
+       ]
+      },
+      {
+       "q": "What will you need from me to get started?",
+       "a": [
+        "I need partner access to your ad account, Facebook Page, Instagram account and Pixel through your Meta business portfolio (Business Manager), plus website or store access if tracking needs work. I also need details of your offers, any existing creative and brand assets, and past results if you have them. The account, data and audiences stay yours."
+       ]
+      },
+      {
+       "q": "Can you take over campaigns that are already running?",
+       "a": [
+        "Yes. I start the way a Facebook ads consultant would: by auditing the existing account, tracking and creative before changing anything. That way campaigns that are working aren't reset unnecessarily, and changes are made in a deliberate order."
+       ]
+      },
+      {
+       "q": "How do you measure Meta Ads results?",
+       "a": [
+        "I measure results against your business goal: purchases, purchase value and return on ad spend for ecommerce, and leads, cost per lead and lead quality for lead generation. I compare Meta's figures with your store or CRM data, because Ads Manager does not capture every conversion."
+       ]
+      },
+      {
+       "q": "How long before you can tell whether campaigns are working?",
+       "a": [
+        "It depends on how quickly campaigns collect enough conversions to judge. Budget, cost per result, the length of your sales cycle, tracking quality and how much needs rebuilding all affect it, so I agree a review point with you at the start rather than promising a fixed date.",
+        "Works Well With"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": null,
+   "h2": [
+    "Services that support your Meta ads"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Analytics & Tracking",
+       "body": [
+        "GA4, Google Tag Manager and Conversions API work beyond a standard ad account setup."
+       ],
+       "list": []
+      },
+      {
+       "title": "Conversion Optimization",
+       "body": [
+        "Landing-page and funnel improvements when the page, not the ad, is losing visitors."
+       ],
+       "list": []
+      },
+      {
+       "title": "Google Ads",
+       "body": [
+        "Search campaigns that reach people already looking for what you sell."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Work With Me",
+   "h2": [
+    "Talk to a Meta ads expert about your campaigns"
+   ],
+   "intro": [
+    "Tell me what you sell, who you sell to and how your ads are set up today. If you already run campaigns, include your approximate monthly ad spend and what isn't working. I'll review it and reply with the opportunities I see."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "What happens next",
+       "body": [],
+       "list": [
+        "I review your business, current ads and tracking.",
+        "We talk through what I found on a strategy call.",
+        "You receive a prioritized plan with scope and next steps."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

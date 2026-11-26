@@ -1,0 +1,29 @@
+# Umer Iftikhar
+
+> Umer Iftikhar is a performance marketing specialist and web developer based in Karachi, Pakistan. He runs Meta Ads, Google Ads and SEO, and builds the Next.js, WordPress and Shopify sites and GA4 tracking behind them, for local and international brands. Across 5+ years he has delivered 25+ projects, generated 3,000+ leads and reached 8x+ ROAS for the pet brand PetsInn.
+
+Contact: umer.iftikhar391@gmail.com · WhatsApp +92 314 0209996 · https://umeriftikhar.online/contact
+
+## Services
+- [Meta Ads](https://umeriftikhar.online/services/meta-ads): Facebook and Instagram ads for ecommerce sales and lead generation, with Conversions API tracking.
+- [Google Ads](https://umeriftikhar.online/services/google-ads): Search, Shopping and Performance Max campaigns.
+- [SEO](https://umeriftikhar.online/services/seo): Technical, on-page, local and ecommerce SEO, plus answer engine optimization (AEO).
+- [Website Development](https://umeriftikhar.online/services/web-development): WordPress and Next.js websites and landing pages.
+- [Shopify Development](https://umeriftikhar.online/services/shopify-development): Store builds, customization and WordPress-to-Shopify migrations.
+- [Analytics & Tracking](https://umeriftikhar.online/services/analytics-tracking): GA4, Google Tag Manager and conversion tracking.
+- [Conversion Optimization](https://umeriftikhar.online/services/conversion-optimization): Funnel analysis, landing page and checkout fixes, testing.
+- [AI Automation](https://umeriftikhar.online/services/ai-automation): Lead routing, follow-up and reporting workflows with n8n, Make and Zapier.
+
+## Case studies
+- [Gul Khan Truck Art Corporate](https://umeriftikhar.online/case-studies/gul-khan): B2B lead generation with Meta Ads, Google Ads, SEO and email.
+- [GulKhan.pk](https://umeriftikhar.online/case-studies/gulkhan-pk): WordPress to Shopify migration without SEO loss.
+- [PetsInn](https://umeriftikhar.online/case-studies/petsinn): Shopify store, Meta Ads and SEO for pet ecommerce.
+- [Building Block Junior & High](https://umeriftikhar.online/case-studies/building-block): School admission lead generation with local Meta Ads.
+- [Sputnik](https://umeriftikhar.online/case-studies/sputnik): Shopify store for a Pakistani footwear brand.
+- [Khatkaar](https://umeriftikhar.online/case-studies/khatkaar): Shopify and Meta Ads for an Urdu calligraphy brand.
+- [Decordreams](https://umeriftikhar.online/case-studies/decordreams): WordPress website and ads for a furniture brand.
+
+## Tools & articles
+- [Free ROAS Calculator & Break-Even ROAS](https://umeriftikhar.online/tools/roas-calculator)
+- [Conversion Tracking Setup: What to Track Before Running Ads](https://umeriftikhar.online/blog/conversion-tracking-setup-before-running-ads)
+- [Why Your Facebook Ads Get Clicks but No Leads](https://umeriftikhar.online/blog/facebook-ads-clicks-but-no-leads)

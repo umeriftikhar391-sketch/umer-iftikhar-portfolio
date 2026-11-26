@@ -1,0 +1,440 @@
+{
+ "slug": "services_conversion-optimization",
+ "title": "Conversion Rate Optimization Services | Umer Iftikhar",
+ "description": "Conversion rate optimization services from Umer Iftikhar in Karachi: funnel analysis, behavior research, landing page and checkout fixes, and testing.",
+ "hero": {
+  "eyebrow": "Conversion Rate Optimization",
+  "h1": [
+   "Conversion Rate Optimization Services for Websites and Stores"
+  ],
+  "intro": [
+   "I'm Umer Iftikhar, a conversion rate optimization specialist based in Karachi, Pakistan. My conversion rate optimization services help businesses get more inquiries and sales from the visitors they already have, by finding where people drop off and fixing what stops them.",
+   "I start with research, not redesigns: analytics, heatmaps, session recordings and a close look at your offer. Where traffic is high enough, I test changes against the original; where it isn't, I make research-led improvements and measure them over time.",
+   "What to expect"
+  ],
+  "bullets": [
+   "A funnel review showing where visitors drop off",
+   "Fixes ranked by likely impact and effort",
+   "Testing only where your traffic supports it"
+  ],
+  "ctas": [
+   "Request a Conversion Audit",
+   "See CRO Case Studies"
+  ]
+ },
+ "sections": [
+  {
+   "eyebrow": "The Problem",
+   "h2": [
+    "Why visitors leave without converting"
+   ],
+   "intro": [
+    "Low conversion usually has specific causes that can be found and fixed."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Traffic without results",
+       "body": [
+        "Ads and search bring visitors, but few of them inquire or buy, and it isn't clear where they give up."
+       ],
+       "list": []
+      },
+      {
+       "title": "Redesigns based on opinion",
+       "body": [
+        "Pages are changed because someone dislikes them, and sometimes conversion gets worse."
+       ],
+       "list": []
+      },
+      {
+       "title": "Hidden friction",
+       "body": [
+        "Long forms, unclear pricing or delivery, slow pages and weak trust signals quietly push people away."
+       ],
+       "list": []
+      },
+      {
+       "title": "No way to tell what worked",
+       "body": [
+        "Changes go live without a baseline, so nobody knows whether they helped."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "What I Do",
+   "h2": [
+    "What my conversion rate optimization services include"
+   ],
+   "intro": [
+    "I combine numbers from GA4 with what heatmaps and recordings show about behavior, prioritize the biggest opportunities, and measure every change."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Funnel analysis",
+       "body": [
+        "I find where visitors drop off, from landing page to form submission or checkout."
+       ],
+       "list": []
+      },
+      {
+       "title": "Behavior research",
+       "body": [
+        "Heatmaps, scroll maps, recordings and short surveys show what visitors see, ignore and struggle with."
+       ],
+       "list": []
+      },
+      {
+       "title": "Landing page optimization services",
+       "body": [
+        "Headlines, offer, proof, calls to action and forms aligned with the ad or search that brought each visitor."
+       ],
+       "list": []
+      },
+      {
+       "title": "Structured testing",
+       "body": [
+        "A/B tests where traffic and conversions allow, and before-and-after measurement where they don't."
+       ],
+       "list": []
+      },
+      {
+       "title": "Included in conversion projects",
+       "body": [
+        "On Shopify, some checkout changes depend on your plan and theme, so a few recommendations may need an app or a developer to implement."
+       ],
+       "list": [
+        "Conversion rate audit across desktop and mobile",
+        "Funnel and drop-off analysis in GA4",
+        "Heatmap and session recording review in Microsoft Clarity or Hotjar",
+        "Visitor surveys and objection research",
+        "Landing page and form recommendations",
+        "Product page, cart and checkout recommendations for online stores",
+        "Page speed review",
+        "Hypotheses prioritized by impact, confidence and effort",
+        "Variation designs in Figma",
+        "A/B or sequential tests where volume allows",
+        "Rolling out approved changes and recording what was learned"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Process",
+   "h2": [
+    "How a conversion project runs"
+   ],
+   "intro": [
+    "Each round of changes builds on what the last one taught us."
+   ],
+   "items": [
+    {
+     "type": "cta",
+     "data": [
+      "Start With a Conversion Audit"
+     ]
+    },
+    {
+     "type": "steps",
+     "data": [
+      {
+       "n": "01",
+       "title": "Conversion audit",
+       "body": "I review analytics, funnels, page speed and the experience on each device."
+      },
+      {
+       "n": "02",
+       "title": "Research",
+       "body": "I use heatmaps, recordings and customer insight to understand behavior and objections."
+      },
+      {
+       "n": "03",
+       "title": "Hypotheses",
+       "body": "I list possible improvements and rank them by likely impact, confidence and effort."
+      },
+      {
+       "n": "04",
+       "title": "Design and test",
+       "body": "I design improved versions and test them, or measure before and after when traffic is too low for a split test."
+      },
+      {
+       "n": "05",
+       "title": "Implement and repeat",
+       "body": "I roll out what worked and feed what we learned into the next round."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Tools & Platforms",
+   "h2": [
+    "Tools I work in"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "GA4",
+       "body": [
+        "Funnels and conversion analysis"
+       ],
+       "list": []
+      },
+      {
+       "title": "Microsoft Clarity",
+       "body": [
+        "Heatmaps and session recordings"
+       ],
+       "list": []
+      },
+      {
+       "title": "Hotjar",
+       "body": [
+        "Surveys and behavior insight"
+       ],
+       "list": []
+      },
+      {
+       "title": "Google Tag Manager",
+       "body": [
+        "Event tracking for experiments"
+       ],
+       "list": []
+      },
+      {
+       "title": "PageSpeed Insights",
+       "body": [
+        "Speed and Core Web Vitals"
+       ],
+       "list": []
+      },
+      {
+       "title": "Figma",
+       "body": [
+        "Variation design and prototyping"
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Who It's For",
+   "h2": [
+    "Where conversion work helps most"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Ecommerce conversion rate optimization",
+       "body": [
+        "Product pages, cart and checkout, including Shopify conversion rate optimization within what your plan allows."
+       ],
+       "list": []
+      },
+      {
+       "title": "Lead generation pages",
+       "body": [
+        "Forms, calls and booking flows for service businesses that need inquiries rather than sales."
+       ],
+       "list": []
+      },
+      {
+       "title": "Paid traffic landing pages",
+       "body": [
+        "Pages matched to the ads that send visitors to them, so the message carries through from click to form."
+       ],
+       "list": []
+      },
+      {
+       "title": "Website conversion rate optimization after a redesign",
+       "body": [
+        "Checking a new site against real behavior once it has traffic, and fixing what the launch missed."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Proof",
+   "h2": [
+    "Conversion case studies"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "GulKhan.pk · Truck art ecommerce · Store experience",
+       "body": [
+        "Product pages, navigation and mobile checkout improved as part of a WordPress to Shopify migration."
+       ],
+       "list": []
+      },
+      {
+       "title": "Sputnik · Footwear · Product page confidence",
+       "body": [
+        "Sizing details and delivery and exchange policies added to every product, with the purchase path tested on mobile and desktop before launch."
+       ],
+       "list": []
+      },
+      {
+       "title": "Decordreams · Furniture & interior · Inquiry paths",
+       "body": [
+        "Inquiry forms and contact options placed throughout the site, with landing pages adjusted based on how inquiries came in."
+       ],
+       "list": [],
+       "links": [
+        "View All Case Studies"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "FAQ",
+   "h2": [
+    "Questions about conversion rate optimization"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "faq",
+     "data": [
+      {
+       "q": "What do conversion rate optimization services include?",
+       "a": [
+        "Conversion rate optimization services find out why visitors don't inquire or buy, then fix the causes. My work covers a conversion audit, funnel analysis, behavior research with heatmaps and recordings, page and checkout recommendations, and testing or measurement of the changes."
+       ]
+      },
+      {
+       "q": "What is a conversion rate audit?",
+       "a": [
+        "A conversion rate audit reviews how visitors move through your site and where they leave. It covers analytics funnels, page speed, forms, product pages, checkout and the experience on mobile, and ends with a prioritized list of fixes."
+       ]
+      },
+      {
+       "q": "How much traffic do I need for A/B testing?",
+       "a": [
+        "A/B testing needs enough conversions for a difference between versions to be meaningful, which many smaller sites don't have. With lower traffic, I focus on research-led improvements and measure results before and after each change instead."
+       ]
+      },
+      {
+       "q": "What is a good conversion rate?",
+       "a": [
+        "There isn't one figure that applies to everyone; rates vary widely by industry, offer, price and traffic source. The most useful benchmark is your own current rate, and the goal is to improve from there."
+       ]
+      },
+      {
+       "q": "Do you only work on landing pages?",
+       "a": [
+        "No. I work on whole funnels: the message match between ad and landing page, forms, product pages, cart and checkout."
+       ]
+      },
+      {
+       "q": "Do you work on Shopify stores?",
+       "a": [
+        "Yes. Shopify conversion rate optimization covers product pages, collections, cart and checkout, within what your Shopify plan and theme allow."
+       ]
+      },
+      {
+       "q": "How do you measure whether a change worked?",
+       "a": [
+        "I record a baseline before anything changes, then compare conversion rate and the steps leading to it after the change. Where traffic allows, I run a split test so both versions are measured at the same time."
+       ]
+      },
+      {
+       "q": "What access do you need?",
+       "a": [
+        "I need access to GA4, permission to add Microsoft Clarity or Hotjar if they aren't already installed, and admin access to your website or Shopify store if I'm making changes directly.",
+        "Works Well With"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": null,
+   "h2": [
+    "Services that support conversion work"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Analytics & Tracking",
+       "body": [
+        "Reliable event data before any test is judged."
+       ],
+       "list": []
+      },
+      {
+       "title": "Website Development",
+       "body": [
+        "When the fix is a new page or a rebuild rather than an adjustment."
+       ],
+       "list": []
+      },
+      {
+       "title": "Shopify Development",
+       "body": [
+        "Theme and store changes on Shopify."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Work With Me",
+   "h2": [
+    "Ask about a conversion audit"
+   ],
+   "intro": [
+    "Share the page or funnel you want to improve, where its traffic comes from, and roughly how many visitors and conversions it gets each month. I'll reply with what I'd look at first."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "What happens next",
+       "body": [],
+       "list": [
+        "I review your site, funnel and analytics.",
+        "We talk through what I found on a call.",
+        "You receive a prioritized plan with scope and next steps."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

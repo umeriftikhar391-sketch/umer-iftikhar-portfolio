@@ -1,0 +1,595 @@
+{
+ "slug": "home",
+ "title": "Umer Iftikhar | Performance Marketing Specialist & Web Developer",
+ "description": "Performance marketing specialist and web developer helping brands grow revenue with Meta Ads, Google Ads, SEO, Shopify, analytics and conversion-focused websites.",
+ "hero": {
+  "eyebrow": null,
+  "h1": [
+   "Umer",
+   "Iftikhar",
+   "Performance Marketing Specialist & Web Developer"
+  ],
+  "intro": [
+   "I help ambitious brands turn ad spend into predictable revenue. Meta Ads, Google Ads, SEO and high-converting websites, engineered as one growth system and measured against the numbers that matter: leads, sales and return on ad spend.",
+   "Digital Growth System",
+   "Convert Visitors Into Customers"
+  ],
+  "bullets": [],
+  "ctas": [
+   "Book a Strategy Call",
+   "See the Results",
+   "Attract",
+   "Convert",
+   "Measure",
+   "Scale",
+   "Meta Ads",
+   "Google Ads",
+   "Shopify"
+  ]
+ },
+ "sections": [
+  {
+   "eyebrow": "What I Do",
+   "h2": [
+    "Digital Growth",
+    "Systems"
+   ],
+   "intro": [
+    "Most brands don't have a traffic problem or a website problem. They have a system problem. I connect paid media, search, your website and your data so every channel makes the others perform better."
+   ],
+   "items": [
+    {
+     "type": "chips",
+     "data": [
+      "All services →"
+     ]
+    },
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Meta Ads",
+       "body": [
+        "Umer Iftikhar is a Meta ads expert in Karachi managing Facebook and Instagram ads for ecommerce sales and lead generation, with tracking checks and reporting."
+       ],
+       "list": [],
+       "links": [
+        "Facebook Ads",
+        "Instagram Ads",
+        "Conversions API"
+       ]
+      },
+      {
+       "title": "Google Ads",
+       "body": [
+        "Umer Iftikhar is a Google Ads expert in Karachi managing Search, Shopping and Performance Max campaigns for ecommerce sales and lead generation."
+       ],
+       "list": [],
+       "links": [
+        "Search",
+        "Performance Max",
+        "Display"
+       ]
+      },
+      {
+       "title": "SEO",
+       "body": [
+        "SEO services from Umer Iftikhar, an SEO consultant in Karachi: technical SEO, on-page optimization, local SEO and ecommerce SEO for WordPress and Shopify."
+       ],
+       "list": [],
+       "links": [
+        "Technical SEO",
+        "Content Strategy",
+        "AEO"
+       ]
+      },
+      {
+       "title": "Website Development",
+       "body": [
+        "Website development services from Umer Iftikhar, a freelance web developer in Karachi building WordPress and Next.js websites, redesigns and landing pages."
+       ],
+       "list": [],
+       "links": [
+        "Next.js",
+        "WordPress",
+        "Landing Pages"
+       ]
+      },
+      {
+       "title": "Shopify Development",
+       "body": [
+        "Umer Iftikhar is a freelance Shopify developer in Karachi who builds, customizes and migrates Shopify stores and connects them to your marketing tools."
+       ],
+       "list": [],
+       "links": [
+        "Shopify",
+        "Store Migration",
+        "Ecommerce"
+       ]
+      },
+      {
+       "title": "AI Automation",
+       "body": [
+        "AI automation services from Umer Iftikhar in Karachi: lead routing, follow-up workflows, CRM integrations and reporting built with n8n, Make and Zapier."
+       ],
+       "list": [],
+       "links": [
+        "Workflows",
+        "Integrations",
+        "Reporting"
+       ]
+      },
+      {
+       "title": "Analytics & Tracking",
+       "body": [
+        "Umer Iftikhar is a Google Analytics consultant in Karachi setting up and auditing GA4, Google Tag Manager and conversion tracking for Google Ads and Meta."
+       ],
+       "list": [],
+       "links": [
+        "GA4",
+        "Google Tag Manager",
+        "Conversions API"
+       ]
+      },
+      {
+       "title": "Conversion Optimization",
+       "body": [
+        "Conversion rate optimization services from Umer Iftikhar in Karachi: funnel analysis, behavior research, landing page and checkout fixes, and testing."
+       ],
+       "list": [],
+       "links": [
+        "CRO",
+        "Landing Pages",
+        "A/B Testing"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Case Studies",
+   "h2": [
+    "Selected Growth",
+    "Projects"
+   ],
+   "intro": [
+    "A closer look at the challenge, the strategy and the outcome behind the work.",
+    "Corporate Growth"
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Gul Khan Truck Art Corporate",
+       "body": [
+        "Challenge",
+        "The corporate offer had strong product appeal but no dedicated acquisition engine. Most visibility came from the consumer side of the brand, which attracts a very different audience.",
+        "Strategy",
+        "Rather than running channels in isolation, I designed each one to play a specific role in the corporate buyer's journey, from discovery to enquiry to repeat orders.",
+        "Impact",
+        "Established a dedicated digital acquisition system for the corporate gifting division.",
+        "Ecommerce Growth"
+       ],
+       "list": [],
+       "links": [
+        "Meta Ads",
+        "Google Ads",
+        "SEO",
+        "Email Marketing",
+        "View Case Study →"
+       ]
+      },
+      {
+       "title": "GulKhan.pk",
+       "body": [
+        "Challenge",
+        "Platform migrations are one of the riskiest moments in a website's life. Done carelessly, they can erase years of rankings overnight.",
+        "Strategy",
+        "I treated the migration as an SEO project first and a design project second. Every ranking page had a destination before anything moved.",
+        "Impact",
+        "Completed the move from WordPress to Shopify while maintaining SEO rankings.",
+        "Pet Ecommerce Growth"
+       ],
+       "list": [],
+       "links": [
+        "Shopify",
+        "SEO",
+        "Ecommerce",
+        "View Case Study →"
+       ]
+      },
+      {
+       "title": "PetsInn",
+       "body": [
+        "Challenge",
+        "PetsInn needed to go from minimal digital presence to a functioning online sales channel.",
+        "Strategy",
+        "I built the store, paid acquisition and SEO as one connected system rather than three separate projects.",
+        "Impact",
+        "Established a complete ecommerce growth system from store to acquisition.",
+        "Education Lead Generation"
+       ],
+       "list": [],
+       "links": [
+        "Shopify",
+        "Meta Ads",
+        "SEO",
+        "View Case Study →"
+       ]
+      },
+      {
+       "title": "Building Block Junior & High",
+       "body": [
+        "Challenge",
+        "The school needed a reliable way to generate admission enquiries from the right families, not just general awareness.",
+        "Strategy",
+        "I built a local lead generation system on Meta, focused on the families most likely to enrol.",
+        "Impact",
+        "Generated targeted admission leads from parents in nearby areas."
+       ],
+       "list": [],
+       "links": [
+        "Meta Ads",
+        "Lead Generation",
+        "Local Marketing",
+        "View Case Study →",
+        "View All Case Studies"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Performance Results",
+   "h2": [
+    "Numbers Behind",
+    "Growth"
+   ],
+   "intro": [
+    "Every campaign is measured against business outcomes, not vanity metrics. Here's what that discipline adds up to.",
+    "5+ 5+"
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Years Experience",
+       "body": [
+        "Hands-on experience across paid media, SEO, ecommerce and web development.",
+        "25+ 25+"
+       ],
+       "list": []
+      },
+      {
+       "title": "Projects Completed",
+       "body": [
+        "Growth projects delivered for brands across ecommerce, education, services and B2B.",
+        "3,000+ 3,000+"
+       ],
+       "list": []
+      },
+      {
+       "title": "Leads Generated",
+       "body": [
+        "Qualified enquiries generated through performance campaigns and conversion-focused pages.",
+        "8x 8x"
+       ],
+       "list": []
+      },
+      {
+       "title": "ROAS Achieved",
+       "body": [
+        "Peak return on ad spend reached through disciplined testing and optimisation."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Free Tool",
+   "h2": [
+    "What could your ad budget return?"
+   ],
+   "intro": [
+    "Plan your Meta Ads or Google Ads budget in a minute, or check the real ROAS of a campaign you're already running."
+   ],
+   "items": [
+    {
+     "type": "list",
+     "data": [
+      "Forecast clicks, leads, revenue and ROAS",
+      "Find your break-even ROAS",
+      "Free, no email needed"
+     ]
+    },
+    {
+     "type": "cta",
+     "data": [
+      "Try the ROAS Calculator"
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Business Growth",
+   "h2": [
+    "Brands I Helped",
+    "Grow"
+   ],
+   "intro": [
+    "From heritage craft brands to schools and ecommerce stores, businesses trust me to build the systems that bring in customers."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Gul Khan Truck Art Corporate",
+       "body": [
+        "Corporate Gifting",
+        "A coordinated Meta Ads, Google Ads, SEO and email programme built to put a heritage truck art brand in front of corporate buyers and turn interest into high-value gifting orders."
+       ],
+       "list": [],
+       "links": [
+        "Featured",
+        "Meta Ads",
+        "Google Ads",
+        "SEO"
+       ]
+      },
+      {
+       "title": "GulKhan.pk",
+       "body": [
+        "Truck Art Ecommerce",
+        "A full platform migration from WordPress to Shopify that protected hard-earned SEO rankings while giving the brand a faster, more reliable foundation for ecommerce growth."
+       ],
+       "list": [],
+       "links": [
+        "Shopify",
+        "SEO",
+        "Ecommerce"
+       ]
+      },
+      {
+       "title": "PetsInn",
+       "body": [
+        "Pet Food & Supplies",
+        "A Shopify store, Meta Ads programme and SEO strategy built together to give a pet food brand a professional online presence and a scalable way to acquire customers."
+       ],
+       "list": [],
+       "links": [
+        "Shopify",
+        "Meta Ads",
+        "SEO"
+       ]
+      },
+      {
+       "title": "Building Block Junior & High",
+       "body": [
+        "Education",
+        "Hyper-local Meta Ads campaigns designed to reach parents in the school's catchment area during admission season and turn interest into qualified admission enquiries."
+       ],
+       "list": [],
+       "links": [
+        "Meta Ads",
+        "Lead Generation",
+        "Local Marketing"
+       ]
+      },
+      {
+       "title": "Sputnik",
+       "body": [
+        "Footwear",
+        "A Shopify ecommerce store designed to showcase a footwear range clearly, help customers find the right size and style, and make buying online simple."
+       ],
+       "list": [],
+       "links": [
+        "Shopify",
+        "Ecommerce Development"
+       ]
+      },
+      {
+       "title": "Khatkaar",
+       "body": [
+        "Urdu Calligraphy",
+        "A Shopify store and Meta Ads programme that brought a niche Urdu calligraphy brand to a wider audience and turned cultural appreciation into online sales."
+       ],
+       "list": [],
+       "links": [
+        "Shopify",
+        "Meta Ads",
+        "Ecommerce"
+       ]
+      },
+      {
+       "title": "Decordreams",
+       "body": [
+        "Furniture & Interior",
+        "A WordPress website and digital advertising programme built to showcase furniture and interior products and bring qualified buyers to the brand."
+       ],
+       "list": [],
+       "links": [
+        "WordPress",
+        "Meta Ads",
+        "Lead Generation"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Tools & Technology",
+   "h2": [
+    "My Growth",
+    "Stack"
+   ],
+   "intro": [
+    "The platforms, technologies and systems I use to build, track and scale digital growth."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Meta Ads",
+       "body": [
+        "Performance campaigns built to generate qualified leads, increase sales and scale businesses."
+       ],
+       "list": []
+      },
+      {
+       "title": "Google Ads",
+       "body": [
+        "Search and conversion campaigns focused on measurable growth and customer acquisition."
+       ],
+       "list": []
+      },
+      {
+       "title": "GA4 Analytics",
+       "body": [
+        "Advanced analytics setup to track users, conversions and marketing performance."
+       ],
+       "list": []
+      },
+      {
+       "title": "Google Tag Manager",
+       "body": [
+        "Accurate tracking systems for better campaign measurement and optimization."
+       ],
+       "list": []
+      },
+      {
+       "title": "SEO",
+       "body": [
+        "Organic growth strategies improving visibility, rankings and long-term traffic."
+       ],
+       "list": []
+      },
+      {
+       "title": "AEO",
+       "body": [
+        "Optimizing content for answer engines and AI-powered search experiences."
+       ],
+       "list": []
+      },
+      {
+       "title": "AIO",
+       "body": [
+        "AI optimization strategies helping brands get discovered across modern platforms."
+       ],
+       "list": []
+      },
+      {
+       "title": "Shopify",
+       "body": [
+        "High-converting ecommerce stores designed for better customer experience."
+       ],
+       "list": []
+      },
+      {
+       "title": "WordPress",
+       "body": [
+        "Fast and scalable websites built around business objectives."
+       ],
+       "list": []
+      },
+      {
+       "title": "Next.js",
+       "body": [
+        "Modern high-performance websites and applications with better speed."
+       ],
+       "list": []
+      },
+      {
+       "title": "Email Marketing",
+       "body": [
+        "Automated email systems that nurture leads and improve retention."
+       ],
+       "list": []
+      },
+      {
+       "title": "AI Automation",
+       "body": [
+        "Smart workflows that reduce manual work and improve business efficiency."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "About Me",
+   "h2": [
+    "A Marketer Who Builds.",
+    "A Builder Who Markets."
+   ],
+   "intro": [
+    "Most businesses hire one person to run ads, another to fix the website and a third to set up tracking, then wonder why nothing connects. I work across all of it. That means the campaign, the landing page and the data are designed together from day one.",
+    "The result is a growth system where every rupee or dollar of spend is traceable to leads and revenue, and every improvement compounds across channels."
+   ],
+   "items": [
+    {
+     "type": "chips",
+     "data": [
+      "More About Me",
+      "Start a Project"
+     ]
+    },
+    {
+     "type": "stats",
+     "data": [
+      {
+       "value": "5+",
+       "label": "Years Experience"
+      },
+      {
+       "value": "25+",
+       "label": "Projects Completed"
+      },
+      {
+       "value": "3K+",
+       "label": "Leads Generated"
+      },
+      {
+       "value": "8x",
+       "label": "ROAS Achieved"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Contact",
+   "h2": [
+    "Let's Build Something Powerful."
+   ],
+   "intro": [
+    "Have a campaign, website or growth goal in mind? Share a few details and I'll show you where the biggest opportunities are."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "What happens next",
+       "body": [],
+       "list": [
+        "I review your business, current marketing and goals.",
+        "We talk through opportunities on a focused strategy call.",
+        "You get a clear, prioritised plan with scope and next steps."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

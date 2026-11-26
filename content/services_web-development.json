@@ -1,0 +1,427 @@
+{
+ "slug": "services_web-development",
+ "title": "Website Development Services | WordPress & Next.js",
+ "description": "Website development services from Umer Iftikhar, a freelance web developer in Karachi building WordPress and Next.js websites, redesigns and landing pages.",
+ "hero": {
+  "eyebrow": "Website Development",
+  "h1": [
+   "Website Development Services in WordPress and Next.js"
+  ],
+  "intro": [
+   "I'm Umer Iftikhar, a freelance web developer based in Karachi, Pakistan. My website development services cover business websites, redesigns and landing pages, built in WordPress or Next.js depending on how you plan to manage the site.",
+   "Because I also run paid ads and SEO, I plan each site around how visitors will arrive and what you want them to do next: call, book, inquire or buy. Every site is built mobile-first, with SEO basics and tracking in place before launch.",
+   "What to expect"
+  ],
+  "bullets": [
+   "A site structure planned around your inquiries",
+   "Mobile-first design and development",
+   "SEO basics and tracking set up before launch"
+  ],
+  "ctas": [
+   "Discuss Your Website Project",
+   "See a Website Case Study"
+  ]
+ },
+ "sections": [
+  {
+   "eyebrow": "The Problem",
+   "h2": [
+    "Why business websites underperform"
+   ],
+   "intro": [
+    "A website can look finished and still lose the people your marketing paid to bring in."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Slow on mobile",
+       "body": [
+        "Heavy themes, page builders and oversized images make pages slow on phones, where most visitors from social ads arrive."
+       ],
+       "list": []
+      },
+      {
+       "title": "Looks good, explains little",
+       "body": [
+        "The design is polished, but the offer, the proof and the next step are hard to find."
+       ],
+       "list": []
+      },
+      {
+       "title": "No way to see what works",
+       "body": [
+        "Forms, calls and WhatsApp clicks aren't tracked, so you can't tell which pages or campaigns produce inquiries."
+       ],
+       "list": []
+      },
+      {
+       "title": "Hard to update",
+       "body": [
+        "Small changes need a developer every time, so the site falls behind the business."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "What I Build",
+   "h2": [
+    "What my website development services include"
+   ],
+   "intro": [
+    "Every project starts with the message and the inquiry path, then gets built on a stack that suits how you'll run the site."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "WordPress website development",
+       "body": [
+        "Content-managed sites your team can update, with a lean theme setup and only the plugins the site needs."
+       ],
+       "list": []
+      },
+      {
+       "title": "Custom website development in Next.js",
+       "body": [
+        "As a Next.js developer, I build custom-coded sites for businesses that need specific functionality or performance beyond what a theme allows."
+       ],
+       "list": []
+      },
+      {
+       "title": "Landing page design services",
+       "body": [
+        "Focused pages for ad campaigns and offers, with one message, one action and form or call tracking in place."
+       ],
+       "list": []
+      },
+      {
+       "title": "Website redesign services",
+       "body": [
+        "Rebuilding an existing site around a clearer structure and message, with redirects planned so existing URLs aren't lost."
+       ],
+       "list": []
+      },
+      {
+       "title": "Included in a website project",
+       "body": [
+        "Ongoing SEO, paid ads and conversion testing after launch are separate services. Online stores built on Shopify are handled through my Shopify development service."
+       ],
+       "list": [
+        "Discovery: your business, audience, offer and competitors",
+        "Sitemap and page structure planning",
+        "Website copy written around your offer",
+        "Mobile-first design",
+        "Development in WordPress or Next.js",
+        "Responsive layouts tested across devices",
+        "Performance work: image optimization, minimal scripts and Core Web Vitals checks",
+        "On-page SEO basics: metadata, headings, clean URLs, sitemap and structured data",
+        "Inquiry flows: forms, call buttons and WhatsApp buttons",
+        "GA4, Google Tag Manager and ad pixel setup with key events",
+        "Redirect mapping for redesigns",
+        "Launch testing and post-launch support"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Process",
+   "h2": [
+    "How a website project runs"
+   ],
+   "intro": [
+    "You see the structure and copy before design starts, and the design before development starts."
+   ],
+   "items": [
+    {
+     "type": "cta",
+     "data": [
+      "Start With a Discovery Call"
+     ]
+    },
+    {
+     "type": "steps",
+     "data": [
+      {
+       "n": "01",
+       "title": "Discovery",
+       "body": "I learn about your business, audience, offer and goals, and review competitor sites."
+      },
+      {
+       "n": "02",
+       "title": "Structure and copy",
+       "body": "I plan the sitemap, page structure and inquiry path, and write copy that explains what you offer and why it's worth choosing."
+      },
+      {
+       "n": "03",
+       "title": "Design",
+       "body": "Mobile-first page designs that reflect your brand and make the next step obvious."
+      },
+      {
+       "n": "04",
+       "title": "Development",
+       "body": "I build the site in WordPress or Next.js with attention to speed, accessibility and SEO basics."
+      },
+      {
+       "n": "05",
+       "title": "Launch and measure",
+       "body": "I test the site across devices, check tracking, launch, then review how visitors use it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Tools & Platforms",
+   "h2": [
+    "Tools I work in"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Next.js",
+       "body": [
+        "Custom, high-performance React websites"
+       ],
+       "list": []
+      },
+      {
+       "title": "WordPress",
+       "body": [
+        "Content management for sites your team updates"
+       ],
+       "list": []
+      },
+      {
+       "title": "Tailwind CSS",
+       "body": [
+        "Consistent, maintainable styling"
+       ],
+       "list": []
+      },
+      {
+       "title": "Vercel / Hostinger",
+       "body": [
+        "Deployment and hosting"
+       ],
+       "list": []
+      },
+      {
+       "title": "Google Tag Manager",
+       "body": [
+        "Event and conversion tracking"
+       ],
+       "list": []
+      },
+      {
+       "title": "Core Web Vitals",
+       "body": [
+        "Performance measurement"
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Who It's For",
+   "h2": [
+    "Who I build websites for"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Small business website design",
+       "body": [
+        "Service businesses that need a clear, credible site explaining what they do, where they work and how to get in touch."
+       ],
+       "list": []
+      },
+      {
+       "title": "Businesses running ads",
+       "body": [
+        "Landing pages matched to each campaign, so paid visitors reach a page about the thing they clicked on."
+       ],
+       "list": []
+      },
+      {
+       "title": "Teams that publish often",
+       "body": [
+        "WordPress sites where staff can add pages, posts and updates without waiting on a developer."
+       ],
+       "list": []
+      },
+      {
+       "title": "Businesses outgrowing their site",
+       "body": [
+        "Redesigns for sites that are slow, hard to update or no longer describe the business accurately."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Proof",
+   "h2": [
+    "Website development case study"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Decordreams · Furniture & interior · WordPress website",
+       "body": [
+        "A WordPress site presenting products and room ideas with clear paths to inquire, plus analytics and Pixel tracking for inquiries, built to support Meta campaigns bringing in furniture buyers."
+       ],
+       "list": [],
+       "links": [
+        "View All Case Studies"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "FAQ",
+   "h2": [
+    "Questions about website development"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "faq",
+     "data": [
+      {
+       "q": "What do your website development services include?",
+       "a": [
+        "My website development services cover planning, copy, design, development and launch for business websites, redesigns and landing pages. Each site is built mobile-first in WordPress or Next.js, with SEO basics, inquiry forms and tracking set up before launch."
+       ]
+      },
+      {
+       "q": "Should I choose WordPress or Next.js?",
+       "a": [
+        "Choose WordPress if your team will publish content often and wants to edit pages without a developer. Choose Next.js when speed, custom functionality or performance matter more than self-editing. I recommend one after discovery, based on your goals and who will maintain the site."
+       ]
+      },
+      {
+       "q": "Do you write the website copy?",
+       "a": [
+        "Yes. Copywriting is part of the process, because a clear message matters as much as the design. I write the copy from your input and you review it before design starts."
+       ]
+      },
+      {
+       "q": "Can you redesign my website without losing search traffic?",
+       "a": [
+        "A redesign can keep existing search visibility if it's planned carefully. I keep or improve metadata on pages that matter, map old URLs to new ones and set up redirects, which reduces the risk of losing traffic, though no one can guarantee rankings."
+       ]
+      },
+      {
+       "q": "Will the website work on phones?",
+       "a": [
+        "Yes. Every site is designed mobile-first and tested across devices before launch, since most traffic, especially from social ads, arrives on phones."
+       ]
+      },
+      {
+       "q": "What do you need from me to start?",
+       "a": [
+        "I need your logo and brand guidelines if you have them, information about your services or products, any photos you want to use, and access to your domain and hosting. For a redesign, access to the current site and its analytics also helps."
+       ]
+      },
+      {
+       "q": "Do you provide support after launch?",
+       "a": [
+        "Yes. I offer ongoing support for updates, performance monitoring and improvements after launch; the scope is agreed separately from the build."
+       ]
+      },
+      {
+       "q": "How long does a website project take?",
+       "a": [
+        "It depends on the number of pages, how ready your content is, the integrations needed and how quickly feedback comes back. A single landing page is a much smaller project than a full site, and I give you a timeline in the proposal once the scope is clear.",
+        "Works Well With"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": null,
+   "h2": [
+    "Services that work with a new website"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "SEO",
+       "body": [
+        "Ongoing search optimization once the site is live."
+       ],
+       "list": []
+      },
+      {
+       "title": "Conversion Optimization",
+       "body": [
+        "Improving pages once there is real traffic data to work from."
+       ],
+       "list": []
+      },
+      {
+       "title": "Shopify Development",
+       "body": [
+        "For online stores built on Shopify."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Work With Me",
+   "h2": [
+    "Tell me about your website project"
+   ],
+   "intro": [
+    "Share what the site needs to do, roughly how many pages you expect, and a link to your current site if you have one. I'll reply with questions and a suggested approach."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "What happens next",
+       "body": [],
+       "list": [
+        "I review your business, current site and goals.",
+        "We talk through the project on a call.",
+        "You receive a proposal with scope and next steps."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,467 @@
+{
+ "slug": "services_google-ads",
+ "title": "Google Ads Expert for Search & Shopping | Umer Iftikhar",
+ "description": "Umer Iftikhar is a Google Ads expert in Karachi managing Search, Shopping and Performance Max campaigns for ecommerce sales and lead generation.",
+ "hero": {
+  "eyebrow": "Google Ads Management",
+  "h1": [
+   "Google Ads Expert for Search, Shopping and Lead Generation"
+  ],
+  "intro": [
+   "I'm Umer Iftikhar, a Google Ads expert based in Karachi, Pakistan. I set up and manage Google Ads campaigns for ecommerce stores that want online sales and for service businesses that want calls and inquiries, working with clients in Pakistan and abroad.",
+   "People searching on Google are often close to a decision. My job is to show your ads for the right searches, keep spend away from irrelevant ones, and make sure conversions are tracked correctly so automated bidding learns from real leads and sales.",
+   "What to expect"
+  ],
+  "bullets": [
+   "Campaigns organized around search intent",
+   "Conversion tracking checked before bidding is automated",
+   "Regular search term and negative keyword reviews"
+  ],
+  "ctas": [
+   "Discuss Your Google Ads",
+   "See a Google Ads Case Study"
+  ]
+ },
+ "sections": [
+  {
+   "eyebrow": "The Problem",
+   "h2": [
+    "Where Google Ads budgets usually leak"
+   ],
+   "intro": [
+    "Most underperforming accounts share a handful of problems. None of them is unusual, and most show up clearly in an audit."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Spend on the wrong searches",
+       "body": [
+        "Broad match without a negative keyword strategy pays for searches that were never going to buy, book or inquire."
+       ],
+       "list": []
+      },
+      {
+       "title": "Performance Max you can't see into",
+       "body": [
+        "Without clear asset groups, audience signals and conversion goals, Performance Max can spend on placements and searches you would never choose."
+       ],
+       "list": []
+      },
+      {
+       "title": "Conversions counted wrongly",
+       "body": [
+        "When page views or button clicks count as conversions, Smart Bidding optimizes toward people who look engaged but don't buy."
+       ],
+       "list": []
+      },
+      {
+       "title": "Clicks sent to the wrong page",
+       "body": [
+        "High-intent searchers land on a slow or generic homepage instead of a page that matches what they searched for."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "What I Manage",
+   "h2": [
+    "What my Google Ads management services include"
+   ],
+   "intro": [
+    "As a Google Ads specialist working independently, I handle your account myself: research, setup, weekly optimization and reporting. Whether you're comparing Google Ads management or PPC management services, the principle is the same: I choose campaign types to fit your goal and the conversion data available, rather than running every type by default."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Search campaigns",
+       "body": [
+        "Keyword research by intent, tightly themed ad groups, responsive search ads and assets, and negative keyword lists that keep spend on relevant searches."
+       ],
+       "list": []
+      },
+      {
+       "title": "Google Shopping ads management",
+       "body": [
+        "Merchant Center feed review and setup, Shopping campaigns structured around your products, and product-level reporting for Shopify and other stores."
+       ],
+       "list": []
+      },
+      {
+       "title": "Performance Max",
+       "body": [
+        "Asset groups, audience signals and conversion goals set deliberately, used once conversion tracking is reliable enough for automation to learn."
+       ],
+       "list": []
+      },
+      {
+       "title": "Tracking and bidding",
+       "body": [
+        "Google Ads conversion actions, enhanced conversions and GA4 linking checked or set up, with bid strategies matched to your conversion volume."
+       ],
+       "list": []
+      },
+      {
+       "title": "Included in Google Ads management",
+       "body": [
+        "Larger measurement projects, such as rebuilding GA4 and Tag Manager or adding server-side tracking, are scoped through my analytics and tracking service. When visitors click but don't convert, the fix often belongs to conversion rate optimization rather than the ads."
+       ],
+       "list": [
+        "Google Ads audit for existing accounts",
+        "Keyword and competitor research",
+        "Campaign planning, build and ongoing PPC management",
+        "Search, Shopping and Performance Max campaigns",
+        "Display and YouTube remarketing where it suits the goal",
+        "Ad copy and asset writing",
+        "Search term reviews and negative keyword management",
+        "Budget and bid strategy management",
+        "Conversion tracking review and setup inside Google Ads",
+        "Merchant Center feed review for ecommerce",
+        "Landing-page recommendations",
+        "Performance reporting"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Process",
+   "h2": [
+    "How I manage your Google Ads account"
+   ],
+   "intro": [
+    "Each step is completed before the next begins, so spend only increases once tracking and structure are in place."
+   ],
+   "items": [
+    {
+     "type": "cta",
+     "data": [
+      "Start With a Google Ads Audit"
+     ]
+    },
+    {
+     "type": "steps",
+     "data": [
+      {
+       "n": "01",
+       "title": "Google Ads audit and research",
+       "body": "I review account history, search terms, conversion settings and competitors, and map keywords by intent and commercial value."
+      },
+      {
+       "n": "02",
+       "title": "Tracking check",
+       "body": "I confirm that conversion actions, enhanced conversions and GA4 linking record real leads and sales before budget is scaled."
+      },
+      {
+       "n": "03",
+       "title": "Campaign build",
+       "body": "I build Search, Shopping or Performance Max campaigns with ad copy, assets and audience signals suited to your goal."
+      },
+      {
+       "n": "04",
+       "title": "Weekly optimization",
+       "body": "I review search terms, add negatives, adjust bids and budgets, and test ads and landing pages based on conversion data."
+      },
+      {
+       "n": "05",
+       "title": "Report and expand",
+       "body": "You get reports on spend, conversions and cost per result. Once core campaigns meet their targets, I recommend where to expand next."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Measurement",
+   "h2": [
+    "How I measure Google Ads performance"
+   ],
+   "intro": [
+    "I report on the outcomes your business cares about, not impressions or clicks on their own."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Ecommerce",
+       "body": [],
+       "list": [
+        "Conversion value and return on ad spend",
+        "Cost per purchase",
+        "Performance by product or product group in Shopping and Performance Max",
+        "Comparison with your store's own sales data"
+       ]
+      },
+      {
+       "title": "Lead generation",
+       "body": [
+        "Google Ads, GA4 and your store or CRM rarely report identical numbers, because each uses different attribution rules. I tell you which figure I use for each decision and why."
+       ],
+       "list": [
+        "Calls, form inquiries and cost per lead",
+        "The search terms that produce leads, not just clicks",
+        "Lead quality, using your feedback on which inquiries became customers",
+        "Impression share on your most important searches"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Tools & Platforms",
+   "h2": [
+    "Tools I work in"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Google Search Ads",
+       "body": [
+        "Keyword campaigns for high-intent searches"
+       ],
+       "list": []
+      },
+      {
+       "title": "Performance Max",
+       "body": [
+        "Cross-channel campaigns with controlled asset groups"
+       ],
+       "list": []
+      },
+      {
+       "title": "Display & YouTube",
+       "body": [
+        "Remarketing and awareness campaigns"
+       ],
+       "list": []
+      },
+      {
+       "title": "Google Merchant Center",
+       "body": [
+        "Product feeds for Shopping and Performance Max"
+       ],
+       "list": []
+      },
+      {
+       "title": "GA4",
+       "body": [
+        "Conversion paths and audience building"
+       ],
+       "list": []
+      },
+      {
+       "title": "Google Tag Manager",
+       "body": [
+        "Conversion and enhanced conversion tags"
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Who It's For",
+   "h2": [
+    "Google Ads for online stores and service businesses"
+   ],
+   "intro": [
+    "The right campaign mix depends on what you sell and how customers buy."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Online stores",
+       "body": [
+        "Shopping and Performance Max campaigns built from your product feed, with conversion value tracked so spend is judged against sales."
+       ],
+       "list": []
+      },
+      {
+       "title": "Service businesses",
+       "body": [
+        "Search campaigns for the services people look for, optimized for calls, inquiries and booked consultations rather than clicks."
+       ],
+       "list": []
+      },
+      {
+       "title": "Accounts already running",
+       "body": [
+        "A Google Ads audit focused on search terms, tracking, structure and landing pages before anything new is built."
+       ],
+       "list": []
+      },
+      {
+       "title": "Ongoing Google Ads campaign management",
+       "body": [
+        "Weekly search term reviews, negatives, bid and budget changes and ad testing, with a note of what changed and why."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Proof",
+   "h2": [
+    "Google Ads case study"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Gul Khan Truck Art Corporate · Corporate gifting · B2B lead generation",
+       "body": [
+        "Google Search campaigns targeting corporate gifting searches, run alongside Meta Ads, SEO and email, with inquiries and quote requests tracked as conversions."
+       ],
+       "list": [],
+       "links": [
+        "View All Case Studies"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "FAQ",
+   "h2": [
+    "Questions about hiring a Google Ads expert"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "faq",
+     "data": [
+      {
+       "q": "What does a Google Ads expert do?",
+       "a": [
+        "A Google Ads expert plans, builds and manages campaigns so ad spend produces leads or sales. In my work that means keyword research, campaign setup, ad copy, conversion tracking checks, bid and budget management, search term reviews and regular reporting."
+       ]
+      },
+      {
+       "q": "Should I use Search, Shopping or Performance Max?",
+       "a": [
+        "It depends on what you sell and how much conversion data you have. Service businesses usually start with Search, which captures people looking for a specific service. Online stores often use Shopping or Performance Max built on a product feed. Performance Max works better once conversion tracking is reliable and there are enough conversions for it to learn from, and many accounts use more than one type with clear roles."
+       ]
+      },
+      {
+       "q": "How much should I spend on Google Ads?",
+       "a": [
+        "There is no single right budget; it depends on click costs in your market, how often visitors convert and how many conversions you need. I estimate click costs and likely volumes during keyword research and recommend a starting budget based on those numbers."
+       ]
+      },
+      {
+       "q": "Is your management fee separate from the ad spend?",
+       "a": [
+        "Yes. Your ad spend is paid directly to Google from your own Google Ads account. My management fee is a separate charge, which I quote after reviewing your account and goals."
+       ]
+      },
+      {
+       "q": "What does a Google Ads audit include?",
+       "a": [
+        "A Google Ads audit reviews account structure, search terms, negative keywords, conversion tracking, bid strategies, ads and assets, and the landing pages ads send people to. It's the same review a Google Ads consultant would do before changing anything, and you receive the findings in priority order before ongoing management begins."
+       ]
+      },
+      {
+       "q": "What access do you need to my accounts?",
+       "a": [
+        "I need access to your Google Ads account, and for ecommerce, your Merchant Center account. Access to GA4 and Google Tag Manager is needed if tracking has to be checked or changed. I work inside your own accounts, so the campaigns and data stay with you."
+       ]
+      },
+      {
+       "q": "How do you measure Google Ads results?",
+       "a": [
+        "I measure results by conversions and cost per conversion, plus conversion value and return on ad spend for ecommerce. For lead generation I also ask which inquiries became customers, because a cheap lead that never buys isn't a good result. I compare Google Ads figures with GA4 and your own sales or CRM data."
+       ]
+      },
+      {
+       "q": "How long before you can tell whether Google Ads is working?",
+       "a": [
+        "Search campaigns can start producing clicks and inquiries soon after launch, but judging performance takes enough conversions to compare. Budget, competition, conversion rate and the length of your sales cycle all affect how long that takes, so I agree a review point with you at the start instead of promising a fixed timeline.",
+        "Works Well With"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": null,
+   "h2": [
+    "Services that support your Google Ads"
+   ],
+   "intro": [],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "Analytics & Tracking",
+       "body": [
+        "GA4, Tag Manager and enhanced conversions work beyond the ad account itself."
+       ],
+       "list": []
+      },
+      {
+       "title": "Conversion Optimization",
+       "body": [
+        "Landing-page improvements when visitors click but don't inquire or buy."
+       ],
+       "list": []
+      },
+      {
+       "title": "Meta Ads",
+       "body": [
+        "Facebook and Instagram campaigns that reach people before they start searching."
+       ],
+       "list": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "eyebrow": "Work With Me",
+   "h2": [
+    "Talk to a Google Ads expert about your account"
+   ],
+   "intro": [
+    "Tell me what you sell, where your customers are, and whether you already run Google Ads. If you do, include your approximate monthly spend and the conversions you currently track. I'll review it and reply with the opportunities I see."
+   ],
+   "items": [
+    {
+     "type": "cards",
+     "data": [
+      {
+       "title": "What happens next",
+       "body": [],
+       "list": [
+        "I review your business, account and tracking.",
+        "We talk through what I found on a strategy call.",
+        "You receive a prioritized plan with scope and next steps."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
