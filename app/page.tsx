@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Vignette from "@/components/Vignette";
 import CtaBand from "@/components/CtaBand";
+import MotionServiceCard from "@/components/motion/MotionServiceCard";
 import Carousel from "@/components/Carousel";
 import WorkCard from "@/components/WorkCard";
 import { Faq } from "@/components/Sections";
@@ -134,6 +135,7 @@ export default function Home() {
                 )}
               </Link>
             ))}
+            <MotionServiceCard />
             <Link href="/tools/roas-calculator" className="band-dark group relative flex h-full flex-col justify-between overflow-hidden rounded-[22px] p-6" draggable={false}>
               <div aria-hidden="true" className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-[radial-gradient(closest-side,rgba(229,57,53,.40),transparent)]" />
               <span className="eyebrow relative w-fit">Free tool</span>

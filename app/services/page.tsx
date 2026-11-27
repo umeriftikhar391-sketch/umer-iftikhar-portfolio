@@ -7,6 +7,7 @@ import { ArrowUpRight, Check } from "@/components/ui";
 import { getPage } from "@/lib/content";
 import { SERVICES } from "@/lib/site";
 import { JsonLd, breadcrumbs } from "@/lib/schema";
+import MotionServiceCard from "@/components/motion/MotionServiceCard";
 
 const page = getPage("services");
 export const metadata: Metadata = { title: page.title, description: page.description, alternates: { canonical: "/services" } };
@@ -39,6 +40,7 @@ export default function Services() {
             );
           })}
         </div>
+        <div className="wrap mt-4" data-reveal><MotionServiceCard wide /></div>
       </section>
       {bottleneck && (
         <section className="bg-paper-2/70 py-14 md:py-16">

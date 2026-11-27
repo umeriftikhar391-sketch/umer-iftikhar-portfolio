@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { NAV, SERVICES, SITE } from "@/lib/site";
+import { MOTION_GRAPHICS, NAV, SERVICES, SITE, activeNav } from "@/lib/site";
 import { BookButton, WhatsAppButton } from "./ui";
 
 export default function MobileMenu() {
@@ -25,7 +25,9 @@ export default function MobileMenu() {
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
-  const isActive = (href: string) => pathname === href || pathname.startsWith(`${href}/`);
+  const items = [...NAV, { href: "/contact", label: "Contact" }];
+  const current = activeNav(pathname, items);
+  const isActive = (href: string) => href === current;
 
   return (
     <>
@@ -52,7 +54,7 @@ export default function MobileMenu() {
           className="mm-panel fixed inset-x-3 top-[84px] z-40 max-h-[calc(100dvh-100px)] overflow-y-auto overscroll-contain rounded-3xl bg-paper p-6 shadow-2xl ring-1 ring-line"
         >
           <ul className="space-y-1">
-            {[...NAV, { href: "/contact", label: "Contact" }].map((n) => (
+            {items.map((n) => (
               <li key={n.href}>
                 <Link
                   href={n.href}
@@ -68,7 +70,7 @@ export default function MobileMenu() {
           </ul>
           <p className="label mt-6 mb-2 px-2">Services</p>
           <ul className="grid grid-cols-2 gap-x-3">
-            {SERVICES.map((s) => (
+            {[...SERVICES, { slug: MOTION_GRAPHICS.slug, name: MOTION_GRAPHICS.name }].map((s) => (
               <li key={s.slug}>
                 <Link href={`/services/${s.slug}`} onClick={() => setOpen(false)} className="block rounded-lg px-2 py-2.5 text-[0.95rem] text-ink-2 active:bg-ink/5">{s.name}</Link>
               </li>

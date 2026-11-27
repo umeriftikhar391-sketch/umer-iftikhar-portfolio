@@ -4,23 +4,24 @@
 // Sized with container-query units so the same markup works as a hero, a configurator stage or a 340px preview.
 // Pauses offscreen; parallax follows the pointer; reduced motion shows the finished, still frame.
 import { useEffect, useRef } from "react";
+import Image from "next/image";
 import { INDUSTRIES, type Industry } from "@/lib/motion-demos";
 
-function Visual({ v }: { v: Industry["visual"] }) {
-  switch (v) {
-    case "plate":
-      return (<><i className="mk-l mk-plate" style={{ "--z": 1 } as React.CSSProperties} /><i className="mk-l mk-food" style={{ "--z": 3 } as React.CSSProperties} />{[0, 1, 2].map((k) => <i key={k} className="mk-l mk-steam" style={{ "--z": 5, "--k": k } as React.CSSProperties} />)}</>);
-    case "chart":
-      return (<><i className="mk-l mk-card" style={{ "--z": 1 } as React.CSSProperties} /><span className="mk-l mk-bars" style={{ "--z": 3 } as React.CSSProperties}>{[38, 52, 46, 64, 58, 78, 92].map((h, k) => <i key={k} style={{ "--h": h, "--k": k } as React.CSSProperties} />)}</span><i className="mk-l mk-kpi" style={{ "--z": 6 } as React.CSSProperties} /></>);
-    case "arches":
-      return (<>{[0, 1, 2].map((k) => <i key={k} className="mk-l mk-arch" style={{ "--z": 1 + k * 2, "--k": k } as React.CSSProperties} />)}</>);
-    case "skyline":
-      return (<><i className="mk-l mk-moon" style={{ "--z": 1 } as React.CSSProperties} />{[0, 1, 2, 3, 4].map((k) => <i key={k} className="mk-l mk-tower" style={{ "--z": 2 + (k % 3) * 2, "--k": k } as React.CSSProperties} />)}</>);
-    case "rings":
-      return (<>{[0, 1, 2].map((k) => <i key={k} className="mk-l mk-ring" style={{ "--z": 1 + k * 2, "--k": k } as React.CSSProperties} />)}<i className="mk-l mk-dot" style={{ "--z": 7 } as React.CSSProperties} /></>);
-    default:
-      return (<><i className="mk-l mk-aurora" style={{ "--z": 1 } as React.CSSProperties} /><i className="mk-l mk-sun" style={{ "--z": 2 } as React.CSSProperties} />{[0, 1, 2].map((k) => <i key={k} className="mk-l mk-peak" style={{ "--z": 3 + k * 2, "--k": k } as React.CSSProperties} />)}</>);
-  }
+function Visual({ ind }: { ind: Industry }) {
+  const z = (n: number) => ({ "--z": n }) as React.CSSProperties;
+  return (
+    <>
+      <span className="mk-l mk-photo" style={z(1)}>
+        <Image src={ind.photo.src} alt="" fill sizes="(min-width: 1024px) 30vw, 50vw" style={{ objectPosition: ind.photo.pos }} />
+      </span>
+      <span className="mk-l mk-float" style={z(6)}>
+        <small>{ind.card[0]}</small>
+        <b>{ind.card[1]}</b>
+        {ind.visual === "chart" && <span className="mk-bars">{[38, 52, 46, 64, 58, 78, 92].map((h, k) => <i key={k} style={{ "--h": h } as React.CSSProperties} />)}</span>}
+        {ind.visual === "rings" && <span className="mk-ring" />}
+      </span>
+    </>
+  );
 }
 
 export default function Mock({ industry, style, label = true }: { industry: string; style: string; label?: boolean }) {
@@ -69,13 +70,14 @@ export default function Mock({ industry, style, label = true }: { industry: stri
                 <svg className="mk-cursor" viewBox="0 0 18 20"><path d="M2 1.5v15l4.2-3.7 2.6 5.8 2.6-1.2-2.6-5.7h5.7z" fill="#111" stroke="#fff" strokeWidth="1.3" strokeLinejoin="round" /></svg>
               </span>
             </div>
-            <div className="mk-vis"><Visual v={ind.visual} /></div>
-            <div className="mk-strip"><span>{[...Array(12)].map((_, k) => <i key={k} style={{ "--k": k % 6 } as React.CSSProperties} />)}</span></div>
+            <div className="mk-vis"><Visual ind={ind} /></div>
+            <div className="mk-strip"><span>{[...Array(10)].map((_, k) => <i key={k} style={{ backgroundImage: `url(${ind.photo.src})`, backgroundPosition: `${(k % 5) * 25}% ${40 + (k % 3) * 15}%` }} />)}</span></div>
           </div>
         </div>
         <div className="mk-page mk-b">
+          <Image src={ind.photo.src} alt="" fill sizes="(min-width: 1024px) 60vw, 100vw" className="mk-b-photo" style={{ objectPosition: ind.photo.pos }} />
           <p className="mk-big">{ind.page2}</p>
-          <span className="mk-tiles"><i /><i /><i /></span>
+          <span className="mk-b-line">{ind.card[1]}</span>
         </div>
         <div className="mk-page mk-c">
           <p className="mk-big mk-big--sm">{ind.page3}</p>

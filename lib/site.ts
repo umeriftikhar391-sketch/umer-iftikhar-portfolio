@@ -23,9 +23,15 @@ export const SITE = {
   },
 };
 
+/** The nav item that owns a path: the longest matching href wins, so /services/motion-graphics lights "Motion", not "Services". */
+export function activeNav(pathname: string, items: { href: string }[]) {
+  return items.filter((n) => pathname === n.href || pathname.startsWith(`${n.href}/`)).sort((a, b) => b.href.length - a.href.length)[0]?.href;
+}
+
 export const NAV = [
   { href: "/case-studies", label: "Work" },
   { href: "/services", label: "Services" },
+  { href: "/services/motion-graphics", label: "Motion" },
   { href: "/tools/roas-calculator", label: "ROAS Calculator" },
   { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
