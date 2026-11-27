@@ -6,7 +6,7 @@ import { Arrow } from "./ui";
 // Short form (4 fields) on the homepage / CTA band; full variant on /contact.
 // Posts to /api/contact, which emails the lead (EMAIL_USER / EMAIL_PASSWORD on Hostinger).
 // If delivery fails, it offers a prefilled WhatsApp / email send so no lead is lost.
-export default function LeadForm({ full = false, dark = false, loc, service, submitLabel }: { full?: boolean; dark?: boolean; loc: string; service?: string; submitLabel?: string }) {
+export default function LeadForm({ full = false, dark = false, loc, service, submitLabel, hiddenDetails }: { full?: boolean; dark?: boolean; loc: string; service?: string; submitLabel?: string; hiddenDetails?: string }) {
   const [state, setState] = useState<"idle" | "sending" | "done" | "fallback">("idle");
   const [msg, setMsg] = useState("");
   const [error, setError] = useState("");
@@ -73,6 +73,7 @@ export default function LeadForm({ full = false, dark = false, loc, service, sub
   return (
     <form onSubmit={onSubmit} className="grid gap-4" aria-label="Project enquiry">
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
+      {hiddenDetails && !full && <input type="hidden" name="details" value={hiddenDetails} />}
       <div className="grid gap-4 sm:grid-cols-2">
         <div className={full ? "" : "sm:col-span-2"}>
           <label className={lab} htmlFor={`${loc}-name`}>Name</label>

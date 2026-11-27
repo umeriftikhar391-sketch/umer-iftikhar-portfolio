@@ -1,14 +1,18 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import LeadForm from "@/components/LeadForm";
 import { WhatsAppButton } from "@/components/ui";
-import MotionStage from "@/components/motion/MotionStage";
 import MotionFx from "@/components/motion/MotionFx";
+import HeroReel from "@/components/motion/HeroReel";
+import Configurator from "@/components/motion/Configurator";
+import Mock from "@/components/motion/Mock";
+import ProjectPreview from "@/components/motion/ProjectPreview";
+import QuoteForm from "@/components/motion/QuoteForm";
+import { STYLES } from "@/lib/motion-demos";
 import { MOTION_GRAPHICS } from "@/lib/site";
 import { JsonLd, breadcrumbs, serviceSchema } from "@/lib/schema";
 
-// Immersive landing page. The case study is a real build (SMOKE & STACK, a concept site), captured as a
-// scroll-scrubbed frame sequence. No prices exist in the project, so pricing is quote-based.
+// Motion websites for any industry. The previews are live code with fictional sample brands (labelled on the page);
+// the one real build (SMOKE & STACK, a concept) sits behind a "Preview the build" button. Pricing is quote-based.
 const TITLE = "Motion Graphics Services for Websites & Ads";
 const DESCRIPTION = "Bring your website, ads, and product demos to life with affordable motion graphics services. Tell us what you need and get a project quote.";
 const PATH = MOTION_GRAPHICS.path;
@@ -17,18 +21,11 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: PATH },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: PATH, images: [{ url: "/work/smoke-stack/poster.jpg", width: 1120, height: 700 }] },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: PATH },
 };
 
-const MANIFESTO = "A static page tells people what you do. A moving one shows them, and they remember it.";
-
-const BUILDS = [
-  { name: "Scroll stories", line: "Your product explained one scroll at a time." },
-  { name: "3D and WebGL", line: "Objects people can turn, open and explore." },
-  { name: "Kinetic type", line: "Headlines that react to the reader." },
-  { name: "Micro-interactions", line: "Buttons, forms and icons that answer back." },
-  { name: "Motion graphics", line: "Hero loops, animated ads and explainers." },
-];
+// Which sample industry demonstrates each style in the "Styles I build" rows.
+const ROW_INDUSTRY: Record<string, string> = { kinetic: "restaurant", parallax: "travel", "3d": "realestate", scroll: "fitness", transition: "fashion", micro: "saas", gallery: "fashion", loader: "saas" };
 
 const OFFER = [
   { name: "A hero moment", line: "One animation at the top of your site. The fastest way to start." },
@@ -36,10 +33,10 @@ const OFFER = [
   { name: "A full motion site", line: "Design and build, with every section moving." },
 ];
 
-/* Animated state icons, ported from 21st.dev "Animated State Icons" (dev.yadhakim) to CSS-only loops. */
-function SendIcon({ className = "" }: { className?: string }) {
+/* Paper plane from 21st.dev "Animated State Icons" (dev.yadhakim), ported to a CSS-only loop. */
+function SendIcon() {
   return (
-    <svg className={`mx-send ${className}`} viewBox="0 0 40 40" fill="none" aria-hidden="true">
+    <svg className="mx-send" viewBox="0 0 40 40" fill="none" aria-hidden="true">
       <g className="mx-send-plane">
         <path d="M34 6L16 20l-6-2L34 6z" stroke="currentColor" strokeWidth="2.4" strokeLinejoin="round" />
         <path d="M34 6L22 34l-6-14" stroke="currentColor" strokeWidth="2.4" strokeLinejoin="round" />
@@ -47,96 +44,71 @@ function SendIcon({ className = "" }: { className?: string }) {
     </svg>
   );
 }
-function MicroIcons() {
-  return (
-    <div className="mx-icons" aria-hidden="true">
-      <svg viewBox="0 0 40 40" fill="none">
-        <circle cx="20" cy="20" r="16" stroke="currentColor" strokeWidth="2" opacity=".25" />
-        <circle className="mx-ic-spin" cx="20" cy="20" r="16" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeDasharray="25 75" pathLength="100" />
-        <path className="mx-ic-check" d="M12 20l6 6 10-12" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" pathLength="1" />
-      </svg>
-      <svg viewBox="0 0 40 40" fill="none" className="mx-ic-pp">
-        <g className="mx-ic-play"><polygon points="14,10 30,20 14,30" fill="currentColor" /></g>
-        <g className="mx-ic-pause"><rect x="12" y="10" width="5" height="20" rx="1.5" fill="currentColor" /><rect x="23" y="10" width="5" height="20" rx="1.5" fill="currentColor" /></g>
-      </svg>
-      <SendIcon className="mx-send--loop" />
-    </div>
-  );
-}
-
-function Preview({ i }: { i: number }) {
-  if (i === 0) return <Image src="/work/smoke-stack/f040.jpg" alt="" fill sizes="360px" className="object-cover" />;
-  if (i === 1) return <Image src="/work/smoke-stack/f010.jpg" alt="" fill sizes="360px" className="object-cover" />;
-  if (i === 2) return <div className="mx-kin-demo"><span>m</span><span>o</span><span>v</span><span>e</span></div>;
-  if (i === 3) return <MicroIcons />;
-  return (
-    <div className="mx-mg-demo">
-      {[0, 1, 2, 3, 4].map((b) => <span key={b} style={{ animationDelay: `${b * 0.12}s` }} />)}
-      <em>-30%</em>
-    </div>
-  );
-}
 
 export default function MotionGraphicsPage() {
   return (
     <div className="mx">
       <JsonLd data={[serviceSchema(MOTION_GRAPHICS.name, DESCRIPTION, PATH), breadcrumbs([{ name: "Services", path: "/services" }, { name: MOTION_GRAPHICS.name, path: PATH }])]} />
-      {/* Skip the loader on repeat visits in this tab, before first paint. */}
-      <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('mx-js');try{sessionStorage.getItem('mx-seen')&&document.documentElement.classList.add('mx-seen')}catch(e){}" }} />
-      <div className="mx-loader" aria-hidden="true">
-        <span className="mx-loader-label">Loading the motion</span>
-        <span className="mx-loader-count" data-loader-count>000</span>
-      </div>
 
-      {/* 1. Hero + the signature: the real build, scrubbed by scroll */}
-      <MotionStage />
-
-      {/* 2. Statement, lit word by word */}
-      <section aria-label="Why motion" className="mx-statement">
-        <p className="wrap mx-words" data-words>
-          {MANIFESTO.split(" ").map((w, i) => <span key={i}>{w} </span>)}
-        </p>
+      {/* 1. Hero: range first, a live reel of industries x motion styles */}
+      <section className="mx-hero" aria-labelledby="mx-title">
+        <div className="wrap mx-hero-grid">
+          <div className="mx-copy">
+            <h1 id="mx-title" className="mx-h1">
+              Websites that <span className="whitespace-nowrap"><span className="mx-kinetic" data-kinetic>{"move".split("").map((ch, i) => <span key={i}>{ch}</span>)}</span>,</span> for any industry.
+            </h1>
+            <p className="mx-lede mt-6 max-w-[34ch]">Motion graphics services and award-style motion websites, built for your brand.</p>
+            <div className="mt-9 flex flex-wrap items-center gap-3">
+              <a href="#quote" className="btn btn-primary" data-cta="get_quote" data-loc="mg_hero" data-cursor="Go">Get a Quote</a>
+              <a href="#build" className="btn btn-ghost-light" data-cta="see_motion" data-loc="mg_hero">See the Motion</a>
+            </div>
+          </div>
+          <HeroReel />
+        </div>
       </section>
 
-      {/* 3. What I build: hover rows with a floating preview */}
-      <section aria-labelledby="build-title" className="mx-section">
+      {/* 2. Build your preview */}
+      <section id="build" aria-labelledby="build-title" className="mx-section scroll-mt-20">
         <div className="wrap">
-          <h2 id="build-title" className="mx-h2">What I build</h2>
+          <div className="mx-head" data-reveal>
+            <h2 id="build-title" className="mx-h2">Pick an industry. Pick a motion.</h2>
+            <p className="mx-lede">Every preview is live code, not a video.</p>
+          </div>
+          <Configurator />
+        </div>
+      </section>
+
+      {/* 3. Styles I build: hover rows, each previewing its style */}
+      <section aria-labelledby="styles-title" className="mx-section">
+        <div className="wrap">
+          <h2 id="styles-title" className="mx-h2">Styles I build</h2>
           <ul className="mx-rows" data-hover-list>
-            {BUILDS.map((b, i) => (
-              <li key={b.name} className="mx-row" data-preview={i} data-cursor="Look">
+            {STYLES.map((s, i) => (
+              <li key={s.id} className="mx-row" data-preview={i} data-cursor="Look">
                 <span className="mx-row-num">{String(i + 1).padStart(2, "0")}</span>
-                <span className="mx-row-name">{b.name}</span>
-                <span className="mx-row-line">{b.line}</span>
-                <span className="mx-row-media" aria-hidden="true"><Preview i={i} /></span>
+                <span className="mx-row-name">{s.name}</span>
+                <span className="mx-row-line">{s.line}</span>
+                <span className="mx-row-media"><Mock industry={ROW_INDUSTRY[s.id]} style={s.id} label={false} /></span>
               </li>
             ))}
           </ul>
         </div>
         <div className="mx-preview" aria-hidden="true">
-          {BUILDS.map((b, i) => <div key={b.name} className="mx-preview-item" data-preview-item={i}><Preview i={i} /></div>)}
+          {STYLES.map((s, i) => <div key={s.id} className="mx-preview-item" data-preview-item={i}><Mock industry={ROW_INDUSTRY[s.id]} style={s.id} label={false} /></div>)}
         </div>
       </section>
 
-      {/* 4. The rest of the build */}
-      <section aria-labelledby="rest-title" className="mx-section mx-rest">
+      {/* 4. One build, on request */}
+      <section aria-labelledby="work-title" className="mx-section">
         <div className="wrap grid gap-10 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-5" data-reveal>
-            <h2 id="rest-title" className="mx-h2">Every section had its own motion.</h2>
-            <ul className="mx-facts">
-              <li>The patty scene is a canvas animation scrubbed by scroll, from 20 to 260°C.</li>
-              <li>The menu is a pinned horizontal track with 3D tilt on every card.</li>
-              <li>A reduced-motion version keeps it usable for everyone.</li>
-            </ul>
+            <h2 id="work-title" className="mx-h2">See one I built.</h2>
+            <p className="mx-lede mt-6 max-w-[36ch]">SMOKE &amp; STACK, a restaurant concept. A 3D burger that comes apart, layer by layer, as you scroll.</p>
+            <div className="mt-8"><ProjectPreview /></div>
           </div>
-          <div className="mx-stills lg:col-span-7">
-            <figure className="mx-still" data-parallax="-60" data-cursor="View">
-              <Image src="/work/smoke-stack/patty.jpg" alt="SMOKE & STACK patty section with a seared patty and a 260°C counter" width={1120} height={700} sizes="(min-width: 1024px) 40vw, 90vw" />
-            </figure>
-            <figure className="mx-still mx-still--b" data-parallax="50" data-cursor="View">
-              <Image src="/work/smoke-stack/menu.jpg" alt="SMOKE & STACK menu with burger cards on a horizontal track" width={1120} height={700} sizes="(min-width: 1024px) 40vw, 90vw" />
-            </figure>
-          </div>
+          <figure className="mx-still lg:col-span-7" data-parallax="30" data-cursor="View">
+            <Image src="/work/smoke-stack/poster.jpg" alt="SMOKE & STACK home screen with a 3D burger" width={1120} height={700} sizes="(min-width: 1024px) 56vw, 92vw" />
+          </figure>
         </div>
       </section>
 
@@ -158,7 +130,7 @@ export default function MotionGraphicsPage() {
       </section>
 
       {/* 6. CTA + inquiry */}
-      <section id="quote" data-final-cta aria-labelledby="quote-title" className="mx-section mx-cta">
+      <section id="quote" data-final-cta aria-labelledby="quote-title" className="mx-section mx-cta scroll-mt-20">
         <div className="wrap">
           <h2 id="quote-title" className="mx-fill" data-fill>
             <span className="mx-fill-base">Let&apos;s make it move.</span>
@@ -166,7 +138,7 @@ export default function MotionGraphicsPage() {
           </h2>
           <div className="mt-12 grid gap-12 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <p className="mx-lede">Tell me what you want to animate. I reply personally with a quote.</p>
+              <p className="mx-lede">Tell me your industry and what you want to animate. I reply personally with a quote.</p>
               <a href="#quote-form" className="mx-orb" data-magnetic-orb data-cta="get_quote" data-loc="mg_cta_orb" data-cursor="Go">
                 <span>Get a Quote</span>
                 <SendIcon />
@@ -174,7 +146,7 @@ export default function MotionGraphicsPage() {
             </div>
             <div id="quote-form" className="scroll-mt-28 lg:col-span-7">
               <div className="mx-form">
-                <LeadForm dark loc="mg_quote_form" service={MOTION_GRAPHICS.name} submitLabel="Get a Quote" />
+                <QuoteForm />
                 <div className="mt-5 border-t border-paper/15 pt-5 text-center">
                   <WhatsAppButton loc="mg_quote" className="btn-ghost-light btn-sm" label="Prefer WhatsApp?" />
                 </div>

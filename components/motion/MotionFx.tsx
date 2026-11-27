@@ -1,7 +1,7 @@
 "use client";
 
 // Page-level motion for /services/motion-graphics. Everything is progressive: the server HTML is complete and
-// readable; this adds the loader counter, follower cursor, kinetic letters, hover previews, a magnetic button
+// readable; this adds the follower cursor, kinetic letters, hover previews, a magnetic button
 // and scroll-scrubbed reveals. transform/opacity only, one rAF per frame, nothing runs under reduced motion.
 import { useEffect } from "react";
 
@@ -19,31 +19,6 @@ export default function MotionFx() {
       cleanups.push(() => t.removeEventListener(ev, fn as EventListener));
     };
 
-    // ── Loader: counts real frame loading (first 24 frames), min 700ms, max 2s ──
-    const html = document.documentElement;
-    const loaderCount = root.querySelector<HTMLElement>("[data-loader-count]");
-    if (!html.classList.contains("mx-seen") && !reduce && loaderCount) {
-      const t0 = performance.now();
-      let target = 0, shown = 0, done = false, raf = 0;
-      const finish = () => {
-        if (done) return; done = true;
-        html.classList.add("mx-loaded");
-        try { sessionStorage.setItem("mx-seen", "1"); } catch {}
-      };
-      const tick = () => {
-        const elapsed = performance.now() - t0;
-        const goal = Math.max(target, Math.min(1, elapsed / 2000));
-        shown = lerp(shown, goal, 0.12);
-        loaderCount.textContent = String(Math.round(shown * 100)).padStart(3, "0");
-        if ((shown > 0.985 && elapsed > 700) || elapsed > 2400) { loaderCount.textContent = "100"; finish(); return; }
-        raf = requestAnimationFrame(tick);
-      };
-      raf = requestAnimationFrame(tick);
-      on(window, "mx-frames", (e: CustomEvent<number>) => { target = Math.min(1, e.detail); });
-      cleanups.push(() => cancelAnimationFrame(raf));
-    } else {
-      html.classList.add("mx-loaded");
-    }
     if (reduce) return () => cleanups.forEach((f) => f());
 
     // ── Pointer-driven effects (desktop only) ──
