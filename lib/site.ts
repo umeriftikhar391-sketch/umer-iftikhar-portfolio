@@ -31,6 +31,9 @@ export const NAV = [
   { href: "/about", label: "About" },
 ];
 
+// Standalone service landing pages (own route, not driven by migrated content).
+export const MOTION_GRAPHICS = { slug: "motion-graphics", name: "Motion Graphics", path: "/services/motion-graphics" } as const;
+
 export type Service = {
   slug: string;
   name: string;

@@ -28,7 +28,9 @@
   color-scheme: light;
 }
 
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 96px; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+a, button, summary, [role="button"] { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
 
 body {
   background: var(--color-paper);
@@ -36,7 +38,6 @@ body {
   font-family: var(--font-sans);
   font-feature-settings: "ss01", "cv11";
   -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
 }
 
 ::selection { background: var(--color-brand); color: #fff; }
@@ -87,9 +88,11 @@ body {
   display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
   height: var(--h); padding-inline: 1.4rem; border-radius: 999px;
   font-weight: 600; font-size: 0.98rem; letter-spacing: -0.01em; white-space: nowrap;
-  transition: background-color 0.25s, color 0.25s, box-shadow 0.35s var(--ease-out-expo), transform 0.35s var(--ease-out-expo);
-  will-change: transform;
+  transition: background-color 0.25s, color 0.25s, box-shadow 0.35s var(--ease-out-expo), transform 0.2s var(--ease-out-expo);
 }
+.btn:active { transform: scale(0.97); }
+[data-magnetic] { transition: transform 0.45s var(--ease-out-expo); }
+[data-magnetic].is-near { transition-duration: 0.12s; will-change: transform; }
 .btn-primary { background: #d32f2f; color: #fff; box-shadow: 0 10px 30px -12px rgb(229 57 53 / 0.7); }
 .btn-primary:hover { background: #b71c1c; box-shadow: 0 16px 36px -12px rgb(229 57 53 / 0.8); }
 .btn-ghost { background: transparent; color: var(--color-ink); box-shadow: inset 0 0 0 1.5px var(--color-ink); }
@@ -144,29 +147,41 @@ body {
 }
 
 /* Logo marquee */
-.marquee { --gap: clamp(2.5rem, 6vw, 5rem); display: flex; overflow: hidden; user-select: none; mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
-.marquee__track { display: flex; flex-shrink: 0; align-items: center; gap: var(--gap); padding-right: var(--gap); animation: marquee 38s linear infinite; }
-.marquee:hover .marquee__track { animation-play-state: paused; }
+.marquee { --gap: clamp(2.5rem, 6vw, 5rem); --fade: var(--color-paper); position: relative; display: flex; overflow: hidden; user-select: none; contain: paint; }
+.marquee::before, .marquee::after { content: ""; position: absolute; top: 0; bottom: 0; z-index: 1; width: 10%; pointer-events: none; }
+.marquee::before { left: 0; background: linear-gradient(90deg, var(--fade), transparent); }
+.marquee::after { right: 0; background: linear-gradient(270deg, var(--fade), transparent); }
+.marquee__track { display: flex; flex-shrink: 0; align-items: center; gap: var(--gap); padding-right: var(--gap); animation: marquee 38s linear infinite; will-change: transform; }
+.marquee:hover .marquee__track, .marquee:not([data-on="true"]) .marquee__track { animation-play-state: paused; }
 @keyframes marquee { to { transform: translateX(-100%); } }
-.logo-mono { filter: grayscale(1) contrast(1.1); opacity: 0.6; transition: filter 0.4s, opacity 0.4s; }
-.logo-mono:hover { filter: none; opacity: 1; }
+.logo-mono { filter: grayscale(1) contrast(1.1); opacity: 0.6; }
 .wordmark { font-weight: 700; letter-spacing: -0.03em; font-size: 1.55rem; color: var(--color-ink); opacity: 0.55; transition: opacity 0.3s, color 0.3s; white-space: nowrap; }
 .wordmark:hover { opacity: 1; color: var(--color-brand-ink); }
 
 /* Bento vignettes (pure CSS/SVG loops) */
-.vig { position: relative; height: 120px; border-radius: 14px; background: var(--color-paper-2); overflow: hidden; }
+.vig { position: relative; height: 120px; border-radius: 14px; background: var(--color-paper-2); overflow: hidden; contain: paint; }
+/* Offscreen vignettes are paused (Motion.tsx sets data-on while visible) */
+.vig:not([data-on="true"]) * { animation-play-state: paused !important; }
+.vig-ring { transform-box: fill-box; transform-origin: center; }
 .vig > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-@keyframes vig-pulse { 0% { r: 6; opacity: 0.9; } 100% { r: 54; opacity: 0; } }
+@keyframes vig-pulse { 0% { transform: scale(0.11); opacity: 0.9; } 100% { transform: scale(1); opacity: 0; } }
 @keyframes vig-draw { from { stroke-dashoffset: 260; } to { stroke-dashoffset: 0; } }
 @keyframes vig-bar { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
 @keyframes vig-blink { 50% { opacity: 0; } }
 @keyframes vig-flow { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
 @keyframes vig-drop { 0% { transform: translateY(-14px); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translateY(58px); opacity: 0; } }
 @keyframes vig-bounce { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-8px); } }
-@keyframes vig-type { 0%, 10% { width: 0; } 60%, 90% { width: 62%; } 100% { width: 0; } }
+@keyframes vig-type { 0%, 10% { transform: scaleX(0); } 60%, 90% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+@keyframes vig-caret { 0%, 10% { transform: translateX(0); } 60%, 90% { transform: translateX(100%); } 100% { transform: translateX(0); } }
 
 /* Work cards tilt */
-[data-tilt] { transition: transform 0.5s var(--ease-out-expo); }
+[data-tilt] { transition: transform 0.5s var(--ease-out-expo), box-shadow 0.4s; }
+[data-tilt].is-near { transition-duration: 0.15s, 0.4s; will-change: transform; }
+/* Card lift on hover (desktop pointers only; transform + shadow, no layout) */
+@media (hover: hover) {
+  a.card:not([data-tilt]) { transition: transform 0.4s var(--ease-out-expo), box-shadow 0.4s; }
+  a.card:not([data-tilt]):hover { transform: translateY(-4px); box-shadow: inset 0 0 0 1px var(--color-line), 0 22px 44px -28px rgb(20 20 20 / 0.35); }
+}
 
 .work-media img { transition: transform 0.9s var(--ease-out-expo); }
 [data-tilt]:hover .work-media img { transform: scale(1.06); }
@@ -174,7 +189,14 @@ body {
 /* FAQ accordion (native details: works without JS) */
 .faq summary { list-style: none; cursor: pointer; }
 .faq summary::-webkit-details-marker { display: none; }
-.faq .plus { transition: transform 0.4s var(--ease-out-expo); }
+.faq .plus { transition: transform 0.4s var(--ease-out-expo), background-color 0.25s, color 0.25s; }
+.faq summary:hover .plus { background: var(--color-ink); color: var(--color-paper); }
+/* Smooth open/close where supported (Chrome/Edge 131+, Safari 18.4+); instant elsewhere */
+@supports selector(::details-content) {
+  .faq { interpolate-size: allow-keywords; }
+  .faq details::details-content { height: 0; overflow: clip; opacity: 0; transition: height 0.4s var(--ease-out-expo), opacity 0.3s, content-visibility 0.4s allow-discrete; }
+  .faq details[open]::details-content { height: auto; opacity: 1; }
+}
 .faq details[open] .plus { transform: rotate(45deg); }
 
 /* Dark band */
@@ -204,6 +226,20 @@ body {
 
 /* Mobile sticky CTA bar */
 .mobile-bar { transform: translateY(120%); transition: transform 0.5s var(--ease-out-expo); }
+
+/* Header: slides away while reading down, returns on any upward scroll */
+.site-header { transition: transform 0.45s var(--ease-out-expo); }
+.site-header[data-hidden="true"] { transform: translateY(-110%); }
+.site-header:focus-within { transform: none; }
+.site-nav { transition: box-shadow 0.3s, background-color 0.3s; }
+.site-header[data-scrolled="true"] .site-nav { background: var(--color-paper); box-shadow: inset 0 0 0 1px var(--color-line), 0 14px 30px -20px rgb(20 20 20 / 0.4); }
+.nav-link[aria-current="page"] { color: var(--color-ink); background: rgb(20 20 20 / 0.06); }
+
+/* Mobile menu: fade/slide in with a backdrop instead of popping */
+.mm-backdrop { opacity: 0; visibility: hidden; transition: opacity 0.3s, visibility 0s 0.3s; }
+.mm-panel { opacity: 0; visibility: hidden; transform: translateY(-10px) scale(0.98); transform-origin: top right; transition: opacity 0.25s, transform 0.35s var(--ease-out-expo), visibility 0s 0.35s; }
+[data-open="true"] > .mm-backdrop { opacity: 1; visibility: visible; transition: opacity 0.3s; }
+[data-open="true"] > .mm-panel { opacity: 1; visibility: visible; transform: none; transition: opacity 0.2s, transform 0.4s var(--ease-out-expo); }
 .mobile-bar[data-show="true"] { transform: none; }
 
 /* Reduced motion: kill every loop and transition */
@@ -212,3 +248,81 @@ body {
   .marquee__track { animation: none; }
   .marquee { overflow-x: auto; }
 }
+
+/* ───────────── Motion graphics page (/services/motion-graphics) ─────────────
+   Every animated part uses transform/opacity only. Base styles = the static frame, so "Before",
+   reduced motion and no-JS all show a complete, sensible layout. */
+.mg-frame { overflow: hidden; border-radius: 22px; background: #fffdf9; box-shadow: inset 0 0 0 1px var(--color-line), 0 30px 60px -40px rgb(20 20 20 / 0.45); contain: paint; }
+.mg-pill { display: inline-grid; place-items: center; min-width: 3.1rem; padding: 0.15rem 0.5rem; border-radius: 999px; font-size: 0.68rem; font-weight: 700; }
+.mg-sent, .mg-paid, .mg-new, .mg-toast, .mg-cursor { opacity: 0; }
+.mg-fill { transform: scaleX(0.26); }
+.mg-timeline { transform: scaleX(0); }
+
+.mg-scene[data-mode="animated"] :is(.mg-cursor, .mg-send, .mg-draft, .mg-sent, .mg-paid, .mg-toast, .mg-fill, .mg-old, .mg-new, .mg-row, .mg-timeline) {
+  animation-duration: 7s; animation-iteration-count: infinite; animation-timing-function: var(--ease-out-expo); animation-fill-mode: both;
+}
+.mg-scene[data-mode="animated"] .mg-cursor { animation-name: mg-cursor; }
+.mg-scene[data-mode="animated"] .mg-send { animation-name: mg-press; }
+.mg-scene[data-mode="animated"] .mg-draft { animation-name: mg-draft; }
+.mg-scene[data-mode="animated"] .mg-sent { animation-name: mg-sent; }
+.mg-scene[data-mode="animated"] .mg-paid { animation-name: mg-paid; }
+.mg-scene[data-mode="animated"] .mg-toast { animation-name: mg-toast; }
+.mg-scene[data-mode="animated"] .mg-fill { animation-name: mg-fill; }
+.mg-scene[data-mode="animated"] .mg-old { animation-name: mg-old; }
+.mg-scene[data-mode="animated"] .mg-new { animation-name: mg-new; }
+.mg-scene[data-mode="animated"] .mg-row { animation-name: mg-row; }
+.mg-scene[data-mode="animated"] .mg-timeline { animation-name: mg-timeline; animation-timing-function: linear; }
+.mg-scene[data-paused="true"] * { animation-play-state: paused !important; }
+/* Reduced-motion visitors who press Play have opted in: restore the real timing for this demo only. */
+@media (prefers-reduced-motion: reduce) {
+  .mg-scene[data-mode="animated"][data-userplay="true"] :is(.mg-cursor, .mg-send, .mg-draft, .mg-sent, .mg-paid, .mg-toast, .mg-fill, .mg-old, .mg-new, .mg-row, .mg-timeline) {
+    animation-duration: 7s !important; animation-iteration-count: infinite !important;
+  }
+  .mg-scene:not([data-userplay="true"]) * { animation: none !important; }
+}
+
+@keyframes mg-cursor {
+  0% { opacity: 0; transform: translate(120px, 90px); }
+  6% { opacity: 1; }
+  18% { transform: translate(0, 0) scale(1); }
+  21% { transform: translate(0, 0) scale(0.82); }
+  25%, 66% { opacity: 1; transform: translate(0, 0) scale(1); }
+  76%, 100% { opacity: 0; transform: translate(50px, 46px); }
+}
+@keyframes mg-press { 0%, 19% { transform: scale(1); opacity: 1; } 22% { transform: scale(0.9); } 27% { transform: scale(1); opacity: 1; } 34%, 90% { opacity: 0.3; } 97%, 100% { opacity: 1; } }
+@keyframes mg-draft { 0%, 23% { opacity: 1; } 26%, 91% { opacity: 0; } 97%, 100% { opacity: 1; } }
+@keyframes mg-sent { 0%, 23% { opacity: 0; transform: scale(0.7); } 27% { opacity: 1; transform: scale(1); } 46% { opacity: 1; } 50%, 100% { opacity: 0; } }
+@keyframes mg-paid { 0%, 47% { opacity: 0; transform: scale(0.6); } 52% { opacity: 1; transform: scale(1.12); } 56%, 89% { opacity: 1; transform: scale(1); } 95%, 100% { opacity: 0; } }
+@keyframes mg-row { 0%, 48% { background-color: transparent; } 53% { background-color: #e7f4ea; } 70%, 100% { background-color: transparent; } }
+@keyframes mg-toast { 0%, 50% { opacity: 0; transform: translateY(12px); } 56%, 80% { opacity: 1; transform: none; } 86%, 100% { opacity: 0; transform: translateY(12px); } }
+@keyframes mg-fill { 0%, 51% { transform: scaleX(0.26); } 66%, 89% { transform: scaleX(1); } 97%, 100% { transform: scaleX(0.26); } }
+@keyframes mg-old { 0%, 51% { opacity: 1; } 55%, 90% { opacity: 0; } 96%, 100% { opacity: 1; } }
+@keyframes mg-new { 0%, 51% { opacity: 0; transform: translateY(6px); } 57%, 89% { opacity: 1; transform: none; } 95%, 100% { opacity: 0; } }
+@keyframes mg-timeline { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* Sample cards */
+.mgs * { animation-duration: 5s; animation-iteration-count: infinite; animation-timing-function: var(--ease-out-expo); }
+.mgs:not([data-on="true"]) * { animation-play-state: paused !important; }
+.mgs-line { transform-origin: left; animation-name: mgs-line; }
+.mgs-d1 { animation-delay: 0.12s; } .mgs-d2 { animation-delay: 0.24s; }
+.mgs-cta { animation-name: mgs-pop; }
+.mgs-card { animation-name: mgs-slide; }
+.mgs-bar { animation-name: mgs-bar; }
+.mgs-product { animation-name: mgs-float; animation-timing-function: ease-in-out; }
+.mgs-badge { animation-name: mgs-badge; }
+.mgs-copy { transform-origin: left; animation-name: mgs-line; }
+.mgs-shop { animation-name: mgs-up; }
+.mgs-progress { animation-name: mgs-progress; }
+.mgs-step { transition: none; }
+.mgs-s1 { animation-name: mgs-step1; } .mgs-s2 { animation-name: mgs-step2; } .mgs-s3 { animation-name: mgs-step3; }
+@keyframes mgs-line { 0% { transform: scaleX(0); opacity: 0; } 18%, 85% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
+@keyframes mgs-pop { 0%, 22% { transform: scale(0); } 30% { transform: scale(1.15); } 34%, 85% { transform: scale(1); } 100% { transform: scale(0); } }
+@keyframes mgs-slide { 0%, 10% { transform: translateX(24px); opacity: 0; } 28%, 85% { transform: none; opacity: 1; } 100% { opacity: 0; } }
+@keyframes mgs-bar { 0%, 26% { transform: scaleY(0.2); } 45%, 85% { transform: scaleY(1); } 100% { transform: scaleY(0.2); } }
+@keyframes mgs-float { 0%, 100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-5px) rotate(3deg); } }
+@keyframes mgs-badge { 0%, 18% { transform: scale(0) rotate(-20deg); } 26% { transform: scale(1.2) rotate(6deg); } 32%, 88% { transform: scale(1) rotate(0); } 100% { transform: scale(0); } }
+@keyframes mgs-up { 0%, 34% { transform: translateY(140%); } 44%, 88% { transform: none; } 100% { transform: translateY(140%); } }
+@keyframes mgs-progress { 0%, 8% { transform: scaleX(0); } 70%, 88% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+@keyframes mgs-step1 { 0%, 8% { background: #fff; color: var(--color-ink); } 12%, 90% { background: var(--color-brand); color: #fff; } 100% { background: #fff; } }
+@keyframes mgs-step2 { 0%, 38% { background: #fff; color: var(--color-ink); } 42%, 90% { background: var(--color-brand); color: #fff; } 100% { background: #fff; } }
+@keyframes mgs-step3 { 0%, 68% { background: #fff; color: var(--color-ink); transform: scale(1); } 72% { background: var(--color-brand); color: #fff; transform: scale(1.15); } 76%, 90% { background: var(--color-brand); color: #fff; transform: scale(1); } 100% { background: #fff; } }

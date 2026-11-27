@@ -24,20 +24,44 @@ function afterLoadIdle(): Promise<void> {
 export default function Motion() {
   const pathname = usePathname();
 
-  // Mobile sticky bar + CTA click tracking (always on, independent of motion preference)
+  // Header hide/show, mobile sticky bar + CTA click tracking (always on, independent of motion preference).
+  // One passive scroll listener, batched to one rAF per frame, and it only touches the DOM when a value changes.
   useEffect(() => {
     const bar = document.querySelector<HTMLElement>("[data-mobile-bar]");
-    const finalCta = document.getElementById("final-cta");
+    const header = document.querySelector<HTMLElement>("[data-site-header]");
+    const finalCta = document.getElementById("final-cta") || document.querySelector<HTMLElement>("[data-final-cta]");
     let ctaVisible = false;
+    let lastY = window.scrollY;
+    let raf = 0;
+    const set = (el: HTMLElement | null, key: string, v: boolean) => {
+      if (el && el.dataset[key] !== String(v)) el.dataset[key] = String(v);
+    };
     const io = finalCta
-      ? new IntersectionObserver(([e]) => { ctaVisible = e.isIntersecting; onScroll(); }, { threshold: 0.15 })
+      ? new IntersectionObserver(([e]) => { ctaVisible = e.isIntersecting; schedule(); }, { threshold: 0.15 })
       : null;
     if (finalCta && io) io.observe(finalCta);
-    function onScroll() {
-      if (bar) bar.dataset.show = String(window.scrollY > 520 && !ctaVisible);
+    function update() {
+      raf = 0;
+      const y = window.scrollY;
+      const dy = y - lastY;
+      set(bar, "show", y > 520 && !ctaVisible);
+      set(header, "scrolled", y > 24);
+      if (header?.dataset.menu === "true" || y < 120) set(header, "hidden", false);
+      else if (dy > 6) set(header, "hidden", true);
+      else if (dy < -6) set(header, "hidden", false);
+      if (Math.abs(dy) > 6) lastY = y;
     }
-    onScroll();
+    function schedule() { if (!raf) raf = requestAnimationFrame(update); }
+    const onScroll = schedule;
+    update();
     window.addEventListener("scroll", onScroll, { passive: true });
+
+    // Decorative loops (service vignettes, logo marquee) only animate while on screen.
+    const anim = new IntersectionObserver(
+      (entries) => entries.forEach((e) => { (e.target as HTMLElement).dataset.on = String(e.isIntersecting); }),
+      { rootMargin: "100px 0px" },
+    );
+    document.querySelectorAll("[data-anim]").forEach((el) => anim.observe(el));
 
     // Same dataLayer events as the previous site (whatsapp_click, email_click, phone_click, cta_click), so GTM triggers keep working.
     const onClick = (e: MouseEvent) => {
@@ -55,9 +79,11 @@ export default function Motion() {
     };
     document.addEventListener("click", onClick);
     return () => {
+      cancelAnimationFrame(raf);
       window.removeEventListener("scroll", onScroll);
       document.removeEventListener("click", onClick);
       io?.disconnect();
+      anim.disconnect();
     };
   }, [pathname]);
 
@@ -74,31 +100,29 @@ export default function Motion() {
     const fine = matchMedia("(pointer: fine)").matches;
     const cleanups: (() => void)[] = [];
 
+    // Pointer effects: measure once on enter (not on every move), write at most once per frame.
+    const pointerFx = (selector: string, toTransform: (px: number, py: number, r: DOMRect) => string) => {
+      document.querySelectorAll<HTMLElement>(selector).forEach((el) => {
+        let r: DOMRect | null = null, raf = 0, cx = 0, cy = 0;
+        const enter = () => { r = el.getBoundingClientRect(); el.classList.add("is-near"); };
+        const move = (e: PointerEvent) => {
+          if (!r) enter();
+          cx = e.clientX; cy = e.clientY;
+          if (!raf) raf = requestAnimationFrame(() => {
+            raf = 0;
+            if (r) el.style.transform = toTransform((cx - r.left) / r.width - 0.5, (cy - r.top) / r.height - 0.5, r);
+          });
+        };
+        const leave = () => { cancelAnimationFrame(raf); raf = 0; r = null; el.classList.remove("is-near"); el.style.transform = ""; };
+        el.addEventListener("pointerenter", enter);
+        el.addEventListener("pointermove", move);
+        el.addEventListener("pointerleave", leave);
+        cleanups.push(() => { leave(); el.removeEventListener("pointerenter", enter); el.removeEventListener("pointermove", move); el.removeEventListener("pointerleave", leave); });
+      });
+    };
     if (!reduce && fine) {
-      document.querySelectorAll<HTMLElement>("[data-magnetic]").forEach((el) => {
-        const move = (e: PointerEvent) => {
-          const r = el.getBoundingClientRect();
-          const x = (e.clientX - r.left - r.width / 2) * 0.25;
-          const y = (e.clientY - r.top - r.height / 2) * 0.35;
-          el.style.transform = `translate(${x}px, ${y}px)`;
-        };
-        const leave = () => (el.style.transform = "");
-        el.addEventListener("pointermove", move);
-        el.addEventListener("pointerleave", leave);
-        cleanups.push(() => { el.removeEventListener("pointermove", move); el.removeEventListener("pointerleave", leave); });
-      });
-      document.querySelectorAll<HTMLElement>("[data-tilt]").forEach((el) => {
-        const move = (e: PointerEvent) => {
-          const r = el.getBoundingClientRect();
-          const px = (e.clientX - r.left) / r.width - 0.5;
-          const py = (e.clientY - r.top) / r.height - 0.5;
-          el.style.transform = `perspective(900px) rotateY(${px * 6}deg) rotateX(${-py * 6}deg) translateY(-4px)`;
-        };
-        const leave = () => (el.style.transform = "");
-        el.addEventListener("pointermove", move);
-        el.addEventListener("pointerleave", leave);
-        cleanups.push(() => { el.removeEventListener("pointermove", move); el.removeEventListener("pointerleave", leave); });
-      });
+      pointerFx("[data-magnetic]", (px, py, r) => `translate(${px * r.width * 0.25}px, ${py * r.height * 0.35}px)`);
+      pointerFx("[data-tilt]", (px, py) => `perspective(900px) rotateY(${px * 6}deg) rotateX(${-py * 6}deg) translateY(-4px)`);
     }
 
     if (reduce) return () => cleanups.forEach((f) => f());

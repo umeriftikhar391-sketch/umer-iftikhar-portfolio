@@ -10,7 +10,7 @@ const STEPS = [
 
 export default function CtaBand({ title = "Let's find what's costing you sales.", intro, loc }: { title?: string; intro?: string; loc: string }) {
   return (
-    <section id="final-cta" aria-labelledby="final-cta-title" className="band-dark relative overflow-hidden py-16 md:py-20">
+    <section id="final-cta" aria-labelledby="final-cta-title" className="band-dark relative overflow-clip py-16 md:py-20">
       <div aria-hidden="true" className="pointer-events-none absolute -right-40 -top-40 h-[520px] w-[520px] rounded-full bg-[radial-gradient(closest-side,rgba(229,57,53,.25),transparent)]" />
       <div className="wrap relative grid gap-14 lg:grid-cols-12">
         <div className="lg:col-span-7" data-reveal>

@@ -41,6 +41,16 @@ function Sel({ id, label, value, set, opts }: { id: string; label: string; value
   );
 }
 
+// Module-level so React keeps the same component between renders (no remount on every keystroke).
+function Out({ k, v, big }: { k: string; v: string; big?: boolean }) {
+  return (
+    <div className={big ? "col-span-2" : ""}>
+      <dt className="label !text-paper/60">{k}</dt>
+      <dd className={`mt-1 font-mono tabular-nums ${big ? "text-5xl font-medium tracking-tight" : "text-xl"}`}>{v}</dd>
+    </div>
+  );
+}
+
 export default function RoasCalculator() {
   const [mode, setMode] = useState<Mode>("forecast");
   const [cur, setCur] = useState<(typeof CURRENCIES)[number]>("PKR");
@@ -113,13 +123,6 @@ export default function RoasCalculator() {
   const roasNow = mode === "forecast" ? f.roas : a.roas;
   const beNow = mode === "forecast" ? f.be : a.be;
   const healthy = Number.isFinite(roasNow) && Number.isFinite(beNow) && roasNow >= beNow;
-
-  const Out = ({ k, v, big }: { k: string; v: string; big?: boolean }) => (
-    <div className={big ? "col-span-2" : ""}>
-      <dt className="label !text-paper/60">{k}</dt>
-      <dd className={`mt-1 font-mono ${big ? "text-5xl font-medium tracking-tight" : "text-xl"}`}>{v}</dd>
-    </div>
-  );
 
   return (
     <div className="grid overflow-hidden rounded-3xl ring-1 ring-line lg:grid-cols-12">

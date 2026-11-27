@@ -1,4 +1,5 @@
-// Tiny decorative SVG/CSS loops for the services bento. aria-hidden, no JS, paused by reduced-motion CSS.
+// Tiny decorative SVG/CSS loops for the services bento. aria-hidden, no JS of their own, paused by reduced-motion CSS.
+// Animations only run while the card is on screen (Motion.tsx toggles data-on); transforms/opacity only where possible.
 import type { Service } from "@/lib/site";
 
 const RED = "var(--color-brand)";
@@ -6,11 +7,11 @@ const INK = "var(--color-ink)";
 
 export default function Vignette({ kind }: { kind: Service["vignette"] }) {
   return (
-    <div className="vig" aria-hidden="true">
+    <div className="vig" data-anim aria-hidden="true">
       {kind === "meta" && (
         <svg viewBox="0 0 300 120">
           {[0, 1, 2].map((i) => (
-            <circle key={i} cx="150" cy="60" r="6" fill="none" stroke={RED} strokeWidth="1.5" style={{ animation: `vig-pulse 3s ${i}s ease-out infinite` }} />
+            <circle key={i} cx="150" cy="60" r="54" fill="none" stroke={RED} strokeWidth="1.5" vectorEffect="non-scaling-stroke" className="vig-ring" style={{ animation: `vig-pulse 3s ${i}s ease-out infinite` }} />
           ))}
           <circle cx="150" cy="60" r="7" fill={RED} />
           {[[70, 34], [232, 40], [90, 92], [214, 88], [40, 64], [262, 70]].map(([x, y], i) => (
@@ -22,8 +23,12 @@ export default function Vignette({ kind }: { kind: Service["vignette"] }) {
         <div className="absolute inset-0 grid place-items-center px-6">
           <div className="flex h-10 w-full max-w-[240px] items-center gap-2 rounded-full bg-white px-4 ring-1 ring-line">
             <svg width="14" height="14" viewBox="0 0 20 20" fill="none"><circle cx="8.5" cy="8.5" r="6" stroke={INK} strokeWidth="2" /><path d="M13 13l5 5" stroke={INK} strokeWidth="2" strokeLinecap="round" /></svg>
-            <span className="relative h-2.5 overflow-hidden rounded bg-ink/15" style={{ animation: "vig-type 4.5s steps(14) infinite" }} />
-            <span className="h-4 w-[2px] bg-brand" style={{ animation: "vig-blink 1s steps(1) infinite" }} />
+            <span className="relative flex h-4 w-[62%] items-center">
+              <span className="h-2.5 w-full origin-left rounded bg-ink/15" style={{ animation: "vig-type 4.5s steps(14) infinite" }} />
+              <span className="absolute inset-0" style={{ animation: "vig-caret 4.5s steps(14) infinite" }}>
+                <span className="absolute left-0 top-0 h-4 w-[2px] bg-brand" style={{ animation: "vig-blink 1s steps(1) infinite" }} />
+              </span>
+            </span>
           </div>
         </div>
       )}

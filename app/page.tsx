@@ -108,7 +108,7 @@ export default function Home() {
       {/* LOGO MARQUEE */}
       <section aria-labelledby="clients-title" className="py-8">
         <h2 id="clients-title" className="wrap label mb-4">Brands I&apos;ve helped grow</h2>
-        <div className="marquee">
+        <div className="marquee" data-anim>
           <Marks />
           <Marks hidden />
         </div>

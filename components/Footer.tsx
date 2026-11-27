@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SERVICES, SITE, WORK } from "@/lib/site";
+import { MOTION_GRAPHICS, SERVICES, SITE, WORK } from "@/lib/site";
 import { Wordmark } from "./ui";
 
 export default function Footer() {
@@ -20,7 +20,7 @@ export default function Footer() {
           </div>
           <div className="md:col-span-3">
             <p className="label mb-4">Services</p>
-            <ul className={col}>{SERVICES.map((s) => <li key={s.slug}><Link className={a} href={`/services/${s.slug}`}>{s.name}</Link></li>)}</ul>
+            <ul className={col}>{SERVICES.map((s) => <li key={s.slug}><Link className={a} href={`/services/${s.slug}`}>{s.name}</Link></li>)}<li><Link className={a} href={MOTION_GRAPHICS.path}>{MOTION_GRAPHICS.name}</Link></li></ul>
           </div>
           <div className="md:col-span-3">
             <p className="label mb-4">Case studies</p>

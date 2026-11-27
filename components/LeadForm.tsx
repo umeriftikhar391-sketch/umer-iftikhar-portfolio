@@ -1,12 +1,12 @@
 "use client";
 import { useRef, useState } from "react";
-import { SERVICES, SITE } from "@/lib/site";
+import { MOTION_GRAPHICS, SERVICES, SITE } from "@/lib/site";
 import { Arrow } from "./ui";
 
 // Short form (4 fields) on the homepage / CTA band; full variant on /contact.
 // Posts to /api/contact, which emails the lead (EMAIL_USER / EMAIL_PASSWORD on Hostinger).
 // If delivery fails, it offers a prefilled WhatsApp / email send so no lead is lost.
-export default function LeadForm({ full = false, dark = false, loc }: { full?: boolean; dark?: boolean; loc: string }) {
+export default function LeadForm({ full = false, dark = false, loc, service, submitLabel }: { full?: boolean; dark?: boolean; loc: string; service?: string; submitLabel?: string }) {
   const [state, setState] = useState<"idle" | "sending" | "done" | "fallback">("idle");
   const [msg, setMsg] = useState("");
   const [error, setError] = useState("");
@@ -98,9 +98,10 @@ export default function LeadForm({ full = false, dark = false, loc }: { full?: b
       </div>
       <div>
         <label className={lab} htmlFor={`${loc}-service`}>What do you need?</label>
-        <select id={`${loc}-service`} name="service" required defaultValue="" className={field}>
+        <select id={`${loc}-service`} name="service" required defaultValue={service || ""} className={field}>
           <option value="" disabled>Select a service</option>
           {SERVICES.map((s) => <option key={s.slug}>{s.name}</option>)}
+          <option>{MOTION_GRAPHICS.name}</option>
           <option>Not sure yet</option>
         </select>
       </div>
@@ -111,8 +112,8 @@ export default function LeadForm({ full = false, dark = false, loc }: { full?: b
         </div>
       )}
       {error && <p role="alert" className="text-sm font-medium text-brand">{error}</p>}
-      <button type="submit" disabled={state === "sending"} className="btn btn-primary mt-1 w-full disabled:opacity-60" data-loc={loc}>
-        {state === "sending" ? "Sending…" : full ? "Send project details" : "Get my free plan"}
+      <button type="submit" disabled={state === "sending"} className="btn btn-primary mt-1 w-full disabled:opacity-60" data-cta={submitLabel ? "form_submit" : undefined} data-loc={loc}>
+        {state === "sending" ? "Sending…" : submitLabel || (full ? "Send project details" : "Get my free plan")}
         <Arrow />
       </button>
       <p className={`text-center text-xs ${dark ? "text-paper/50" : "text-muted"}`}>No spam. Your details are only used to reply to your enquiry.</p>
