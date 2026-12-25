@@ -125,7 +125,7 @@ export default function RoasCalculator() {
   const healthy = Number.isFinite(roasNow) && Number.isFinite(beNow) && roasNow >= beNow;
 
   return (
-    <div className="grid overflow-hidden rounded-3xl ring-1 ring-line lg:grid-cols-12">
+    <div className="grid overflow-hidden rounded-[26px] bg-paper text-ink ring-1 ring-line lg:grid-cols-12">
       <div className="bg-paper-2/60 p-6 sm:p-8 lg:col-span-7">
         <div role="tablist" aria-label="Calculator mode" className="inline-flex rounded-full bg-white p-1 ring-1 ring-line">
           {(["forecast", "actual"] as Mode[]).map((m) => (

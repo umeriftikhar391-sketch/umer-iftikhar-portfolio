@@ -46,15 +46,20 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
   const defs = body.flatMap((s) => s.items.flatMap((i) => (i.type === "defs" ? i.data : [])));
   const meta = Object.fromEntries(defs.map((d) => [d.term, d.desc.join(" ")]));
   // Overview defs are shown in the hero card, so drop them from the body.
-  const bodyClean = body.map((s) => ({ ...s, items: s.items.filter((i) => !(i.type === "defs" && i.data.some((d) => d.term === "Industry"))) }));
+  const bodyClean = body.map((s) => ({ ...s, items: s.items
+    .filter((i) => !(i.type === "defs" && i.data.some((d) => d.term === "Industry")))
+    // Leftover "Next case study" labels from the old page; the real link is below.
+    .map((i) => (i.type === "cards" ? { ...i, data: i.data.map((c) => ({ ...c, links: undefined })) } : i)) }));
 
   const aside = (
     <div className="card overflow-hidden" data-tilt>
-      <div className="grid aspect-[4/3] place-items-center" style={{ background: w.tint }}>
-        {w.logo ? (
+      <div className={`relative grid place-items-center overflow-hidden ${w.shot ? "aspect-[16/9]" : "aspect-[4/3]"}`} style={{ background: w.tint }}>
+        {w.shot ? (
+          <Image src={w.shot} alt={`${w.name} website homepage`} fill priority sizes="(max-width: 1024px) 100vw, 540px" className="object-cover object-top" />
+        ) : w.logo ? (
           <Image src={w.logo.src} alt={`${w.name} logo`} width={w.logo.w} height={w.logo.h} priority className="h-[45%] w-auto object-contain" />
         ) : (
-          <span className="px-8 text-center text-4xl font-bold tracking-[-0.04em] text-ink/80">{w.name}</span>
+          <span className="px-8 text-center text-4xl font-display font-semibold tracking-[-0.045em] text-ink/80">{w.name}</span>
         )}
       </div>
       <dl className="grid grid-cols-2 gap-5 p-6">

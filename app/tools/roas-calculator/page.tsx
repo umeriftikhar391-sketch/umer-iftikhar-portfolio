@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Sections from "@/components/Sections";
 import CtaBand from "@/components/CtaBand";
+import Signal from "@/components/Signal";
 import RoasCalculator from "@/components/RoasCalculator";
-import { Breadcrumbs, Check } from "@/components/ui";
+import { Breadcrumbs, Check, Mark } from "@/components/ui";
 import { getPage } from "@/lib/content";
 import { SITE } from "@/lib/site";
 import { JsonLd, breadcrumbs, faqSchema } from "@/lib/schema";
@@ -24,20 +25,21 @@ export default function RoasPage() {
           faqSchema(faqs),
         ]}
       />
-      <section className="pb-16 pt-32 md:pt-44">
-        <div className="wrap">
+      <section className="band-dark relative isolate overflow-hidden pb-44 pt-32 md:pt-40">
+        <Signal scene="stream" density={0.55} />
+        <div className="wrap relative">
           <Breadcrumbs items={[{ name: "Tools" }, { name: "ROAS Calculator" }]} />
           <span className="eyebrow">{page.hero.eyebrow}</span>
-          <h1 className="mt-4 max-w-5xl text-[clamp(2.6rem,6.4vw,5.4rem)] font-bold leading-[0.95] tracking-[-0.045em]">
-            {page.hero.h1[0]} <span className="text-muted">{page.hero.h1.slice(1).join(" ")}</span>
+          <h1 className="mt-4 max-w-5xl text-[clamp(2.6rem,6vw,5.4rem)] font-semibold leading-[1.04] tracking-[-0.05em]">
+            {page.hero.h1[0]} <Mark>{page.hero.h1.slice(1).join(" ")}</Mark>
           </h1>
           <div className="mt-7 grid gap-8 lg:grid-cols-12">
-            <div className="lg:col-span-7">{page.hero.intro.map((p, i) => <p key={i} className={i ? "mt-3 text-ink-2" : "lede"}>{p}</p>)}</div>
-            <ul className="space-y-2 lg:col-span-5">{bullets.map((b) => <li key={b} className="flex gap-2.5 text-ink-2"><Check className="mt-0.5 shrink-0 text-brand" />{b}</li>)}</ul>
+            <div className="lg:col-span-7">{page.hero.intro.map((p, i) => <p key={i} className={i ? "mt-3 text-paper/80" : "lede"}>{p}</p>)}</div>
+            <ul className="space-y-2 lg:col-span-5">{bullets.map((b) => <li key={b} className="flex gap-2.5 text-paper/85"><Check className="mt-0.5 shrink-0 text-brand" />{b}</li>)}</ul>
           </div>
-          <div className="mt-12"><RoasCalculator /></div>
         </div>
       </section>
+      <div className="wrap relative -mt-28 pb-12"><RoasCalculator /></div>
       <Sections sections={body} />
       <CtaBand loc="roas_page" title={last.h2.join(" ")} intro={last.intro[0]} />
     </>

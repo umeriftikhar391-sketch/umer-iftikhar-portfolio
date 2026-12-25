@@ -2,16 +2,16 @@
 import Link from "next/link";
 import type { Card, Item, Section } from "@/lib/content";
 import { SERVICES, WORK } from "@/lib/site";
-import { ArrowUpRight, BookButton, Check, Txt } from "./ui";
+import { ArrowUpRight, BookButton, Check, Mark, Txt } from "./ui";
 import Carousel from "./Carousel";
 
-const slugify = (s: string) => s.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+export const slugify = (s: string) => s.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
-function workFor(title: string) {
+export function workFor(title: string) {
   const t = title.toLowerCase();
   return WORK.find((w) => t.startsWith(w.name.toLowerCase()) || (w.slug === "gul-khan" && t.startsWith("gul khan truck art")));
 }
-function serviceFor(title: string) {
+export function serviceFor(title: string) {
   const t = title.toLowerCase().replace("development", "").trim();
   return SERVICES.find((s) => s.name.toLowerCase() === title.toLowerCase() || s.name.toLowerCase().replace(" development", "") === t);
 }
@@ -20,7 +20,7 @@ export function H2({ parts, className = "" }: { parts: string[]; className?: str
   if (parts.length === 1) return <h2 className={className}>{parts[0]}</h2>;
   return (
     <h2 className={className}>
-      {parts[0]} <span className="text-brand">{parts.slice(1).join(" ")}</span>
+      {parts[0]} <Mark>{parts.slice(1).join(" ")}</Mark>
     </h2>
   );
 }
@@ -51,7 +51,7 @@ function CardView({ c, i, numbered }: { c: Card; i: number; numbered: boolean })
   return href ? <Link href={href} className={cls}>{inner}</Link> : <div className={cls}>{inner}</div>;
 }
 
-function ItemView({ it }: { it: Item }) {
+function ItemView({ it, name }: { it: Item; name: string }) {
   switch (it.type) {
     case "cards": {
       const single = it.data.length === 1;
@@ -62,7 +62,7 @@ function ItemView({ it }: { it: Item }) {
       if (short.length >= 3)
         return (
           <div className="space-y-4">
-            <Carousel label="Cards" itemClass="w-[84%] sm:w-[48%] lg:w-[calc(50%-8px)]">
+            <Carousel label={`${name} cards`} itemClass="w-[84%] sm:w-[48%] lg:w-[calc(50%-8px)]">
               {short.map((c, i) => <CardView key={c.title} c={c} i={i} numbered={numbered} />)}
             </Carousel>
             {long.map((c, i) => <CardView key={c.title} c={c} i={i} numbered={false} />)}
@@ -76,7 +76,7 @@ function ItemView({ it }: { it: Item }) {
     }
     case "steps":
       return (
-        <Carousel label="Steps" itemClass="w-[78%] sm:w-[44%] lg:w-[calc(33.333%-11px)]">
+        <Carousel label={`${name} steps`} itemClass="w-[78%] sm:w-[44%] lg:w-[calc(33.333%-11px)]">
           {it.data.map((s, i) => (
             <div key={i} className="card h-full p-5">
               <span className="grid h-9 w-9 place-items-center rounded-full bg-ink text-sm font-semibold text-paper">{i + 1}</span>
@@ -185,7 +185,7 @@ export default function Sections({ sections }: { sections: Section[] }) {
           <div className="wrap">
             <header className="max-w-3xl" data-reveal>
               {s.eyebrow && <span className="eyebrow">{s.eyebrow}</span>}
-              <H2 parts={s.h2} className="mt-4 text-[clamp(1.7rem,3.2vw,2.5rem)] font-semibold leading-[1.06] tracking-[-0.035em] text-balance" />
+              <H2 parts={s.h2} className="mt-4 text-[clamp(1.9rem,3.8vw,3.2rem)] font-semibold leading-[1.02] tracking-[-0.045em] text-balance" />
               {s.intro.length > 0 && (
                 <div className="prose-body mt-4 text-[1.02rem]">
                   {s.intro.map((p, j) => <p key={j}><Txt>{p}</Txt></p>)}
@@ -193,7 +193,7 @@ export default function Sections({ sections }: { sections: Section[] }) {
               )}
             </header>
             <div className="mt-8 space-y-6">
-              {s.items.map((it, j) => <ItemView key={j} it={it} />)}
+              {s.items.map((it, j) => <ItemView key={j} it={it} name={s.h2.join(" ")} />)}
             </div>
           </div>
         </section>

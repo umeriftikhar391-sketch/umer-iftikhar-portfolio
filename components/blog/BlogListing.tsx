@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getPosts, getTerms, type WPTerm } from "@/lib/wordpress/api";
 import { plainText } from "@/lib/wordpress/html";
 import { Breadcrumbs } from "../ui";
+import Signal from "../Signal";
 import PostCard from "./PostCard";
 import CtaBand from "../CtaBand";
 
@@ -13,14 +14,15 @@ export default async function BlogListing({ page, term, taxonomy, title, intro, 
   ]);
   if (page > 1 && (!result.posts.length || page > result.totalPages)) notFound();
   const pageLink = (n: number) => (n === 1 ? path : `${path}?page=${n}`);
-  const chip = (active: boolean) => `chip ${active ? "!bg-ink !text-paper" : "hover:bg-ink hover:text-paper"}`;
+  const chip = (active: boolean) => `chip ${active ? "!bg-paper !text-ink" : "!bg-paper/10 !text-paper hover:!bg-paper hover:!text-ink"}`;
   return (
     <>
-      <section className="pb-8 pt-28 md:pt-36">
-        <div className="wrap">
+      <section className="band-dark relative isolate mb-12 overflow-hidden pb-14 pt-32 md:pt-40">
+        <Signal scene="stream" density={0.55} />
+        <div className="wrap relative">
           <Breadcrumbs items={[{ name: "Blog", path: term ? "/blog" : undefined }, ...(term ? [{ name: plainText(term.name) }] : [])]} />
           <span className="eyebrow">Insights &amp; Ideas</span>
-          <h1 className="mt-4 max-w-4xl text-[clamp(2.3rem,5.2vw,4.4rem)] font-bold leading-[0.98] tracking-[-0.045em]">{title}</h1>
+          <h1 className="mt-4 max-w-4xl text-[clamp(2.5rem,5.6vw,5rem)] font-semibold leading-[0.98] tracking-[-0.05em]">{title}</h1>
           <p className="lede mt-5 max-w-2xl">{intro}</p>
           <nav aria-label="Blog categories" className="mt-7 flex flex-wrap gap-2">
             <Link href="/blog" className={chip(!term)}>All articles</Link>

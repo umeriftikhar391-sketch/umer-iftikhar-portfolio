@@ -6,10 +6,10 @@ export default function Footer() {
   const col = "space-y-2.5 text-[0.95rem] text-paper/70";
   const a = "transition-colors hover:text-paper";
   return (
-    <footer className="band-dark pb-28 pt-20 md:pb-12">
+    <footer className="band-dark overflow-hidden border-t border-paper/15 pb-28 pt-16 md:pb-10">
       <div className="wrap">
-        <div className="grid gap-12 md:grid-cols-12">
-          <div className="md:col-span-4">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-12 md:gap-12">
+          <div className="col-span-2 md:col-span-4">
             <Link href="/" className="text-5xl"><Wordmark /></Link>
             <p className="mt-5 max-w-xs text-paper/70">{SITE.role}. Paid media, SEO, websites and tracking for brands in Pakistan and abroad.</p>
             <p className="mt-6 space-y-1 text-sm text-paper/70">
@@ -41,7 +41,8 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <div className="mt-16 flex flex-col justify-between gap-3 border-t border-paper/15 pt-6 text-sm text-paper/50 md:flex-row">
+        <p className="bigname mt-16" aria-hidden="true">{"Umer Iftikhar".split("").map((c, i) => <span key={i}>{c === " " ? "\u00a0" : c}</span>)}</p>
+        <div className="mt-6 flex flex-col justify-between gap-3 border-t border-paper/15 pt-6 text-sm text-paper/70 md:flex-row">
           <p>© {new Date().getFullYear()} {SITE.name}. All rights reserved.</p>
           <p>{SITE.location.city} · {SITE.location.country}</p>
         </div>

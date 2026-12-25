@@ -1,7 +1,7 @@
 "use client";
 import { useRef, useState } from "react";
 import { MOTION_GRAPHICS, SERVICES, SITE } from "@/lib/site";
-import { Arrow } from "./ui";
+import { Roundel } from "./ui";
 
 // Short form (4 fields) on the homepage / CTA band; full variant on /contact.
 // Posts to /api/contact, which emails the lead (EMAIL_USER / EMAIL_PASSWORD on Hostinger).
@@ -13,7 +13,7 @@ export default function LeadForm({ full = false, dark = false, loc, service, sub
   const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({});
   const startedAt = useRef(Date.now());
   const field = `w-full rounded-xl px-4 py-3.5 text-[0.98rem] outline-none transition-shadow ${
-    dark ? "bg-paper/8 text-paper placeholder:text-paper/45 ring-1 ring-paper/20 focus:ring-2 focus:ring-brand" : "bg-white text-ink placeholder:text-muted ring-1 ring-line focus:ring-2 focus:ring-brand"
+    dark ? "bg-paper/8 text-paper placeholder:text-paper/60 ring-1 ring-paper/20 focus:ring-2 focus:ring-brand" : "bg-white text-ink placeholder:text-muted ring-1 ring-line focus:ring-2 focus:ring-brand"
   }`;
   const lab = `mb-1.5 block text-sm font-medium ${dark ? "text-paper/80" : "text-ink-2"}`;
 
@@ -36,6 +36,8 @@ export default function LeadForm({ full = false, dark = false, loc, service, sub
     const w = window as unknown as { dataLayer?: object[] };
     w.dataLayer = w.dataLayer || [];
     if (res?.ok && body.success) {
+      // GTM (GTM-59B86S87) fires the Meta "Lead" and GA4 "generate_lead" tags on this exact event name. Do not rename it.
+      w.dataLayer.push({ event: "portfolio_lead_success", form_location: loc, service: data.service || "" });
       w.dataLayer.push({ event: "generate_lead", form_location: loc, service: data.service || "" });
       setState("done");
       return;
@@ -92,7 +94,7 @@ export default function LeadForm({ full = false, dark = false, loc, service, sub
         </div>
         {full && (
           <div>
-            <label className={lab} htmlFor={`${loc}-company`}>Company <span className="opacity-60">(optional)</span></label>
+            <label className={lab} htmlFor={`${loc}-company`}>Company <span className="opacity-80">(optional)</span></label>
             <input id={`${loc}-company`} name="company" autoComplete="organization" className={field} placeholder="Company or brand" />
           </div>
         )}
@@ -115,9 +117,9 @@ export default function LeadForm({ full = false, dark = false, loc, service, sub
       {error && <p role="alert" className="text-sm font-medium text-brand">{error}</p>}
       <button type="submit" disabled={state === "sending"} className="btn btn-primary mt-1 w-full disabled:opacity-60" data-cta={submitLabel ? "form_submit" : undefined} data-loc={loc}>
         {state === "sending" ? "Sending…" : submitLabel || (full ? "Send project details" : "Get my free plan")}
-        <Arrow />
+        <Roundel />
       </button>
-      <p className={`text-center text-xs ${dark ? "text-paper/50" : "text-muted"}`}>No spam. Your details are only used to reply to your enquiry.</p>
+      <p className={`text-center text-xs ${dark ? "text-paper/70" : "text-muted"}`}>No spam. Your details are only used to reply to your enquiry.</p>
     </form>
   );
 }

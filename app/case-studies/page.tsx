@@ -15,7 +15,7 @@ export default function CaseStudies() {
     <>
       <JsonLd data={breadcrumbs([{ name: "Case Studies", path: "/case-studies" }])} />
       <PageHero hero={{ ...page.hero, intro: page.hero.intro.slice(0, 1), bullets: [] }} crumbs={[{ name: "Case Studies" }]} />
-      <section className="pb-16 md:pb-20">
+      <section className="py-14 md:py-20">
         <div data-stagger className="wrap grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {WORK.map((w, i) => (
             <WorkCard key={w.slug} w={w} i={i} total={WORK.length} />

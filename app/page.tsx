@@ -1,14 +1,16 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import Vignette from "@/components/Vignette";
 import CtaBand from "@/components/CtaBand";
 import MotionServiceCard from "@/components/motion/MotionServiceCard";
 import Carousel from "@/components/Carousel";
-import WorkCard from "@/components/WorkCard";
+import ServicePanels from "@/components/ServicePanels";
+import ProfitCheck from "@/components/ProfitCheck";
+import Process from "@/components/Process";
+import Signal from "@/components/Signal";
 import { Faq } from "@/components/Sections";
-import { ArrowUpRight, AvailablePill, BookButton, Check, Cross, WhatsAppButton } from "@/components/ui";
-import { AEO_SUMMARY, CLIENT_MARKS, HOME_FAQ, SERVICES, SITE, STATS, TESTIMONIALS, WORK } from "@/lib/site";
+import { ArrowUpRight, BookButton, Check, Cross, Mark, WhatsAppButton } from "@/components/ui";
+import { AEO_SUMMARY, CLIENT_MARKS, HOME_FAQ, SITE, STATS, TESTIMONIALS, WORK } from "@/lib/site";
 import { JsonLd, faqSchema } from "@/lib/schema";
 
 // Title + description kept identical to the live homepage (SEO continuity).
@@ -18,23 +20,21 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
-const PROCESS = [
-  ["Diagnose", "Audit your ads, site and tracking to find where money leaks."],
-  ["Plan", "Pick the channels, pages and automations that move your numbers."],
-  ["Build", "Tracking first, then campaigns and pages, launched together."],
-  ["Scale", "Cut what loses, scale what wins, report in plain numbers."],
-];
 const FIT = ["You sell online or need leads, and want them measured.", "You have a monthly ad budget to test with.", "You want one person accountable for ads, site and tracking."];
 const NOT_FIT = ["You want followers and likes, not sales.", "You need results this week with no testing budget.", "You only need social posts or a logo."];
 
-function Head({ badge, title, id, action }: { badge: string; title: string; id: string; action?: React.ReactNode }) {
+const PROMISES = ["Free call", "You keep your ad accounts", "Clients in Pakistan and abroad"];
+const FEATURED = ["petsinn", "gul-khan", "sputnik", "gulkhan-pk"].map((slug) => WORK.find((w) => w.slug === slug)!);
+const MORE = WORK.filter((w) => !FEATURED.includes(w));
+
+function Head({ badge, title, id, children }: { badge: string; title: React.ReactNode; id: string; children?: React.ReactNode }) {
   return (
-    <div className="mb-8 flex flex-wrap items-end justify-between gap-5 md:mb-10" data-reveal>
-      <div>
+    <div className="mb-10 grid gap-6 md:mb-14 lg:grid-cols-12 lg:items-end">
+      <div className="lg:col-span-8">
         <span className="eyebrow">{badge}</span>
-        <h2 id={id} className="h-sec mt-4 max-w-[18ch]">{title}</h2>
+        <h2 id={id} className="h-sec mt-5 max-w-[17ch]">{title}</h2>
       </div>
-      {action}
+      {children && <div className="lg:col-span-4">{children}</div>}
     </div>
   );
 }
@@ -60,126 +60,137 @@ export default function Home() {
     <>
       <JsonLd data={faqSchema(HOME_FAQ)} />
 
-      {/* HERO (stats live here, once) */}
-      <section className="relative isolate overflow-hidden bg-[radial-gradient(60%_60%_at_85%_30%,rgba(229,57,53,.22),transparent_70%),radial-gradient(40%_40%_at_70%_85%,rgba(249,207,180,.5),transparent_70%)] pb-10 pt-28 md:pb-14 md:pt-36">
-        <div className="wrap">
-          <div className="flex flex-wrap items-center gap-3">
-            {SITE.available && <span className="xl:hidden"><AvailablePill /></span>}
-            <span className="label">Karachi → clients worldwide</span>
-          </div>
+      {/* HERO: clicks drift in, buyers join the rising line */}
+      <section className="hero band-dark relative isolate overflow-hidden">
+        <Signal scene="stream" />
+        <div className="wrap relative flex flex-1 flex-col justify-center py-10">
+          {SITE.available && <div className="xl:hidden"><span className="eyebrow">Available for new projects</span></div>}
           <h1 className="mt-6">
-            <span className="mb-4 block text-sm font-medium text-ink-2">Umer Iftikhar · Performance Marketing Specialist &amp; Web Developer</span>{" "}
-            <span className="display rise block max-w-[11ch]">
-              <span>Paid ads</span>{" "}<span>that pay</span>{" "}<span>
-                you back<span className="text-brand">.</span>
-              </span>
+            <span className="mb-5 block font-sans text-base font-medium tracking-normal text-paper/80">Umer Iftikhar, Performance Marketing Specialist &amp; Web Developer</span>{" "}
+            <span className="display block">
+              <span className="block">Paid ads that</span>{" "}
+              <span className="mark mark-load" data-on="true">pay you back.</span>
             </span>
           </h1>
-          <div className="mt-8 flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
-            <div>
-              <p className="lede max-w-[34ch] text-ink">I run Meta Ads, Google Ads and SEO, then build the site and tracking that make them pay.</p>
-              <div className="mt-7 flex flex-wrap gap-3">
-                <BookButton loc="hero" />
-                <WhatsAppButton loc="hero" />
-              </div>
-            </div>
-            <Link href="/case-studies/petsinn" className="card group flex items-center gap-4 p-4 pr-5 md:max-w-xs">
-              <Image src="/logos/clients/petsinn.webp" alt="PetsInn logo" width={264} height={240} className="h-12 w-auto" />
-              <span>
-                <span className="result-badge">8x+ ROAS</span>
-                <span className="mt-1 block text-sm text-ink-2">PetsInn · Shopify + Meta Ads</span>
-              </span>
-              <ArrowUpRight className="ml-auto text-muted transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-brand" />
-            </Link>
+          <p className="mt-8 max-w-[38ch] text-lg leading-relaxed text-paper/85 md:text-xl">I run Meta Ads, Google Ads and SEO, then build the site and tracking that make them pay.</p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <BookButton loc="hero" />
+            <WhatsAppButton loc="hero" className="btn-ghost-light" />
           </div>
-          <ul data-stagger className="mt-10 grid grid-cols-2 gap-3 md:grid-cols-4">
-            {STATS.map((s) => (
-              <li key={s.label} className="rounded-2xl bg-white/70 p-4 ring-1 ring-line md:p-5">
-                <p className="text-3xl font-bold tracking-[-0.04em] md:text-4xl">
-                  <span data-count={s.value}>{s.value.toLocaleString("en-US")}</span>
-                  <span className="text-brand">{s.suffix}</span>
-                </p>
-                <p className="mt-1 text-sm text-muted">{s.label}</p>
-              </li>
-            ))}
+          <ul className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm text-paper/75">
+            {PROMISES.map((p) => <li key={p} className="flex items-center gap-2"><Check className="text-brand" />{p}</li>)}
+          </ul>
+        </div>
+        <div className="wrap relative">
+          <ul className="hero-stats">
+            {STATS.map((s) => {
+              const inner = (
+                <>
+                  <p className="font-display text-3xl font-semibold tracking-[-0.045em] md:text-[2.6rem] md:leading-none">
+                    {s.value.toLocaleString("en-US")}{s.suffix}
+                  </p>
+                  <p className="mt-1.5 text-sm text-paper/75">{s.label}</p>
+                </>
+              );
+              return <li key={s.label}>{s.label.includes("PetsInn") ? <Link href="/case-studies/petsinn" className="group block hover:[&_p:last-child]:underline">{inner}</Link> : inner}</li>;
+            })}
           </ul>
         </div>
       </section>
 
       {/* LOGO MARQUEE */}
-      <section aria-labelledby="clients-title" className="py-8">
-        <h2 id="clients-title" className="wrap label mb-4">Brands I&apos;ve helped grow</h2>
+      <section aria-labelledby="clients-title" className="py-10 md:py-12">
+        <h2 id="clients-title" className="wrap mb-6 font-sans text-base text-muted">Some of the brands I work with</h2>
         <div className="marquee" data-anim>
           <Marks />
           <Marks hidden />
         </div>
       </section>
 
-      {/* SERVICES CAROUSEL */}
-      <section aria-labelledby="services-title" className="py-14 md:py-20">
+      {/* SERVICES */}
+      <section aria-labelledby="services-title" className="py-16 md:py-24">
         <div className="wrap">
-          <Head id="services-title" badge="Services" title="Everything between the ad and the sale." action={<Link href="/services" className="btn btn-ghost btn-sm">All services <ArrowUpRight /></Link>} />
-          <Carousel label="Services" itemClass="w-[80%] sm:w-[44%] lg:w-[30%]">
-            {SERVICES.map((s) => (
-              <Link key={s.slug} href={`/services/${s.slug}`} className="card group flex h-full flex-col p-5" draggable={false}>
-                <Vignette kind={s.vignette} />
-                <div className="mt-5 flex items-start justify-between gap-3">
-                  <h3 className="text-xl font-semibold tracking-tight">{s.name}</h3>
-                  <ArrowUpRight className="mt-1 shrink-0 text-muted transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-brand" />
-                </div>
-                <p className="mt-2 text-[0.97rem] leading-relaxed text-ink-2">{s.short}</p>
-                {s.logos && (
-                  <div className="mt-auto flex items-center gap-3 pt-5">
-                    {s.logos.map((l) => <Image key={l} src={`/logos/platforms/${l}`} alt="" width={20} height={20} className="h-5 w-5 object-contain opacity-80" draggable={false} />)}
+          <Head id="services-title" badge="Services" title={<>Everything between the ad and <Mark>the sale.</Mark></>}>
+            <p className="max-w-[40ch] text-lg text-ink-2">Ads fail when the page, the offer or the tracking is broken. I fix all of them, so nobody blames anybody.</p>
+            <Link href="/services" className="btn btn-ghost btn-sm mt-5">All services <ArrowUpRight /></Link>
+          </Head>
+          <ServicePanels />
+          <div className="mt-4" data-reveal><MotionServiceCard wide /></div>
+        </div>
+      </section>
+
+      {/* PROFIT CHECK: interactive proof of how I think about ad money */}
+      <section aria-labelledby="profit-title" className="band-red rounded-t-[32px] py-16 md:py-24">
+        <div className="wrap">
+          <Head id="profit-title" badge="Profit check" title={<>A 2x ROAS can still <Mark>lose you money.</Mark></>}>
+            <p className="max-w-[40ch] text-lg text-white">Your dashboard says the ads work. Your bank account might disagree. Put in your own numbers.</p>
+          </Head>
+          <ProfitCheck />
+        </div>
+      </section>
+
+      {/* WORK */}
+      <section aria-labelledby="work-title" className="band-dark py-16 md:py-24">
+        <div className="wrap">
+          <Head id="work-title" badge="Selected work" title={<>Brands I&apos;ve <Mark>grown.</Mark></>}>
+            <Link href="/case-studies" className="btn btn-ghost btn-sm">All {WORK.length} case studies <ArrowUpRight /></Link>
+          </Head>
+          <ol className="stack space-y-5">
+            {FEATURED.map((w, i) => (
+              <li key={w.slug} style={{ "--i": i } as React.CSSProperties}>
+                <Link href={`/case-studies/${w.slug}`} className="stack-card group">
+                  <div className="flex flex-col p-6 sm:p-9">
+                    <p className="text-paper/75">{w.sector}</p>
+                    <h3 className="mt-3 text-[clamp(1.9rem,3.6vw,3.2rem)] font-semibold leading-none tracking-[-0.045em]">{w.name}</h3>
+                    <p className="mt-4 max-w-[38ch] text-lg leading-snug text-paper/85">{w.line}</p>
+                    <div className="mt-6 flex items-end justify-between gap-4 md:mt-auto">
+                      <p className="tag leading-relaxed text-paper/75">{w.role.join(" / ")}</p>
+                      <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-paper text-ink transition-colors group-hover:bg-brand group-hover:text-white"><ArrowUpRight /></span>
+                    </div>
                   </div>
-                )}
-              </Link>
+                  {w.shot ? (
+                    <div className="stack-media order-first md:order-none">
+                      <Image src={w.shot} alt={`${w.name} website homepage`} fill sizes="(max-width: 900px) 100vw, 760px" className="object-cover object-top" />
+                    </div>
+                  ) : (
+                    <div className="stack-media order-first grid place-items-center bg-[#d32f2f] text-white md:order-none">
+                      <p className="text-center font-display text-[clamp(6rem,17vw,15rem)] font-semibold leading-[0.8] tracking-[-0.07em]">8x+</p>
+                      <span className="absolute bottom-5 left-6 text-lg font-semibold">Return on ad spend</span>
+                      {w.logo && <Image src={w.logo.src} alt="" width={w.logo.w} height={w.logo.h} className="absolute right-5 top-5 h-14 w-auto rounded-xl bg-white p-2" />}
+                    </div>
+                  )}
+                </Link>
+              </li>
             ))}
-            <MotionServiceCard />
-            <Link href="/tools/roas-calculator" className="band-dark group relative flex h-full flex-col justify-between overflow-hidden rounded-[22px] p-6" draggable={false}>
-              <div aria-hidden="true" className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-[radial-gradient(closest-side,rgba(229,57,53,.40),transparent)]" />
-              <span className="eyebrow relative w-fit">Free tool</span>
-              <div className="relative mt-10">
-                <h3 className="text-2xl font-semibold tracking-tight">ROAS Calculator</h3>
-                <p className="mt-2 text-paper/75">Find your break-even ROAS before you spend another rupee.</p>
-                <span className="mt-5 inline-flex items-center gap-2 font-semibold">Open calculator <ArrowUpRight /></span>
-              </div>
-            </Link>
-          </Carousel>
+          </ol>
+          <ul className="mt-10 grid gap-x-8 md:grid-cols-3">
+            {MORE.map((w) => (
+              <li key={w.slug} className="border-t border-paper/20">
+                <Link href={`/case-studies/${w.slug}`} className="group flex min-h-20 items-center justify-between gap-4 py-4">
+                  <span><span className="block font-display text-xl font-semibold tracking-[-0.03em] group-hover:underline">{w.name}</span><span className="text-sm text-paper/75">{w.sector}</span></span>
+                  <ArrowUpRight className="shrink-0" />
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
-      {/* WORK CAROUSEL */}
-      <section aria-labelledby="work-title" className="bg-paper-2/70 py-14 md:py-20">
-        <div className="wrap">
-          <Head id="work-title" badge="Selected work" title="Brands I've grown." action={<Link href="/case-studies" className="btn btn-ghost btn-sm">All {WORK.length} case studies <ArrowUpRight /></Link>} />
-          <Carousel label="Case studies" itemClass="w-[84%] sm:w-[47%] lg:w-[36%]">
-            {WORK.map((w, i) => <WorkCard key={w.slug} w={w} i={i} total={WORK.length} heading="h3" />)}
-          </Carousel>
-        </div>
-      </section>
+      <Process />
 
-      {/* HOW WE'LL WORK + FIT */}
-      <section aria-labelledby="process-title" className="py-14 md:py-20">
+      {/* FIT */}
+      <section aria-labelledby="fit-title" className="py-16 md:py-24">
         <div className="wrap">
-          <Head id="process-title" badge="How it works" title="One person owns your whole funnel." />
-          <Carousel label="Process steps" itemClass="w-[72%] sm:w-[40%] lg:w-[calc(25%-12px)]">
-            {PROCESS.map(([t, d], i) => (
-              <div key={t} className="card h-full p-5">
-                <span className="grid h-9 w-9 place-items-center rounded-full bg-ink text-sm font-semibold text-paper">{i + 1}</span>
-                <h3 className="mt-4 text-xl font-semibold tracking-tight">{t}</h3>
-                <p className="mt-1.5 text-[0.95rem] text-ink-2">{d}</p>
-              </div>
-            ))}
-          </Carousel>
-          <div className="mt-8 grid gap-4 md:grid-cols-2" data-reveal>
-            <div className="rounded-[22px] bg-[#e7f4ea] p-6">
-              <h3 className="font-semibold">A good fit if…</h3>
-              <ul className="mt-3 space-y-2">{FIT.map((f) => <li key={f} className="flex gap-2.5 text-[0.95rem] text-ink-2"><Check className="mt-0.5 shrink-0 text-ok" />{f}</li>)}</ul>
+          <Head id="fit-title" badge="Is this for you?" title={<>I say no when it <Mark>won&apos;t pay.</Mark></>} />
+          <div className="grid gap-4 md:grid-cols-12">
+            <div className="rounded-[26px] bg-ink p-7 text-paper sm:p-10 md:col-span-7">
+              <h3 className="text-3xl font-semibold tracking-[-0.04em]">We should talk if</h3>
+              <ul className="mt-6 divide-y divide-paper/15 text-lg">{FIT.map((f) => <li key={f} className="flex gap-3 py-4"><Check className="mt-1 shrink-0 text-[#5fd08d]" />{f}</li>)}</ul>
+              <div className="mt-6"><BookButton loc="fit" /></div>
             </div>
-            <div className="rounded-[22px] bg-[#f8e3e1] p-6">
-              <h3 className="font-semibold">Not a fit if…</h3>
-              <ul className="mt-3 space-y-2">{NOT_FIT.map((f) => <li key={f} className="flex gap-2.5 text-[0.95rem] text-ink-2"><Cross className="mt-0.5 shrink-0 text-brand" />{f}</li>)}</ul>
+            <div className="rounded-[26px] p-7 ring-1 ring-line sm:p-10 md:col-span-5">
+              <h3 className="text-3xl font-semibold tracking-[-0.04em]">Save your money if</h3>
+              <ul className="mt-6 divide-y divide-line text-lg text-ink-2">{NOT_FIT.map((f) => <li key={f} className="flex gap-3 py-4"><Cross className="mt-1 shrink-0 text-brand-ink" />{f}</li>)}</ul>
             </div>
           </div>
         </div>
@@ -201,18 +212,18 @@ export default function Home() {
       )}
 
       {/* FAQ + short about (quotable summary for AI answer engines) */}
-      <section aria-labelledby="faq-title" className="bg-paper-2/70 py-14 md:py-20">
-        <div className="wrap grid gap-10 lg:grid-cols-12">
-          <div className="lg:col-span-5" data-reveal>
+      <section aria-labelledby="faq-title" className="bg-paper-2 py-16 md:py-24">
+        <div className="wrap grid gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-5">
             <span className="eyebrow">FAQ</span>
-            <h2 id="faq-title" className="h-sec mt-4">Before you book.</h2>
-            <div className="card mt-6 p-5">
-              <p className="text-sm font-semibold">About Umer</p>
-              <p className="mt-2 text-[0.95rem] leading-relaxed text-ink-2">{AEO_SUMMARY}</p>
-              <Link href="/about" className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-brand-ink">More about me <ArrowUpRight /></Link>
+            <h2 id="faq-title" className="h-sec mt-5">Before <Mark>you book.</Mark></h2>
+            <div className="mt-8 max-w-md">
+              <h3 className="text-xl font-semibold tracking-[-0.03em]">About Umer</h3>
+              <p className="mt-2 leading-relaxed text-ink-2">{AEO_SUMMARY}</p>
+              <Link href="/about" className="mt-3 inline-flex min-h-11 items-center gap-1 font-semibold text-brand-ink">More about me <ArrowUpRight /></Link>
             </div>
           </div>
-          <div className="lg:col-span-7" data-reveal>
+          <div className="faq-spine lg:col-span-7">
             <Faq items={HOME_FAQ} />
           </div>
         </div>

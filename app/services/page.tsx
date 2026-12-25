@@ -20,34 +20,38 @@ export default function Services() {
     <>
       <JsonLd data={breadcrumbs([{ name: "Services", path: "/services" }])} />
       <PageHero hero={page.hero} crumbs={[{ name: "Services" }]} />
-      <section className="pb-16">
-        <div data-stagger className="wrap grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <section className="py-14 md:py-24">
+        <div data-stagger className="wrap grid gap-4 lg:grid-cols-2">
           {rows.map((r) => {
             const svc = SERVICES.find((s) => s.name === r.h2[0])!;
             const list = r.items.find((x) => x.type === "list");
             return (
-              <Link key={svc.slug} href={`/services/${svc.slug}`} className="card group flex flex-col p-5">
+              <Link key={svc.slug} href={`/services/${svc.slug}`} className="card svc-row group grid gap-1 p-3 sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
                 <Vignette kind={svc.vignette} />
-                <div className="mt-4 flex items-start justify-between gap-3">
-                  <h2 className="text-xl font-semibold tracking-tight transition-colors group-hover:text-brand-ink">{svc.name}</h2>
+                <div className="p-4 sm:px-5">
+                <div className="flex items-start justify-between gap-3">
+                  <h2 className="text-2xl font-semibold leading-tight tracking-[-0.03em] transition-colors group-hover:text-brand-ink">{svc.name}</h2>
                   <ArrowUpRight className="mt-1 shrink-0 text-muted transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-brand" />
                 </div>
-                <p className="mt-2 text-[0.93rem] text-ink-2">{r.intro[0]}</p>
-                <ul className="mt-4 space-y-1.5">
-                  {list?.type === "list" && list.data.map((l) => <li key={l} className="flex gap-2 text-sm text-ink-2"><Check className="mt-0.5 shrink-0 text-brand" />{l}</li>)}
+                <p className="mt-2.5 leading-relaxed text-ink-2">{r.intro[0]}</p>
+                <ul className="mt-4 space-y-2 border-t border-line pt-4">
+                  {list?.type === "list" && list.data.map((l) => <li key={l} className="flex gap-2.5 text-[0.95rem] leading-snug text-ink-2"><Check className="mt-0.5 shrink-0 text-brand" />{l}</li>)}
                 </ul>
+                </div>
               </Link>
             );
           })}
+          <div className="lg:col-span-2"><MotionServiceCard wide /></div>
         </div>
-        <div className="wrap mt-4" data-reveal><MotionServiceCard wide /></div>
       </section>
       {bottleneck && (
-        <section className="bg-paper-2/70 py-14 md:py-16">
-          <div className="wrap max-w-3xl text-center" data-reveal>
-            <span className="eyebrow">{bottleneck.eyebrow}</span>
-            <h2 className="h-sec mt-4">{bottleneck.h2.join(" ")}</h2>
-            <p className="lede mx-auto mt-6 max-w-2xl">{bottleneck.intro[0]}</p>
+        <section className="bg-paper-2/60 py-14 md:py-24">
+          <div className="wrap grid gap-6 lg:grid-cols-12 lg:items-end lg:gap-12" data-reveal>
+            <div className="lg:col-span-7">
+              <span className="eyebrow">{bottleneck.eyebrow}</span>
+              <h2 className="h-sec mt-4">{bottleneck.h2.join(" ")}</h2>
+            </div>
+            <p className="lede lg:col-span-5">{bottleneck.intro[0]}</p>
           </div>
         </section>
       )}

@@ -11,10 +11,12 @@ export default function MobileBar() {
   const motion = pathname === MOTION_GRAPHICS.path;
   const external = SITE.booking.startsWith("http");
   return (
-    <div data-mobile-bar data-show="false" className={`mobile-bar fixed inset-x-0 bottom-0 z-40 p-3 pb-[max(12px,env(safe-area-inset-bottom))] md:hidden`}>
+    <div role="region" aria-label="Quick contact" data-mobile-bar data-show="false" className={`mobile-bar fixed inset-x-0 bottom-0 z-40 p-3 pb-[max(12px,env(safe-area-inset-bottom))] md:hidden`}>
       <div className="flex gap-2 rounded-full bg-ink p-1.5 shadow-2xl">
         {motion ? (
           <a href="#quote" data-cta="get_quote" data-loc="mobile_bar" className="btn btn-primary btn-sm flex-1">Get a Quote</a>
+        ) : pathname === SITE.booking ? (
+          <a href="#project-form" data-cta="contact_form" data-loc="mobile_bar" className="btn btn-primary btn-sm flex-1">Send project details</a>
         ) : (
           <Link href={SITE.booking} {...(external ? { target: "_blank", rel: "noopener" } : {})} data-cta="book_call" data-loc="mobile_bar" className="btn btn-primary btn-sm flex-1">
             Book a Free Call

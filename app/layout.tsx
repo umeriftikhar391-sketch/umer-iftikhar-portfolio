@@ -9,8 +9,12 @@ import Motion from "@/components/Motion";
 import { SITE } from "@/lib/site";
 import { JsonLd, businessSchema, personSchema, websiteSchema } from "@/lib/schema";
 
-// Self-hosted (no Google Fonts request at build or runtime), same file as the current site.
-const inter = localFont({ src: "./fonts/inter-tight-latin-variable.woff2", variable: "--font-inter-tight", display: "swap", weight: "100 900" });
+// Self-hosted variable fonts (no Google Fonts request at build or runtime). Licence: app/fonts/OFL.txt
+const display = localFont({ src: "./fonts/funnel-display-latin-variable.woff2", variable: "--font-funnel-display", display: "swap", weight: "300 800",
+  // Tight vertical metrics so highlight fills (.mark) hug the letters instead of covering the line above.
+  declarations: [{ prop: "ascent-override", value: "86%" }, { prop: "descent-override", value: "20%" }, { prop: "line-gap-override", value: "0%" }] });
+const body = localFont({ src: "./fonts/funnel-sans-latin-variable.woff2", variable: "--font-funnel-sans", display: "swap", weight: "300 800" });
+const mono = localFont({ src: "./fonts/geist-mono-latin-variable.woff2", variable: "--font-geist-mono", display: "swap", weight: "100 900", preload: false });
 
 const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "GTM-59B86S87"; // same container as the live site
 const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID || ""; // optional; leave empty if the Pixel runs inside GTM
@@ -29,11 +33,11 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-export const viewport: Viewport = { themeColor: "#f5f2ec", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#141414", width: "device-width", initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={inter.variable} data-scroll-behavior="smooth">
+    <html lang="en" className={`${display.variable} ${body.variable} ${mono.variable}`} data-scroll-behavior="smooth">
       <head>
         <Script id="gtm" strategy={GTM_STRATEGY}>{`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`}</Script>
         {META_PIXEL_ID && (

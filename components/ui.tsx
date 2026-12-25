@@ -33,9 +33,17 @@ export const Cross = ({ className = "" }: { className?: string }) => (
   </svg>
 );
 
+/** Round icon seat used at the end of primary buttons. */
+export const Roundel = () => (
+  <span className="roundel" aria-hidden="true"><ArrowUpRight /><ArrowUpRight /></span>
+);
+
+/** Highlighted words; the fill swipes in once when scrolled into view (Motion.tsx sets data-on). */
+export const Mark = ({ children }: { children: React.ReactNode }) => <span className="mark" data-mark>{children}</span>;
+
 export function Wordmark({ className = "" }: { className?: string }) {
   return (
-    <span className={`font-bold tracking-[-0.05em] ${className}`}>
+    <span className={`font-display font-semibold tracking-[-0.055em] ${className}`}>
       Umer<span className="text-brand">.</span>
     </span>
   );
@@ -48,12 +56,12 @@ export function BookButton({ loc, className = "", label = SITE.cta, size = "" }:
       <Link
         href={SITE.booking}
         {...(external ? { target: "_blank", rel: "noopener" } : {})}
-        className={`btn btn-primary ${size} ${className}`}
+        className={`btn ${size} ${className.includes("btn-ink") ? "" : "btn-primary"} ${className}`}
         data-cta="book_call"
         data-loc={loc}
       >
         {label}
-        <Arrow />
+        <Roundel />
       </Link>
     </span>
   );
@@ -72,11 +80,11 @@ export function Breadcrumbs({ items }: { items: { name: string; path?: string }[
   return (
     <nav aria-label="Breadcrumb" className="label mb-6">
       <ol className="flex flex-wrap items-center gap-2">
-        <li><Link href="/" className="hover:text-ink">Home</Link></li>
+        <li><Link href="/" className="hover:underline">Home</Link></li>
         {items.map((it) => (
           <li key={it.name} className="flex items-center gap-2">
             <span aria-hidden="true">/</span>
-            {it.path ? <Link href={it.path} className="hover:text-ink">{it.name}</Link> : <span aria-current="page" className="text-ink">{it.name}</span>}
+            {it.path ? <Link href={it.path} className="hover:underline">{it.name}</Link> : <span aria-current="page" className="font-semibold">{it.name}</span>}
           </li>
         ))}
       </ol>
@@ -91,7 +99,7 @@ export function Txt({ children }: { children: string }) {
 
 export function AvailablePill({ className = "" }: { className?: string }) {
   return (
-    <span className={`inline-flex items-center gap-2 rounded-full bg-white/70 px-3 py-1.5 text-[0.8rem] font-medium ring-1 ring-line ${className}`}>
+    <span className={`inline-flex items-center gap-2 rounded-full bg-white/70 px-3 py-1.5 font-mono text-[0.74rem] text-ink ring-1 ring-line ${className}`}>
       <span className="pulse-dot" aria-hidden="true" />
       Available for new projects
     </span>

@@ -5,21 +5,11 @@
 // never hides above-the-fold content, and does nothing under prefers-reduced-motion.
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
+import { afterLoadIdle } from "@/lib/idle";
 
-const fmt = (n: number) => Math.round(n).toLocaleString("en-US");
-
-/** Resolve after window load + an idle slot, so motion code never competes with first paint. */
-function afterLoadIdle(): Promise<void> {
-  return new Promise((resolve) => {
-    const idle = () => {
-      const ric = (window as unknown as { requestIdleCallback?: (f: () => void, o?: object) => number }).requestIdleCallback;
-      if (ric) ric(() => resolve(), { timeout: 2000 });
-      else setTimeout(resolve, 300);
-    };
-    if (document.readyState === "complete") idle();
-    else window.addEventListener("load", idle, { once: true });
-  });
-}
+// Explicit end state, cleared afterwards. gsap.from() would read it mid-way through a card's CSS hover transition
+// and leave the card stuck at its start offset.
+const SETTLED = { y: 0, opacity: 1, clearProps: "transform,opacity" };
 
 export default function Motion() {
   const pathname = usePathname();
@@ -62,6 +52,12 @@ export default function Motion() {
       { rootMargin: "100px 0px" },
     );
     document.querySelectorAll("[data-anim]").forEach((el) => anim.observe(el));
+    // Highlight swipes play once.
+    const marks = new IntersectionObserver(
+      (entries) => entries.forEach((e) => { if (e.isIntersecting) { (e.target as HTMLElement).dataset.on = "true"; marks.unobserve(e.target); } }),
+      { rootMargin: "0px 0px -12% 0px" },
+    );
+    document.querySelectorAll("[data-mark]").forEach((el) => marks.observe(el));
 
     // Same dataLayer events as the previous site (whatsapp_click, email_click, phone_click, cta_click), so GTM triggers keep working.
     const onClick = (e: MouseEvent) => {
@@ -84,6 +80,7 @@ export default function Motion() {
       document.removeEventListener("click", onClick);
       io?.disconnect();
       anim.disconnect();
+      marks.disconnect();
     };
   }, [pathname]);
 
@@ -94,7 +91,7 @@ export default function Motion() {
     (window as unknown as { fbq?: (...a: unknown[]) => void }).fbq?.("track", "PageView");
   }, [pathname]);
 
-  // Per-page reveals, counters, tilt, magnetic
+  // Per-page reveals, tilt, magnetic
   useEffect(() => {
     const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const fine = matchMedia("(pointer: fine)").matches;
@@ -140,20 +137,11 @@ export default function Motion() {
       ctx = gsap.context(() => {
         document.querySelectorAll("[data-reveal]").forEach((el) => {
           if (!below(el)) return;
-          gsap.from(el, { y: 28, opacity: 0, duration: 1.1, ease: "expo.out", scrollTrigger: { trigger: el, start: "top 88%", once: true } });
+          gsap.fromTo(el, { y: 28, opacity: 0 }, { ...SETTLED, duration: 1.1, ease: "expo.out", scrollTrigger: { trigger: el, start: "top 88%", once: true } });
         });
         document.querySelectorAll("[data-stagger]").forEach((el) => {
           if (!below(el)) return;
-          gsap.from(el.children, { y: 34, opacity: 0, duration: 1.1, ease: "expo.out", stagger: 0.07, scrollTrigger: { trigger: el, start: "top 86%", once: true } });
-        });
-        document.querySelectorAll<HTMLElement>("[data-count]").forEach((el) => {
-          const end = Number(el.dataset.count);
-          const o = { v: 0 };
-          const run = () => { gsap.to(o, { v: end, duration: 1.8, ease: "expo.out", onUpdate: () => { el.textContent = fmt(o.v); } }); };
-          if (below(el)) {
-            el.textContent = "0";
-            ScrollTrigger.create({ trigger: el, start: "top 90%", once: true, onEnter: run });
-          }
+          gsap.fromTo(el.children, { y: 34, opacity: 0 }, { ...SETTLED, duration: 1.1, ease: "expo.out", stagger: 0.07, scrollTrigger: { trigger: el, start: "top 86%", once: true } });
         });
         document.querySelectorAll<HTMLElement>("[data-draw]").forEach((el) => {
           gsap.fromTo(el, { scaleX: 0 }, { scaleX: 1, ease: "none", transformOrigin: "left center", scrollTrigger: { trigger: el, start: "top 80%", end: "bottom 50%", scrub: 0.6 } });

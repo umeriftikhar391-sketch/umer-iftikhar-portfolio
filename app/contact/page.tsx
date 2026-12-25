@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import Signal from "@/components/Signal";
 import LeadForm from "@/components/LeadForm";
 import { Faq } from "@/components/Sections";
-import { BookButton, Breadcrumbs, WhatsAppButton } from "@/components/ui";
+import { BookButton, Breadcrumbs, Mark, Roundel, WhatsAppButton } from "@/components/ui";
 import { getPage } from "@/lib/content";
 import { SITE } from "@/lib/site";
 import { JsonLd, breadcrumbs, faqSchema } from "@/lib/schema";
@@ -21,31 +22,33 @@ export default function Contact() {
   return (
     <>
       <JsonLd data={[breadcrumbs([{ name: "Contact", path: "/contact" }]), ...(faqs.length ? [faqSchema(faqs)] : [])]} />
-      <section className="relative overflow-hidden pb-20 pt-32 md:pt-44">
-        <div aria-hidden="true" className="pointer-events-none absolute -right-48 -top-32 h-[560px] w-[560px] rounded-full bg-[radial-gradient(closest-side,rgba(229,57,53,.15),transparent)]" />
+      <section className="band-dark relative isolate overflow-hidden pb-20 pt-32 md:pt-40">
+        <Signal scene="stream" density={0.55} />
         <div className="wrap relative grid gap-14 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <Breadcrumbs items={[{ name: "Contact" }]} />
             <span className="eyebrow">{page.hero.eyebrow}</span>
-            <h1 className="mt-4 text-[clamp(2.8rem,7vw,6rem)] font-bold leading-[0.92] tracking-[-0.045em]">
-              {page.hero.h1[0]} <span className="text-brand">{page.hero.h1[1]}</span>
+            <h1 className="mt-4 text-[clamp(2.8rem,6.4vw,5.8rem)] font-semibold leading-none tracking-[-0.055em]">
+              {page.hero.h1[0]} <Mark>{page.hero.h1[1]}</Mark>
             </h1>
             <p className="lede mt-7 max-w-xl">{page.hero.intro[0]}</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <BookButton loc="contact_hero" />
-              <WhatsAppButton loc="contact_hero" />
+              {SITE.booking.startsWith("http")
+                ? <BookButton loc="contact_hero" />
+                : <a href="#project-form" className="btn btn-primary" data-cta="contact_form" data-loc="contact_hero">Send project details <Roundel /></a>}
+              <WhatsAppButton loc="contact_hero" className="btn-ghost-light" />
             </div>
-            <dl className="mt-12 grid gap-px overflow-hidden rounded-2xl bg-line ring-1 ring-line sm:grid-cols-2">
+            <dl className="mt-12 grid gap-px overflow-hidden rounded-2xl bg-paper/15 ring-1 ring-paper/15 sm:grid-cols-2">
               {details.map(([k, v, href]) => (
-                <div key={k} className="bg-paper p-5">
+                <div key={k} className="bg-ink p-5">
                   <dt className="label">{k}</dt>
-                  <dd className="mt-1.5 font-medium">{href ? <a className="hover:text-brand-ink" href={href} {...(href.startsWith("http") ? { target: "_blank", rel: "noopener" } : {})}>{v}</a> : v}</dd>
+                  <dd className="mt-1.5 font-medium">{href ? <a className="underline-offset-4 hover:underline" href={href} {...(href.startsWith("http") ? { target: "_blank", rel: "noopener" } : {})}>{v}</a> : v}</dd>
                 </div>
               ))}
             </dl>
           </div>
           <div className="lg:col-span-6">
-            <div className="card p-6 sm:p-8">
+            <div id="project-form" className="card scroll-mt-24 p-6 sm:p-8">
               <p className="mb-6 text-xl font-semibold tracking-tight">Tell me about your project</p>
               <LeadForm full loc="contact_page" />
             </div>

@@ -9,10 +9,12 @@ export default function WorkCard({ w, desc, heading = "h2" }: { w: Work; i?: num
     <Link href={`/case-studies/${w.slug}`} data-tilt draggable={false} className="card group flex h-full flex-col overflow-hidden">
       <div className="work-media relative grid aspect-[16/10] place-items-center overflow-hidden" style={{ background: w.tint }}>
         {w.metric && <span className="result-badge absolute left-4 top-4">{w.metric}</span>}
-        {w.logo ? (
+        {w.shot ? (
+          <Image src={w.shot} alt={`${w.name} website homepage`} fill sizes="(max-width: 640px) 100vw, 440px" draggable={false} className="object-cover object-top" />
+        ) : w.logo ? (
           <Image src={w.logo.src} alt={`${w.name} logo`} width={w.logo.w} height={w.logo.h} draggable={false} className="h-[42%] w-auto object-contain" />
         ) : (
-          <span className="px-6 text-center text-3xl font-bold tracking-[-0.04em] text-ink/80 md:text-4xl">{w.name}</span>
+          <span className="px-6 text-center text-3xl font-display font-semibold tracking-[-0.045em] text-ink/80 md:text-4xl">{w.name}</span>
         )}
       </div>
       <div className="flex flex-1 flex-col p-5">

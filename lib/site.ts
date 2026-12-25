@@ -69,15 +69,16 @@ export type Work = {
   metric: string | null; // real result only; null = nothing shown
   logo?: { src: string; w: number; h: number };
   tint: string;
+  shot?: string; // real screenshot of the client's live site (public/work/clients), captured Dec 2026
 };
 
 export const WORK: Work[] = [
-  { slug: "gul-khan", name: "Gul Khan Truck Art Corporate", sector: "Corporate gifting · B2B", role: ["Meta Ads", "Google Ads", "SEO", "Email"], line: "A B2B lead engine for a heritage brand's corporate gifting arm.", metric: null, logo: { src: "/logos/clients/gulkhan.webp", w: 225, h: 172 }, tint: "#F3D9A4" },
-  { slug: "gulkhan-pk", name: "GulKhan.pk", sector: "Truck art ecommerce", role: ["Shopify migration", "SEO"], line: "WordPress to Shopify, with search rankings kept through the move.", metric: null, tint: "#CFE3F2" },
+  { slug: "gul-khan", name: "Gul Khan Truck Art Corporate", sector: "Corporate gifting · B2B", role: ["Meta Ads", "Google Ads", "SEO", "Email"], line: "A B2B lead engine for a heritage brand's corporate gifting arm.", metric: null, logo: { src: "/logos/clients/gulkhan.webp", w: 225, h: 172 }, tint: "#F3D9A4", shot: "/work/clients/gul-khan.jpg" },
+  { slug: "gulkhan-pk", name: "GulKhan.pk", sector: "Truck art ecommerce", role: ["Shopify migration", "SEO"], line: "WordPress to Shopify, with search rankings kept through the move.", metric: null, tint: "#CFE3F2", shot: "/work/clients/gulkhan-pk.jpg" },
   { slug: "petsinn", name: "PetsInn", sector: "Pet food & supplies", role: ["Shopify", "Meta Ads", "SEO"], line: "Shopify store, Meta Ads and SEO built as one system for a pet brand.", metric: "8x+ ROAS", logo: { src: "/logos/clients/petsinn.webp", w: 264, h: 240 }, tint: "#F6D3D1" },
   { slug: "building-block", name: "Building Block Junior & High", sector: "Education · Lead gen", role: ["Meta Ads", "Lead forms"], line: "Admission enquiries from parents in the school's catchment area.", metric: null, tint: "#DCE8D2" },
   { slug: "khatkaar", name: "Khatkaar", sector: "Urdu calligraphy", role: ["Shopify", "Meta Ads"], line: "A niche calligraphy brand selling online to buyers nationwide.", metric: null, tint: "#E8DDF0" },
-  { slug: "sputnik", name: "Sputnik", sector: "Footwear", role: ["Shopify"], line: "A mobile-first Shopify store for a footwear brand founded in 1967.", metric: null, logo: { src: "/logos/clients/sputnik-green.webp", w: 601, h: 240 }, tint: "#D6EFD6" },
+  { slug: "sputnik", name: "Sputnik", sector: "Footwear", role: ["Shopify"], line: "A mobile-first Shopify store for a footwear brand founded in 1967.", metric: null, logo: { src: "/logos/clients/sputnik-green.webp", w: 601, h: 240 }, tint: "#D6EFD6", shot: "/work/clients/sputnik.jpg" },
   { slug: "decordreams", name: "Decordreams", sector: "Furniture & interior", role: ["WordPress", "Meta Ads"], line: "A WordPress site and ads bringing furniture buyers to the brand.", metric: null, tint: "#EFE3D3" },
 ];
 
