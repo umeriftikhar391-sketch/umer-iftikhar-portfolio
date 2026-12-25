@@ -36,6 +36,8 @@ export default function LeadForm({ full = false, dark = false, loc, service, sub
     const w = window as unknown as { dataLayer?: object[] };
     w.dataLayer = w.dataLayer || [];
     if (res?.ok && body.success) {
+      // GTM (GTM-59B86S87) fires the Meta "Lead" and GA4 "generate_lead" tags on this exact event name. Do not rename it.
+      w.dataLayer.push({ event: "portfolio_lead_success", form_location: loc, service: data.service || "" });
       w.dataLayer.push({ event: "generate_lead", form_location: loc, service: data.service || "" });
       setState("done");
       return;
