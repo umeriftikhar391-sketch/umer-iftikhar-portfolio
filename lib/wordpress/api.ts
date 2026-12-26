@@ -93,6 +93,13 @@ export async function getPosts({ page = 1, perPage = 9, category, tag, exclude, 
   const result = await request<WPPost>('posts', query, fresh);
   return { posts: result.data.filter(published).map(normalizePost), totalPages: result.totalPages, total: result.total };
 }
+/** Published posts for the given slugs, in the given order. Missing or scheduled posts are left out. */
+export async function getPostsBySlugs(slugs: string[]) {
+  if (!wordpressUrl() || !slugs.length) return [];
+  const { data } = await request<WPPost>('posts', { slug: slugs.join(','), status: 'publish', context: 'view', _embed: 'author,wp:featuredmedia,wp:term', per_page: slugs.length });
+  const posts = data.filter(published).map(normalizePost);
+  return slugs.flatMap(slug => posts.find(post => post.slug === slug) ?? []);
+}
 // The article's publication status is checked uncached on every request. Unpublishing
 // must not leave a previously cached article public; memoize only within this render.
 export const getPost = cache(async (slug: string) => {
