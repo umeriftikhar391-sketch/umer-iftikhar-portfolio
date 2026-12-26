@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 import { validateLead, type LeadInput } from "@/lib/lead";
+import { leadStorageConfigured, saveLead } from "@/lib/wordpress/leads";
 
 const RATE_LIMIT = 5;
 const RATE_WINDOW_MS = 10 * 60 * 1000;
@@ -53,6 +54,28 @@ function leadEmail(lead: LeadInput) {
   return { html, text };
 }
 
+async function sendLeadEmail(lead: LeadInput) {
+  const { html, text } = leadEmail(lead);
+  await createTransport().sendMail({
+    from: `"Portfolio Leads" <${process.env.EMAIL_USER}>`,
+    to: process.env.CONTACT_TO_EMAIL || "umer.iftikhar391@gmail.com",
+    replyTo: lead.email,
+    subject: `New lead: ${lead.service} | ${lead.name}`,
+    html,
+    text,
+  });
+}
+
+async function attempt(label: string, task: () => Promise<void>) {
+  try {
+    await task();
+    return true;
+  } catch (error) {
+    console.error(`Contact form: failed to ${label}`, error);
+    return false;
+  }
+}
+
 export async function POST(request: Request) {
   let body: Record<string, unknown>;
   try {
@@ -81,24 +104,18 @@ export async function POST(request: Request) {
     return NextResponse.json({ success: false, error: "Please check the highlighted fields.", errors }, { status: 422 });
   }
 
-  if (!process.env.EMAIL_USER || !process.env.EMAIL_PASSWORD) {
-    console.error("Contact form: EMAIL_USER / EMAIL_PASSWORD are not configured.");
+  const emailConfigured = Boolean(process.env.EMAIL_USER && process.env.EMAIL_PASSWORD);
+  const storageConfigured = leadStorageConfigured();
+  if (!emailConfigured) console.error("Contact form: EMAIL_USER / EMAIL_PASSWORD are not configured.");
+  if (!emailConfigured && !storageConfigured) {
     return NextResponse.json({ success: false, error: "Email service is not configured." }, { status: 500 });
   }
 
-  try {
-    const { html, text } = leadEmail(lead);
-    await createTransport().sendMail({
-      from: `"Portfolio Leads" <${process.env.EMAIL_USER}>`,
-      to: process.env.CONTACT_TO_EMAIL || "umer.iftikhar391@gmail.com",
-      replyTo: lead.email,
-      subject: `New lead: ${lead.service} | ${lead.name}`,
-      html,
-      text,
-    });
-    return NextResponse.json({ success: true });
-  } catch (error) {
-    console.error("Contact form: failed to send email", error);
-    return NextResponse.json({ success: false, error: "Could not send your message. Please try WhatsApp or email instead." }, { status: 500 });
-  }
+  // Email and WordPress are independent: the lead is safe if either one receives it.
+  const [emailed, saved] = await Promise.all([
+    emailConfigured && attempt("send email", () => sendLeadEmail(lead)),
+    storageConfigured && attempt("save lead to WordPress", () => saveLead(lead)),
+  ]);
+  if (emailed || saved) return NextResponse.json({ success: true });
+  return NextResponse.json({ success: false, error: "Could not send your message. Please try WhatsApp or email instead." }, { status: 500 });
 }
