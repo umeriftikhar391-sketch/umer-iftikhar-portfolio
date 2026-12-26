@@ -22,11 +22,13 @@ export function businessSchema() {
   return {
     "@type": "ProfessionalService",
     "@id": id("business"),
-    name: `${SITE.name} — ${SITE.role}`,
+    name: SITE.name,
+    description: AEO_SUMMARY,
     url: SITE.url,
     email: SITE.email,
     telephone: SITE.phoneE164,
     founder: { "@id": id("person") },
+    sameAs: Object.values(SITE.socials),
     areaServed: ["PK", "Worldwide"],
     address: { "@type": "PostalAddress", addressLocality: SITE.location.city, addressCountry: SITE.location.countryCode },
     hasOfferCatalog: {

@@ -35,7 +35,7 @@ export function safeContent(html: string): string {
     allowedSchemes: ['https','http','mailto','tel'], allowProtocolRelative: false,
     transformTags: {
       h1: 'h2',
-      a: (_tag, attrs) => ({ tagName: 'a', attribs: { ...attrs, href: publicLink(attrs.href || '#'), rel: 'noopener noreferrer' } }),
+      a: (_tag, attrs) => ({ tagName: 'a', attribs: { ...attrs, href: publicLink(attrs.href || '#'), rel: /\bnofollow\b/i.test(attrs.rel || '') ? 'nofollow noopener noreferrer' : 'noopener noreferrer' } }),
       img: (_tag, attrs) => {
         let src = attrs.src || '';
         try { src = new URL(src, wordpressUrl()?.origin).href; } catch { src = ''; }

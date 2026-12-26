@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ServiceBody, { ServiceHero } from "@/components/ServiceBody";
 import CtaBand from "@/components/CtaBand";
+import ServiceGuides from "@/components/ServiceGuides";
 import { getPage, isClosingCta, h2Text, type QA } from "@/lib/content";
 import { SERVICES } from "@/lib/site";
 import { JsonLd, breadcrumbs, faqSchema, serviceSchema } from "@/lib/schema";
@@ -38,6 +39,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       />
       <ServiceHero hero={page.hero} svc={svc} />
       <ServiceBody sections={body} />
+      <ServiceGuides slug={slug} />
       <CtaBand service={svc.name} steps={next?.type === "cards" ? next.data[0].list : undefined} loc={`service_${slug}`} title={closing ? h2Text(closing.h2) : undefined} intro={closing?.intro[0]} />
     </>
   );
