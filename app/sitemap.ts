@@ -7,7 +7,7 @@ import contentDates from "@/lib/content-dates.json";
 // Same URL set as the previous site; blog posts come live from WordPress.
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   await connection();
-  const paths = ["/", "/services", ...SERVICES.map((s) => `/services/${s.slug}`), MOTION_GRAPHICS.path, "/case-studies", ...WORK.map((w) => `/case-studies/${w.slug}`), "/about", "/contact", "/tools/roas-calculator"];
+  const paths = ["/", "/services", ...SERVICES.map((s) => `/services/${s.slug}`), MOTION_GRAPHICS.path, "/case-studies", ...WORK.map((w) => `/case-studies/${w.slug}`), "/about", "/contact", "/privacy-policy", "/tools/roas-calculator"];
   const existing = paths.map((p) => ({ url: `${SITE.url}${p === "/" ? "" : p}`, lastModified: (contentDates as Record<string, string>)[p] }));
   try {
     const posts = await getSitemapPosts();
