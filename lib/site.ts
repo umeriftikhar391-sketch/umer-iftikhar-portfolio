@@ -20,6 +20,9 @@ export const SITE = {
     linkedin: "https://www.linkedin.com/in/umer-iftikhar02/",
     instagram: "https://www.instagram.com/umer.iftikhardigi",
     facebook: "https://www.facebook.com/profile.php?id=61591126276980",
+    github: "https://github.com/umeriftikhar391-sketch",
+    behance: "https://www.behance.net/umeriftikhar391",
+    dev: "https://dev.to/umer_iftikhar",
   },
 };
 
