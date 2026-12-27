@@ -35,6 +35,7 @@ export default function Footer() {
               <li><Link className={a} href="/blog">Blog</Link></li>
               <li><Link className={a} href="/about">About</Link></li>
               <li><Link className={a} href="/contact">Contact</Link></li>
+              <li><Link className={a} href="/privacy-policy">Privacy Policy</Link></li>
               <li><a className={a} href={SITE.socials.linkedin} target="_blank" rel="noopener">LinkedIn</a></li>
               <li><a className={a} href={SITE.socials.instagram} target="_blank" rel="noopener">Instagram</a></li>
               <li><a className={a} href={SITE.socials.facebook} target="_blank" rel="noopener">Facebook</a></li>
